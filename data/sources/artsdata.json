@@ -1,0 +1,2532 @@
+{
+ "source": "artsdata",
+ "fetchedAt": "2026-12-23T23:13:28.597Z",
+ "events": [
+  {
+   "id": "artsdata-1gejdp",
+   "title": "Dufflebag Theatre",
+   "occurrences": [
+    {
+     "start": "2026-12-28T13:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/dufflebag-theatre-2026",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/dufflebag-theatre-2026"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-8nihvg",
+   "title": "Art Opening - Nancy Cole",
+   "titleFr": "Vernissage - Nancy Cole",
+   "occurrences": [
+    {
+     "start": "2027-01-06T17:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre Art Gallery",
+    "nameFr": "Galerie d’art du Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "arts",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/art-opening-nancy-cole",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/art-opening-nancy-cole"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-mgv8r5",
+   "title": "L'atelier d'opéra de l'Université de Moncton - Orphée aux enfers",
+   "occurrences": [
+    {
+     "start": "2027-01-16T19:00:00-04:00"
+    },
+    {
+     "start": "2027-01-17T14:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/latelier-dopera-de-luniversite-de-moncton-orphee-aux-enfers-16374",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/latelier-dopera-de-luniversite-de-moncton-orphee-aux-enfers-16374"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-jkfkrg",
+   "title": "Université de Moncton Opera Workshop",
+   "titleFr": "L'atelier d'opéra de l'Université de Moncton",
+   "occurrences": [
+    {
+     "start": "2027-01-16T19:00:00-04:00"
+    },
+    {
+     "start": "2027-01-17T14:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/universite-de-moncton-opera-workshop-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/universite-de-moncton-opera-workshop-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-m30e45",
+   "title": "Savage Society",
+   "occurrences": [
+    {
+     "start": "2027-01-20T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/savage-society",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/savage-society"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-an3uv0",
+   "title": "Luc LeBlanc : À Moitié Fou",
+   "occurrences": [
+    {
+     "start": "2027-01-21T19:30:00-04:00"
+    },
+    {
+     "start": "2027-01-23T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/luc-leblanc-a-moitie-fou",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/luc-leblanc-a-moitie-fou"
+    }
+   ],
+   "languages": [
+    "fr"
+   ]
+  },
+  {
+   "id": "artsdata-ed0019",
+   "title": "Boozy Broadway: Drunk Disney",
+   "occurrences": [
+    {
+     "start": "2027-01-22T19:30:00-04:00"
+    },
+    {
+     "start": "2027-01-23T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Empress Theatre",
+    "nameFr": "Salle Empress",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/boozy-broadway-drunk-disney",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/boozy-broadway-drunk-disney"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-5sdfpg",
+   "title": "Le Gala des Rendez-vous de la Francophonie",
+   "occurrences": [
+    {
+     "start": "2027-01-22T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "festival",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/le-gala-des-rendez-vous-de-la-francophonie-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/le-gala-des-rendez-vous-de-la-francophonie-2027"
+    }
+   ],
+   "languages": [
+    "fr"
+   ]
+  },
+  {
+   "id": "artsdata-rqkij9",
+   "title": "Mathias Goguen - Mes rêves ont des oreilles",
+   "occurrences": [
+    {
+     "start": "2027-01-23T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "music",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/mathias-goguen-mes-reves-ont-des-oreilles-13997",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/mathias-goguen-mes-reves-ont-des-oreilles-13997"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-ocl8bv",
+   "title": "Matilda (1996)",
+   "occurrences": [
+    {
+     "start": "2027-01-24T14:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "arts",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/matilda-1996",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/matilda-1996"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-lgr5yc",
+   "title": "YAMATO - The Drummers of Japan",
+   "occurrences": [
+    {
+     "start": "2027-01-26T19:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/yamato-the-drummers-of-japan",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/yamato-the-drummers-of-japan"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-f6rt8w",
+   "title": "Jonathan Sonier - Fond d'écran",
+   "occurrences": [
+    {
+     "start": "2027-01-28T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "music",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/jonathan-sonier-fond-decran-14401",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/jonathan-sonier-fond-decran-14401"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-iaafhx",
+   "title": "Thursday Night for Laughs hosted by Derek Seguin",
+   "occurrences": [
+    {
+     "start": "2027-01-28T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/thursday-night-for-laughs-hosted-by-derek-seguin",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/thursday-night-for-laughs-hosted-by-derek-seguin"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-tbttlt",
+   "title": "Tenille Townes",
+   "occurrences": [
+    {
+     "start": "2027-01-29T20:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/tenille-townes-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/tenille-townes-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-5tif27",
+   "title": "Tenille Townes: The Living Room Tour",
+   "titleFr": "Tenille Townes: La tournée « The Living Room »",
+   "occurrences": [
+    {
+     "start": "2027-01-29T20:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/tenille-townes-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/tenille-townes-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-pxgq0y",
+   "title": "Shaun Majumder: Born Again New Canadian",
+   "occurrences": [
+    {
+     "start": "2027-01-30T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/shaun-majumder-born-again-new-canadian",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/shaun-majumder-born-again-new-canadian"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-p1lzrm",
+   "title": "Damien Robitaille - Ultraviolet",
+   "occurrences": [
+    {
+     "start": "2027-01-31T10:30:00-04:00"
+    },
+    {
+     "start": "2027-01-31T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/damien-robitaille-ultraviolet-13541",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/damien-robitaille-ultraviolet-13541"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-s50bzh",
+   "title": "Damien Robitaille",
+   "occurrences": [
+    {
+     "start": "2027-01-31T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/damien-robitaille",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/damien-robitaille"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-2ah051",
+   "title": "The ECSQ Plays Mendelssohn, Jurecka & Prokofiev (Moncton)",
+   "titleFr": "ECSQ - Mendelssohn, Jurecka & Prokofiev (Moncton)",
+   "occurrences": [
+    {
+     "start": "2027-02-03T19:30:00-04:00",
+     "end": "2027-02-03T21:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Aberdeen Cultural Centre",
+    "nameFr": "Centre culturel Aberdeen",
+    "address": "140 Botsford Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://kg.artsdata.ca/entity?uri=http%3A%2F%2Flod.footlight.io%2Fresource%2F6af51b30ce83059a273bb295",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://kg.artsdata.ca/entity?uri=http%3A%2F%2Flod.footlight.io%2Fresource%2F6af51b30ce83059a273bb295"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-q2udcy",
+   "title": "Théâtre de 4’SOUS & Motto - Tout ça",
+   "occurrences": [
+    {
+     "start": "2027-02-09T19:30:00-04:00"
+    },
+    {
+     "start": "2027-02-10T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Théâtre l’Escaouette",
+    "address": "170 Botsford Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/theatre-de-4sous-motto-tout-ca-14645",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/theatre-de-4sous-motto-tout-ca-14645"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-10fpgq",
+   "title": "Gabrielle Caron - J'ai fait deux humains",
+   "occurrences": [
+    {
+     "start": "2027-02-19T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "comedy",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/gabrielle-caron-jai-fait-deux-humains-14407",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/gabrielle-caron-jai-fait-deux-humains-14407"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-5im1qs",
+   "title": "Matilda The Musical",
+   "occurrences": [
+    {
+     "start": "2027-02-20T14:00:00-04:00"
+    },
+    {
+     "start": "2027-02-20T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-21T14:00:00-04:00"
+    },
+    {
+     "start": "2027-02-21T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-24T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-25T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-26T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-27T14:00:00-04:00"
+    },
+    {
+     "start": "2027-02-27T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-28T14:00:00-04:00"
+    },
+    {
+     "start": "2027-02-28T19:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/matilda-the-musical",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/matilda-the-musical"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-7ex2i2",
+   "title": "Sylvie Boulianne - Pu feeler ma tête",
+   "occurrences": [
+    {
+     "start": "2027-02-25T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "music",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/sylvie-boulianne-pu-feeler-ma-tete-14412",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/sylvie-boulianne-pu-feeler-ma-tete-14412"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-f82cu3",
+   "title": "Choir! Choir! Choir!",
+   "occurrences": [
+    {
+     "start": "2027-03-04T20:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/choir-choir-choir-landslide",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/choir-choir-choir-landslide"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-lg5fm9",
+   "title": "Forever Seger",
+   "occurrences": [
+    {
+     "start": "2027-03-05T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/forever-seger-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/forever-seger-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-08wcqe",
+   "title": "Hert et Rhéal LeBlanc",
+   "occurrences": [
+    {
+     "start": "2027-03-06T20:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/hert-et-rheal-leblanc",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/hert-et-rheal-leblanc"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-4pugpj",
+   "title": "Hert et Rhéal LeBlanc - Le Cow-Boy et le Tymeux",
+   "occurrences": [
+    {
+     "start": "2027-03-06T20:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://scenesfrancophones.ca/spectacles/hert-et-rheal-leblanc-le-cow-boy-et-le-tymeux-13629",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/hert-et-rheal-leblanc-le-cow-boy-et-le-tymeux-13629"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-el5gkm",
+   "title": "Caroline Raynaud - Le Téton Tardif",
+   "occurrences": [
+    {
+     "start": "2027-03-08T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://scenesfrancophones.ca/spectacles/caroline-raynaud-le-teton-tardif-13513",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/caroline-raynaud-le-teton-tardif-13513"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-jdvnzk",
+   "title": "Verdi Requiem",
+   "titleFr": "Le Requiem de Verdi",
+   "occurrences": [
+    {
+     "start": "2027-03-08T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/verdi-requiem",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/verdi-requiem"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-16dgzg",
+   "title": "By a Thread",
+   "occurrences": [
+    {
+     "start": "2027-03-09T19:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://kg.artsdata.ca/entity?uri=http%3A%2F%2Fkg.artsdata.ca%2Fresource%2FK43-7951",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://kg.artsdata.ca/entity?uri=http%3A%2F%2Fkg.artsdata.ca%2Fresource%2FK43-7951"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-awl96e",
+   "title": "One Fell Swoop Circus",
+   "occurrences": [
+    {
+     "start": "2027-03-09T19:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/one-fell-swoop-circus",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/one-fell-swoop-circus"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-z1x4hk",
+   "title": "One Fell Swoop Circus - By A Thread",
+   "occurrences": [
+    {
+     "start": "2027-03-09T19:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://scenesfrancophones.ca/spectacles/one-fell-swoop-circus-thread-13632",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/one-fell-swoop-circus-thread-13632"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-730zrc",
+   "title": "Hotel California",
+   "occurrences": [
+    {
+     "start": "2027-03-11T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/hotel-california-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/hotel-california-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-j86qft",
+   "title": "Hotel California: The Original Eagles Tribute",
+   "titleFr": "Hotel California : l'hommage original aux Eagles",
+   "occurrences": [
+    {
+     "start": "2027-03-11T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/hotel-california-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/hotel-california-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-lct6zw",
+   "title": "The Espionage Orchestra",
+   "occurrences": [
+    {
+     "start": "2027-03-12T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/the-espionage-orchestra",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/the-espionage-orchestra"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-0oari3",
+   "title": "Duo Homard",
+   "occurrences": [
+    {
+     "start": "2027-03-14T14:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/duo-homard",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/duo-homard"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-qwuvy7",
+   "title": "Pierre-André Doucet & Phoebe Robertson - Duo Homard",
+   "occurrences": [
+    {
+     "start": "2027-03-14T14:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://scenesfrancophones.ca/spectacles/pierre-andre-doucet-phoebe-robertson-duo-homard-13635",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/pierre-andre-doucet-phoebe-robertson-duo-homard-13635"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-tph9vp",
+   "title": "La tourbière - Fils manqués?",
+   "occurrences": [
+    {
+     "start": "2027-03-17T19:30:00-03:00"
+    },
+    {
+     "start": "2027-03-18T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Théâtre l’Escaouette",
+    "address": "170 Botsford Street",
+    "municipality": "moncton"
+   },
+   "category": "arts",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/la-tourbiere-fils-manques-14638",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/la-tourbiere-fils-manques-14638"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-p1uy5l",
+   "title": "Le Pays de la Sagouine - Les Forlaqueries",
+   "occurrences": [
+    {
+     "start": "2027-03-18T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "comedy",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/le-pays-de-la-sagouine-les-forlaqueries-14415",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/le-pays-de-la-sagouine-les-forlaqueries-14415"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-30qwxu",
+   "title": "Maude Landry",
+   "occurrences": [
+    {
+     "start": "2027-03-18T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/maude-landry",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/maude-landry"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-ecc5tq",
+   "title": "Maude Landry - Trop Cool",
+   "occurrences": [
+    {
+     "start": "2027-03-18T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/maude-landry-trop-cool-13638",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/maude-landry-trop-cool-13638"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-8e1k94",
+   "title": "Sandman",
+   "occurrences": [
+    {
+     "start": "2027-03-19T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/sandman-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/sandman-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-r0r02y",
+   "title": "Le Pays de la Sagouine - Nounours",
+   "occurrences": [
+    {
+     "start": "2027-03-20T14:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "learning",
+   "family": true,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/le-pays-de-la-sagouine-nounours-14430",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/le-pays-de-la-sagouine-nounours-14430"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-3ar56f",
+   "title": "Beauxmont",
+   "occurrences": [
+    {
+     "start": "2027-03-20T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/beauxmont",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/beauxmont"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-5rnyn5",
+   "title": "Beauxmont - 100 milles à l'heure",
+   "occurrences": [
+    {
+     "start": "2027-03-20T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/beauxmont-100-milles-lheure-16243",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/beauxmont-100-milles-lheure-16243"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-5tl60m",
+   "title": "Steven Page with Elm City String Quartet",
+   "occurrences": [
+    {
+     "start": "2027-03-21T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/steven-page-with-elm-city-string-quartet",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/steven-page-with-elm-city-string-quartet"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-42dr3m",
+   "title": "Figaro",
+   "occurrences": [
+    {
+     "start": "2027-03-24T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/figaro",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/figaro"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-1sscmo",
+   "title": "Dwayne Gretzky",
+   "occurrences": [
+    {
+     "start": "2027-03-31T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/dwayne-gretzky-does-the-90s",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/dwayne-gretzky-does-the-90s"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-pxsj6g",
+   "title": "Aquakultre - 1783 LIVE",
+   "occurrences": [
+    {
+     "start": "2027-04-02T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/aquakultre-1783-live",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/aquakultre-1783-live"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-4zn5i1",
+   "title": "Spandixx",
+   "occurrences": [
+    {
+     "start": "2027-04-03T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/spandixx",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/spandixx"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-ze5q7i",
+   "title": "A Taste of Ireland",
+   "occurrences": [
+    {
+     "start": "2027-04-08T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/a-taste-of-ireland",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/a-taste-of-ireland"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-7jb7ex",
+   "title": "Snowed In Comedy Tour",
+   "occurrences": [
+    {
+     "start": "2027-04-09T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/snowed-in-comedy-tour-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/snowed-in-comedy-tour-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-7dnf8z",
+   "title": "Patrice L'Ecuyer",
+   "occurrences": [
+    {
+     "start": "2027-04-10T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/patrice-lecuyer",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/patrice-lecuyer"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-8ymbae",
+   "title": "Patrice L'Ecuyer - Après seulement 32 ans d'absence sur scène",
+   "occurrences": [
+    {
+     "start": "2027-04-10T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/patrice-lecuyer-apres-seulement-32-ans-dabsence-sur-scene-13645",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/patrice-lecuyer-apres-seulement-32-ans-dabsence-sur-scene-13645"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-76f0dg",
+   "title": "The Great Canadian Comedy Caravan Tour",
+   "occurrences": [
+    {
+     "start": "2027-04-10T20:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Empress Theatre",
+    "nameFr": "Salle Empress",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/the-great-canadian-comedy-caravan-tour",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/the-great-canadian-comedy-caravan-tour"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-b1qh3l",
+   "title": "Ensemble de Jazz de l'Université de Moncton - Concert de fin d’année",
+   "occurrences": [
+    {
+     "start": "2027-04-13T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://scenesfrancophones.ca/spectacles/ensemble-de-jazz-de-luniversite-de-moncton-concert-de-fin-dannee-14433",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/ensemble-de-jazz-de-luniversite-de-moncton-concert-de-fin-dannee-14433"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-sgmbu4",
+   "title": "Kathleen Edwards",
+   "occurrences": [
+    {
+     "start": "2027-04-13T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/kathleen-edwards",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/kathleen-edwards"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-8i1w8r",
+   "title": "Hey Viola!",
+   "occurrences": [
+    {
+     "start": "2027-04-14T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/hey-viola",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://kg.artsdata.ca/entity?uri=http%3A%2F%2Fkg.artsdata.ca%2Fresource%2FK43-9859"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-x71yfg",
+   "title": "Brian Patafie's FUNNY AS PUCK",
+   "occurrences": [
+    {
+     "start": "2027-04-15T20:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Empress Theatre",
+    "nameFr": "Salle Empress",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/brian-patafies-funny-as-puck",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/brian-patafies-funny-as-puck"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-nis8sj",
+   "title": "Roxane Bruneau",
+   "occurrences": [
+    {
+     "start": "2027-04-16T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/roxane-bruneau",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/roxane-bruneau"
+    }
+   ],
+   "languages": [
+    "fr"
+   ]
+  },
+  {
+   "id": "artsdata-tv1ckb",
+   "title": "Ballet Jörgen",
+   "occurrences": [
+    {
+     "start": "2027-04-18T18:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/ballet-jorgen",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/ballet-jorgen"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-hza8cg",
+   "title": "Ballet Jörgen - Le lac des cygnes",
+   "occurrences": [
+    {
+     "start": "2027-04-18T18:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://scenesfrancophones.ca/spectacles/ballet-jorgen-le-lac-des-cygnes-13651",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/ballet-jorgen-le-lac-des-cygnes-13651"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-0mt3v5",
+   "title": "Guillaume Arsenault",
+   "occurrences": [
+    {
+     "start": "2027-04-23T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331 avenue Acadie",
+    "municipality": "dieppe"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://scenesfrancophones.ca/spectacles/guillaume-arsenault-les-plantes-continuent-de-pousser-meme-quand-tu-dors-14436",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://kg.artsdata.ca/entity?uri=http%3A%2F%2Fkg.artsdata.ca%2Fresource%2FK43-10900"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-e5h4sv",
+   "title": "Aluma - Hudu",
+   "occurrences": [
+    {
+     "start": "2027-04-28T09:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "music",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/aluma-hudu-13496",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/aluma-hudu-13496"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-9qxkp9",
+   "title": "A Whole New World",
+   "occurrences": [
+    {
+     "start": "2027-04-28T19:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": true,
+   "url": "https://capitol.nb.ca/en/tickets-events/a-whole-new-world",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/a-whole-new-world"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-1335ts",
+   "title": "Sluice - L'histoire en chanseng",
+   "occurrences": [
+    {
+     "start": "2027-04-29T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "music",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/sluice-lhistoire-en-chanseng-14437",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/sluice-lhistoire-en-chanseng-14437"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-uyz183",
+   "title": "Alain Choquette",
+   "occurrences": [
+    {
+     "start": "2027-05-01T20:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/alain-choquette",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/alain-choquette"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-9bw7rh",
+   "title": "Alain Choquette - Entre histoires et illusions",
+   "occurrences": [
+    {
+     "start": "2027-05-01T20:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/alain-choquette-entre-histoires-et-illusions-16241",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/alain-choquette-entre-histoires-et-illusions-16241"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-6xulki",
+   "title": "When You Wish Upon a Star",
+   "occurrences": [
+    {
+     "start": "2027-05-02T15:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": true,
+   "url": "https://capitol.nb.ca/en/tickets-events/when-you-wish-upon-a-star",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/when-you-wish-upon-a-star"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-2vnwna",
+   "title": "K-Hunters: Le spectacle",
+   "occurrences": [
+    {
+     "start": "2027-05-09T15:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/k-hunters-le-spectacle",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/k-hunters-le-spectacle"
+    }
+   ],
+   "languages": [
+    "fr"
+   ]
+  },
+  {
+   "id": "artsdata-i5i47h",
+   "title": "K-Hunters: The Show",
+   "occurrences": [
+    {
+     "start": "2027-05-09T18:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/k-hunters-the-show",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/k-hunters-the-show"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-x0y9mx",
+   "title": "Character in Motion",
+   "titleFr": "Caractère en mouvement",
+   "occurrences": [
+    {
+     "start": "2027-05-10T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/character-in-motion",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/character-in-motion"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-z9v2n3",
+   "title": "Aaron Matthews presents Dogs Do Magic",
+   "occurrences": [
+    {
+     "start": "2027-05-14T19:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": true,
+   "url": "https://capitol.nb.ca/en/tickets-events/aaron-matthews-presents-dogs-do-magic",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/aaron-matthews-presents-dogs-do-magic"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-0tbm9n",
+   "title": "collectionArtNB 2025-2026 Acquisition Tour",
+   "titleFr": "Tournée d'acquisition de collectionArtNB 2025-2026",
+   "occurrences": [
+    {
+     "start": "2027-05-18",
+     "allDay": true,
+     "end": "2027-08-01"
+    }
+   ],
+   "venue": {
+    "name": "Aberdeen Cultural Centre",
+    "nameFr": "Centre culturel Aberdeen",
+    "address": "140 Botsford Street",
+    "municipality": "moncton"
+   },
+   "category": "arts",
+   "family": false,
+   "url": "https://kg.artsdata.ca/entity?uri=http%3A%2F%2Flod.footlight.io%2Fresource%2F6a8884e17177d13b6a1513ce",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://kg.artsdata.ca/entity?uri=http%3A%2F%2Flod.footlight.io%2Fresource%2F6a8884e17177d13b6a1513ce"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-r53u7q",
+   "title": "The ECSQ Plays Smith, Kennedy & Glass",
+   "titleFr": "ECSQ - Smith, Kennedy & Glass",
+   "occurrences": [
+    {
+     "start": "2027-05-19T19:30:00-03:00",
+     "end": "2027-05-19T21:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Aberdeen Cultural Centre",
+    "nameFr": "Centre culturel Aberdeen",
+    "address": "140 Botsford Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://kg.artsdata.ca/entity?uri=http%3A%2F%2Flod.footlight.io%2Fresource%2F6af528c0ce83059a273bb5a1",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://kg.artsdata.ca/entity?uri=http%3A%2F%2Flod.footlight.io%2Fresource%2F6af528c0ce83059a273bb5a1"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-b4y13f",
+   "title": "Mario Tessier",
+   "occurrences": [
+    {
+     "start": "2027-05-21T20:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/mario-tessier",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/mario-tessier"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-pf67ps",
+   "title": "Mario Tessier - Champion",
+   "occurrences": [
+    {
+     "start": "2027-05-21T20:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/mario-tessier-champion-13660",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/mario-tessier-champion-13660"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-tn1f5j",
+   "title": "Jean-Michel Blais",
+   "occurrences": [
+    {
+     "start": "2027-05-22T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/jean-michel-blais",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/jean-michel-blais"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-vuwas3",
+   "title": "Jean-Michel Blais - mirador",
+   "occurrences": [
+    {
+     "start": "2027-05-22T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://scenesfrancophones.ca/spectacles/jean-michel-blais-mirador-13663",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/jean-michel-blais-mirador-13663"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-eaceo8",
+   "title": "London Town",
+   "occurrences": [
+    {
+     "start": "2027-05-23T20:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/london-town",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/london-town"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-cx8lb2",
+   "title": "Old Friends",
+   "occurrences": [
+    {
+     "start": "2027-05-26T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/old-friends",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/old-friends"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-0h4r1w",
+   "title": "Lilianne Cormier",
+   "occurrences": [
+    {
+     "start": "2027-05-27T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "music",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/lilianne-cormier-13984",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/lilianne-cormier-13984"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-le9fdl",
+   "title": "Pierre Hébert",
+   "occurrences": [
+    {
+     "start": "2027-05-28T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/pierre-hebert",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/pierre-hebert"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-yxzlib",
+   "title": "Pierre Hébert - Grandiose",
+   "occurrences": [
+    {
+     "start": "2027-05-28T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/pierre-hebert-grandiose-13666",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/pierre-hebert-grandiose-13666"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-ln74jh",
+   "title": "Of Words & Images",
+   "titleFr": "Mots & Images",
+   "occurrences": [
+    {
+     "start": "2027-05-31T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/of-words-images",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/of-words-images"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-qci7ob",
+   "title": "Steve Hofstetter",
+   "occurrences": [
+    {
+     "start": "2027-06-03T19:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/steve-hofstetter-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/steve-hofstetter-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-7opgd0",
+   "title": "Karine et Atlantic Sinfonia - Piaf",
+   "occurrences": [
+    {
+     "start": "2027-06-04T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://scenesfrancophones.ca/spectacles/karine-et-atlantic-sinfonia-piaf-16245",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/karine-et-atlantic-sinfonia-piaf-16245"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-2e6ome",
+   "title": "Karine X Atlantic Sinfonia",
+   "occurrences": [
+    {
+     "start": "2027-06-04T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331 avenue Acadie",
+    "municipality": "dieppe"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://scenesfrancophones.ca/spectacles/karine-x-atlantic-sinfonia-piaf-14440",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://kg.artsdata.ca/entity?uri=http%3A%2F%2Fkg.artsdata.ca%2Fresource%2FK43-10902"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-puyrs0",
+   "title": "The Grand Tour",
+   "occurrences": [
+    {
+     "start": "2027-06-19T19:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/the-grand-tour-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/the-grand-tour-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-pc4ljr",
+   "title": "Jacques Surette",
+   "occurrences": [
+    {
+     "start": "2027-06-24T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "La Caserne",
+    "address": "331",
+    "municipality": "dieppe"
+   },
+   "category": "music",
+   "family": false,
+   "languages": [
+    "fr"
+   ],
+   "url": "https://scenesfrancophones.ca/spectacles/jacques-surette-14442",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://scenesfrancophones.ca/spectacles/jacques-surette-14442"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-2e1853",
+   "title": "Anticipation",
+   "occurrences": [
+    {
+     "start": "2027-06-27T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/anticipation",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/anticipation"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-oyq73x",
+   "title": "Hollywood Hits",
+   "occurrences": [
+    {
+     "start": "2027-06-28T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/hollywood-hits-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/hollywood-hits-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-d9cr91",
+   "title": "World #1 Tribute to Luke Combs",
+   "occurrences": [
+    {
+     "start": "2027-09-15T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/world-1-tribute-to-luke-combs",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/world-1-tribute-to-luke-combs"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-app6uq",
+   "title": "Gypsy",
+   "occurrences": [
+    {
+     "start": "2027-09-18T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/gypsy-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/gypsy-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-3bww6b",
+   "title": "Véronic DiCaire",
+   "occurrences": [
+    {
+     "start": "2027-09-28T19:30:00-03:00"
+    },
+    {
+     "start": "2027-09-29T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/veronic-dicaire",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/veronic-dicaire"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-x6rxny",
+   "title": "Gearóid McCarthy",
+   "occurrences": [
+    {
+     "start": "2027-10-07T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/gearoid-mccarthy",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/gearoid-mccarthy"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-vmatf2",
+   "title": "Réal Béland",
+   "occurrences": [
+    {
+     "start": "2027-10-09T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/real-beland",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/real-beland"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-nna974",
+   "title": "Hells Bells",
+   "occurrences": [
+    {
+     "start": "2027-10-14T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/hells-bells-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/hells-bells-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-90dcvz",
+   "title": "Jason Cyrus LIVE!",
+   "occurrences": [
+    {
+     "start": "2027-10-16T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "festival",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/jason-cyrus-live-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/jason-cyrus-live-2027"
+    }
+   ]
+  },
+  {
+   "id": "artsdata-7tdrai",
+   "title": "Salebarbes",
+   "occurrences": [
+    {
+     "start": "2027-11-24T19:30:00-04:00"
+    },
+    {
+     "start": "2027-11-25T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/salebarbes-2027",
+   "sources": [
+    {
+     "id": "artsdata",
+     "url": "https://capitol.nb.ca/en/tickets-events/salebarbes-2027"
+    }
+   ]
+  }
+ ]
+}

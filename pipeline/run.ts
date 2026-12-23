@@ -1,0 +1,62 @@
+import type { FetchContext, Source, SourceFile, SourceStatus, StatusFile } from "./types.ts";
+import { cleanOccurrences, finish } from "./lib/normalize.ts";
+import { fileFor, readJson, removeFile, writeJson, type Paths } from "./store.ts";
+
+/** Below this many events, an empty answer from a source is believable. */
+const SUSPICIOUS_FROM = 5;
+
+export function skipReason(source: Source, env: FetchContext["env"]): string | undefined {
+  const { gate } = source;
+  if (gate.type === "key") {
+    const missing = gate.env.filter((name) => !env[name]);
+    return missing.length ? `Needs ${missing.join(", ")}` : undefined;
+  }
+  if (gate.type === "permission") {
+    return env[gate.env] === "granted" ? undefined : "Waiting for permission from the publisher";
+  }
+  return undefined;
+}
+
+/**
+ * Runs every source on its own. A failure is recorded and the last good result stays where it is.
+ * Only a complete, believable answer replaces it.
+ */
+export async function refresh(sources: Source[], ctx: FetchContext, paths: Paths): Promise<StatusFile> {
+  const previous = await readJson<StatusFile>(paths.status);
+  const attempt = ctx.now.toISOString();
+
+  const statuses = await Promise.all(
+    sources.map(async (source): Promise<SourceStatus> => {
+      const path = fileFor(source, paths);
+      const before = await readJson<SourceFile>(path);
+      const upcoming = (file?: SourceFile) => (file?.events ?? []).filter((e) => cleanOccurrences(e.occurrences, ctx.now).length).length;
+      const lastSuccess = before?.fetchedAt ?? previous?.sources.find((s) => s.id === source.id)?.lastSuccess;
+
+      const skipped = skipReason(source, ctx.env);
+      if (skipped) {
+        // Access that was taken back must not leave old content on the site.
+        await removeFile(path);
+        return { id: source.id, state: "skipped", reason: skipped, events: 0, lastAttempt: attempt };
+      }
+      try {
+        const raws = await source.fetch({ ...ctx, log: (m) => ctx.log(`${source.id}: ${m}`) });
+        const events = finish(source, raws, ctx.now);
+        if (!events.length && upcoming(before) >= SUSPICIOUS_FROM) {
+          throw new Error(`Found nothing, but ${upcoming(before)} events were expected`);
+        }
+        if (!events.length && !source.mayBeEmpty) throw new Error("Found no events");
+        await writeJson(path, { source: source.id, fetchedAt: attempt, events } satisfies SourceFile);
+        return { id: source.id, state: "ok", events: events.length, lastAttempt: attempt, lastSuccess: attempt };
+      } catch (error) {
+        const message = error instanceof Error ? error.message : String(error);
+        return { id: source.id, state: "failed", reason: message.slice(0, 200), events: upcoming(before), lastAttempt: attempt, lastSuccess };
+      }
+    }),
+  );
+
+  // After a partial run, the other sources keep the status they had.
+  const others = (previous?.sources ?? []).filter((s) => !sources.some((source) => source.id === s.id));
+  const status: StatusFile = { generatedAt: attempt, sources: [...statuses, ...others] };
+  await writeJson(paths.status, status);
+  return status;
+}

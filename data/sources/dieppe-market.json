@@ -1,0 +1,164 @@
+{
+ "source": "dieppe-market",
+ "fetchedAt": "2026-12-23T23:08:36.498Z",
+ "events": [
+  {
+   "id": "dieppe-market-ph2fmv",
+   "title": "Special Holiday Market",
+   "titleFr": "Marché spécial des Fêtes",
+   "occurrences": [
+    {
+     "start": "2026-12-23T12:00:00-04:00",
+     "end": "2026-12-23T20:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Dieppe Market",
+    "nameFr": "Marché de Dieppe",
+    "address": "232 Gauvin Road",
+    "municipality": "dieppe"
+   },
+   "category": "market",
+   "family": false,
+   "url": "https://marchedieppemarket.com/events/6aed131e799801477bd205bd?locale=en",
+   "sources": [
+    {
+     "id": "dieppe-market",
+     "url": "https://marchedieppemarket.com/events/6aed131e799801477bd205bd?locale=en"
+    }
+   ]
+  },
+  {
+   "id": "dieppe-market-gqq82h",
+   "title": "Saturday Market",
+   "titleFr": "Marché du samedi",
+   "occurrences": [
+    {
+     "start": "2027-01-02T08:00:00-04:00"
+    },
+    {
+     "start": "2027-01-09T08:00:00-04:00"
+    },
+    {
+     "start": "2027-01-16T08:00:00-04:00"
+    },
+    {
+     "start": "2027-01-23T08:00:00-04:00"
+    },
+    {
+     "start": "2027-01-30T08:00:00-04:00"
+    },
+    {
+     "start": "2027-02-06T08:00:00-04:00"
+    },
+    {
+     "start": "2027-02-13T08:00:00-04:00"
+    },
+    {
+     "start": "2027-02-20T08:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Dieppe Market",
+    "nameFr": "Marché de Dieppe",
+    "address": "232 Gauvin Road",
+    "municipality": "dieppe"
+   },
+   "category": "market",
+   "family": false,
+   "url": "https://marchedieppemarket.com/events/6aed15cb799801477bd2157c?locale=en",
+   "sources": [
+    {
+     "id": "dieppe-market",
+     "url": "https://marchedieppemarket.com/events/6aed15cb799801477bd2157c?locale=en"
+    }
+   ]
+  },
+  {
+   "id": "dieppe-market-c8i8f5",
+   "title": "Food Court",
+   "titleFr": "Aire de restauration",
+   "occurrences": [
+    {
+     "start": "2027-01-08T11:00:00-04:00"
+    },
+    {
+     "start": "2027-01-15T11:00:00-04:00"
+    },
+    {
+     "start": "2027-01-22T11:00:00-04:00"
+    },
+    {
+     "start": "2027-01-29T11:00:00-04:00"
+    },
+    {
+     "start": "2027-02-05T11:00:00-04:00"
+    },
+    {
+     "start": "2027-02-12T11:00:00-04:00"
+    },
+    {
+     "start": "2027-02-19T11:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Dieppe Market",
+    "nameFr": "Marché de Dieppe",
+    "address": "232 Gauvin Road",
+    "municipality": "dieppe"
+   },
+   "category": "market",
+   "family": false,
+   "url": "https://marchedieppemarket.com/events/6aed16db799801477bd21a6e?locale=en",
+   "sources": [
+    {
+     "id": "dieppe-market",
+     "url": "https://marchedieppemarket.com/events/6aed16db799801477bd21a6e?locale=en"
+    }
+   ]
+  },
+  {
+   "id": "dieppe-market-fwnqfb",
+   "title": "Friday Express Market",
+   "titleFr": "Marché Express du vendredi",
+   "occurrences": [
+    {
+     "start": "2027-01-08T11:00:00-04:00"
+    },
+    {
+     "start": "2027-01-15T11:00:00-04:00"
+    },
+    {
+     "start": "2027-01-22T11:00:00-04:00"
+    },
+    {
+     "start": "2027-01-29T11:00:00-04:00"
+    },
+    {
+     "start": "2027-02-05T11:00:00-04:00"
+    },
+    {
+     "start": "2027-02-12T11:00:00-04:00"
+    },
+    {
+     "start": "2027-02-19T11:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Dieppe Market",
+    "nameFr": "Marché de Dieppe",
+    "address": "232 Gauvin Road",
+    "municipality": "dieppe"
+   },
+   "category": "market",
+   "family": false,
+   "url": "https://marchedieppemarket.com/events/6aed1683799801477bd219a3?locale=en",
+   "sources": [
+    {
+     "id": "dieppe-market",
+     "url": "https://marchedieppemarket.com/events/6aed1683799801477bd219a3?locale=en"
+    }
+   ]
+  }
+ ]
+}

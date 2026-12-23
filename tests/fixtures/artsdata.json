@@ -1,0 +1,1289 @@
+{
+ "head": {
+  "vars": [
+   "event",
+   "graph",
+   "start",
+   "end",
+   "status",
+   "nameEn",
+   "nameFr",
+   "name",
+   "place",
+   "placeFr",
+   "street",
+   "city",
+   "region",
+   "url",
+   "about"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "event": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/#958_2027-01-26T19:00:00"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/capacoa/artsdata-orion/capitol-nb-ca"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-26T19:00:00"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#date",
+     "type": "literal",
+     "value": "2027-01-26"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "YAMATO - The Drummers of Japan"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "YAMATO - The Drummers of Japan"
+    },
+    "name": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "YAMATO - The Drummers of Japan"
+    },
+    "place": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Capitol Theatre"
+    },
+    "street": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "811 Main Street"
+    },
+    "city": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/en/tickets-events/yamato-the-drummers-of-japan"
+    },
+    "about": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "YAMATO (groupe de taiko) est un ensemble japonais de taiko de renommée mondiale "
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/#971_2027-01-31T19:30:00"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/capacoa/artsdata-orion/capitol-nb-ca"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-31T19:30:00"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#date",
+     "type": "literal",
+     "value": "2027-01-31"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Damien Robitaille"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Damien Robitaille"
+    },
+    "name": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Damien Robitaille"
+    },
+    "place": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Capitol Theatre"
+    },
+    "street": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "811 Main Street"
+    },
+    "city": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/en/tickets-events/damien-robitaille"
+    },
+    "about": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Damien Robitaille éblouit son public avec sa polyvalence, jonglant avec virtuosi"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/resource/K43-9966"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/core"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-26T19:00:00-04:00"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#date",
+     "type": "literal",
+     "value": "2027-01-26"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "YAMATO - The Drummers of Japan"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "YAMATO - The Drummers of Japan"
+    },
+    "name": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "YAMATO - The Drummers of Japan"
+    },
+    "place": {
+     "type": "literal",
+     "value": "Théâtre Capitol"
+    },
+    "street": {
+     "type": "literal",
+     "value": "rue Main"
+    },
+    "city": {
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/en/tickets-events/yamato-the-drummers-of-japan"
+    },
+    "about": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": " YAMATO (groupe de taiko) est un ensemble japonais de taiko de renommée mondiale"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/resource/K43-9971"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/core"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-31T19:30:00-04:00"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#date",
+     "type": "literal",
+     "value": "2027-01-31"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Damien Robitaille"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Damien Robitaille"
+    },
+    "name": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Damien Robitaille"
+    },
+    "place": {
+     "type": "literal",
+     "value": "Théâtre Capitol"
+    },
+    "street": {
+     "type": "literal",
+     "value": "rue Main"
+    },
+    "city": {
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/en/tickets-events/damien-robitaille"
+    },
+    "about": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": " Damien Robitaille éblouit son public avec sa polyvalence, jonglant avec virtuos"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/id/13541"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/capacoa/artsdata-planet-scenesfrancophones/scenesfrancophones-ca"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-31T19:30:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "name": {
+     "type": "literal",
+     "value": "Damien Robitaille - Ultraviolet"
+    },
+    "place": {
+     "type": "literal",
+     "value": "Théâtre Capitol"
+    },
+    "street": {
+     "type": "literal",
+     "value": "rue Main"
+    },
+    "city": {
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/spectacles/damien-robitaille-ultraviolet-13541"
+    },
+    "about": {
+     "type": "literal",
+     "value": "Damien Robitaille éblouit son public avec sa polyvalence, jonglant avec virtuosi"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/resource/K43-10023"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/core"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-31T19:30:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "name": {
+     "type": "literal",
+     "value": "Damien Robitaille - Ultraviolet"
+    },
+    "place": {
+     "type": "literal",
+     "value": "Théâtre Capitol"
+    },
+    "street": {
+     "type": "literal",
+     "value": "rue Main"
+    },
+    "city": {
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/spectacles/damien-robitaille-ultraviolet-13541"
+    },
+    "about": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Théâtre Capitol - 2027-01-31T10:30:00-04:00"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://lod.footlight.io/resource/6a2bc42fc5f0df3e0d8a8bf9"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/culture-creates/artsdata-planet-footlight/artsculturenb"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-26T19:00:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "YAMATO - The Drummers of Japan"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "YAMATO - The Drummers of Japan"
+    },
+    "name": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "YAMATO - The Drummers of Japan"
+    },
+    "place": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Capitol Theatre"
+    },
+    "placeFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Théâtre Capitol"
+    },
+    "street": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "811, rue Main"
+    },
+    "city": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Nouveau-Brunswick"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/en/tickets-events/yamato-the-drummers-of-japan"
+    },
+    "about": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": " YAMATO (groupe de taiko) est un ensemble japonais de taiko de renommée mondiale"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://lod.footlight.io/resource/6a2bc430c5f0df3e0d8a8c3f"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/culture-creates/artsdata-planet-footlight/artsculturenb"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-31T19:30:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Damien Robitaille"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Damien Robitaille"
+    },
+    "name": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Damien Robitaille"
+    },
+    "place": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Capitol Theatre"
+    },
+    "placeFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Théâtre Capitol"
+    },
+    "street": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "811, rue Main"
+    },
+    "city": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Nouveau-Brunswick"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/en/tickets-events/damien-robitaille"
+    },
+    "about": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": " Damien Robitaille éblouit son public avec sa polyvalence, jonglant avec virtuos"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://lod.footlight.io/resource/6a350d61f2a676fd48988bd6"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/culture-creates/artsdata-planet-footlight/artsculturenb"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-31T10:30:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Damien Robitaille - Ultraviolet "
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Damien Robitaille - Ultraviolet "
+    },
+    "name": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Damien Robitaille - Ultraviolet "
+    },
+    "place": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Capitol Theatre"
+    },
+    "placeFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Théâtre Capitol"
+    },
+    "street": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "811, rue Main"
+    },
+    "city": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Nouveau-Brunswick"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/spectacles/damien-robitaille-ultraviolet-13541"
+    },
+    "about": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": " Damien Robitaille éblouit son public avec sa polyvalence, jonglant avec virtuos"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/id/14645"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/capacoa/artsdata-planet-scenesfrancophones/scenesfrancophones-ca"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-02-10T19:30:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "name": {
+     "type": "literal",
+     "value": "Théâtre de 4’SOUS & Motto - Tout ça"
+    },
+    "place": {
+     "type": "literal",
+     "value": "théâtre l'Escaouette"
+    },
+    "street": {
+     "type": "literal",
+     "value": "rue Botsford"
+    },
+    "city": {
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/spectacles/theatre-de-4sous-motto-tout-ca-14645"
+    },
+    "about": {
+     "type": "literal",
+     "value": "Véritable trésor de la dramaturgie britannique et monologue audacieux pour une a"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/id/14646"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/capacoa/artsdata-planet-scenesfrancophones/scenesfrancophones-ca"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-02-09T19:30:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "name": {
+     "type": "literal",
+     "value": "Théâtre de 4’SOUS & Motto - Tout ça"
+    },
+    "place": {
+     "type": "literal",
+     "value": "théâtre l'Escaouette"
+    },
+    "street": {
+     "type": "literal",
+     "value": "rue Botsford"
+    },
+    "city": {
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/spectacles/theatre-de-4sous-motto-tout-ca-14646"
+    },
+    "about": {
+     "type": "literal",
+     "value": "Véritable trésor de la dramaturgie britannique et monologue audacieux pour une a"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/resource/K43-12819"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/core"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-02-10T19:30:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "name": {
+     "type": "literal",
+     "value": "Théâtre de 4’SOUS & Motto - Tout ça"
+    },
+    "place": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "théâtre l'Escaouette"
+    },
+    "placeFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "théâtre l'Escaouette"
+    },
+    "street": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "170, rue Botsford"
+    },
+    "city": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/spectacles/theatre-de-4sous-motto-tout-ca-14645"
+    },
+    "about": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "théâtre l'Escaouette - 2027-02-10T19:30:00-04:00"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/resource/K43-12820"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/core"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-02-09T19:30:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "name": {
+     "type": "literal",
+     "value": "Théâtre de 4’SOUS & Motto - Tout ça"
+    },
+    "place": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "théâtre l'Escaouette"
+    },
+    "placeFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "théâtre l'Escaouette"
+    },
+    "street": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "170, rue Botsford"
+    },
+    "city": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/spectacles/theatre-de-4sous-motto-tout-ca-14646"
+    },
+    "about": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "théâtre l'Escaouette - 2027-02-09T19:30:00-04:00"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://lod.footlight.io/resource/6af51b30ce83059a273bb295"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/culture-creates/artsdata-planet-footlight/artsculturenb"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-02-03T19:30:00-04:00"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-02-03T21:30:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The ECSQ Plays Mendelssohn, Jurecka & Prokofiev (Moncton)"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "ECSQ - Mendelssohn, Jurecka & Prokofiev (Moncton)"
+    },
+    "name": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "ECSQ - Mendelssohn, Jurecka & Prokofiev (Moncton)"
+    },
+    "place": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Aberdeen Cultural Centre"
+    },
+    "placeFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Centre culturel Aberdeen"
+    },
+    "street": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "140, rue Botsford"
+    },
+    "city": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Nouveau-Brunswick"
+    },
+    "about": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "  Pour le quatrième concert de la saison de l'ECSQ, nous avons le plaisir de vou"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/resource/K23-12997"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/core"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-02-03T19:30:00-04:00"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-02-03T21:30:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The ECSQ Plays Mendelssohn, Jurecka & Prokofiev (Moncton)"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "ECSQ - Mendelssohn, Jurecka & Prokofiev (Moncton)"
+    },
+    "name": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "ECSQ - Mendelssohn, Jurecka & Prokofiev (Moncton)"
+    },
+    "place": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Aberdeen Cultural Centre"
+    },
+    "placeFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Centre culturel Aberdeen"
+    },
+    "street": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "140, Botsford Street"
+    },
+    "city": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "about": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Aberdeen Cultural Centre - 2027-02-03T19:30:00-04:00"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/#1129_2027-01-16T19:00:00"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/capacoa/artsdata-orion/capitol-nb-ca"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-16T19:00:00"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#date",
+     "type": "literal",
+     "value": "2027-01-16"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Université de Moncton Opera Workshop"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "L'atelier d'opéra de l'Université de Moncton"
+    },
+    "name": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "L'atelier d'opéra de l'Université de Moncton"
+    },
+    "place": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Capitol Theatre"
+    },
+    "street": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "811 Main Street"
+    },
+    "city": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/en/tickets-events/universite-de-moncton-opera-workshop-2027"
+    },
+    "about": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Université de Moncton Opera Workshop invites you to discover Orphée aux enfe"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/#1129_2027-01-17T14:00:00"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/capacoa/artsdata-orion/capitol-nb-ca"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-17T14:00:00"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#date",
+     "type": "literal",
+     "value": "2027-01-17"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Université de Moncton Opera Workshop"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "L'atelier d'opéra de l'Université de Moncton"
+    },
+    "name": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "L'atelier d'opéra de l'Université de Moncton"
+    },
+    "place": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Capitol Theatre"
+    },
+    "street": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "811 Main Street"
+    },
+    "city": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/en/tickets-events/universite-de-moncton-opera-workshop-2027"
+    },
+    "about": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Université de Moncton Opera Workshop invites you to discover Orphée aux enfe"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/resource/K43-15043"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/core"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-16T19:00:00-04:00"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#date",
+     "type": "literal",
+     "value": "2027-01-16"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Université de Moncton Opera Workshop"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "L'atelier d'opéra de l'Université de Moncton"
+    },
+    "name": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "L'atelier d'opéra de l'Université de Moncton"
+    },
+    "place": {
+     "type": "literal",
+     "value": "Théâtre Capitol"
+    },
+    "street": {
+     "type": "literal",
+     "value": "rue Main"
+    },
+    "city": {
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/en/tickets-events/universite-de-moncton-opera-workshop-2027"
+    },
+    "about": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": " The Université de Moncton Opera Workshop invites you to discover Orphée aux enf"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/resource/K43-15044"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/core"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-17T14:00:00-04:00"
+    },
+    "end": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#date",
+     "type": "literal",
+     "value": "2027-01-17"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "nameEn": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Université de Moncton Opera Workshop"
+    },
+    "nameFr": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "L'atelier d'opéra de l'Université de Moncton"
+    },
+    "name": {
+     "xml:lang": "fr",
+     "type": "literal",
+     "value": "L'atelier d'opéra de l'Université de Moncton"
+    },
+    "place": {
+     "type": "literal",
+     "value": "Théâtre Capitol"
+    },
+    "street": {
+     "type": "literal",
+     "value": "rue Main"
+    },
+    "city": {
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://capitol.nb.ca/en/tickets-events/universite-de-moncton-opera-workshop-2027"
+    },
+    "about": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": " The Université de Moncton Opera Workshop invites you to discover Orphée aux enf"
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/id/16374"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/capacoa/artsdata-planet-scenesfrancophones/scenesfrancophones-ca"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-16T19:00:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "name": {
+     "type": "literal",
+     "value": "L'atelier d'opéra de l'Université de Moncton - Orphée aux enfers"
+    },
+    "place": {
+     "type": "literal",
+     "value": "Théâtre Capitol"
+    },
+    "street": {
+     "type": "literal",
+     "value": "rue Main"
+    },
+    "city": {
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/spectacles/latelier-dopera-de-luniversite-de-moncton-orphee-aux-enfers-16374"
+    },
+    "about": {
+     "type": "literal",
+     "value": "L'Atelier d'opéra de l'Université de Moncton vous invite à découvrir Orphée aux "
+    }
+   },
+   {
+    "event": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/id/16376"
+    },
+    "graph": {
+     "type": "uri",
+     "value": "http://kg.artsdata.ca/capacoa/artsdata-planet-scenesfrancophones/scenesfrancophones-ca"
+    },
+    "start": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#dateTime",
+     "type": "literal",
+     "value": "2027-01-17T14:00:00-04:00"
+    },
+    "status": {
+     "type": "uri",
+     "value": "http://schema.org/EventScheduled"
+    },
+    "name": {
+     "type": "literal",
+     "value": "L'atelier d'opéra de l'Université de Moncton - Orphée aux enfers"
+    },
+    "place": {
+     "type": "literal",
+     "value": "Théâtre Capitol"
+    },
+    "street": {
+     "type": "literal",
+     "value": "rue Main"
+    },
+    "city": {
+     "type": "literal",
+     "value": "Moncton"
+    },
+    "region": {
+     "type": "literal",
+     "value": "NB"
+    },
+    "url": {
+     "type": "uri",
+     "value": "https://scenesfrancophones.ca/spectacles/latelier-dopera-de-luniversite-de-moncton-orphee-aux-enfers-16376"
+    },
+    "about": {
+     "type": "literal",
+     "value": "L'Atelier d'opéra de l'Université de Moncton vous invite à découvrir Orphée aux "
+    }
+   }
+  ]
+ }
+}

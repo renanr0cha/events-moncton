@@ -1,0 +1,40 @@
+{
+ "kind": "Listing",
+ "data": {
+  "children": [
+   {
+    "kind": "t3",
+    "data": {
+     "title": "What's Happening in Greater Moncton - January 15-31, 2027",
+     "author": "example_poster",
+     "selftext": "Hi all, here is the list for the second half of January. Let me know if I missed something!\n\nDate & Time | Event Type | Event Information | Venue | Cost | Tickets\n:--|:--|:--|:--|:--|:--\n**Fri, Jan 15** @ 7:00 PM | Music | **The Example Trio** | Invented Pub | Free 🥳 | [Facebook](https://example.org/trio)\nSat, Jan 16 2:00 PM - 4:30 PM | Market | Winter Craft Market | Riverview Lions Club | $2 | \nJan 16-18 | Festival | Snow Days<br>Outdoor rink, sleigh rides | Various | $5-$12.50 | [Info](https://example.org/snow)\n | Comedy | Late Laughs \\| Open Stage | The Cellar | By donation | TBA\nSun, Jan 24, 7-9 PM | Hockey | ~~Moncton Example vs. Saint John Sample~~ | Avenir Centre | $18 to $40 | [Tickets](https://example.org/game)\nsometime in January | Other | Not a real date | Somewhere | ? | \n\n^(This list is made by hand.)\n",
+     "permalink": "/r/moncton/comments/abc123/whats_happening/",
+     "created_utc": 1799668800,
+     "removed_by_category": null
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "title": "What's happening with the roads in Moncton?",
+     "author": "someone",
+     "selftext": "No table here",
+     "permalink": "/r/moncton/comments/def456/roads/",
+     "created_utc": 1799668800,
+     "removed_by_category": null
+    }
+   },
+   {
+    "kind": "t3",
+    "data": {
+     "title": "What's Happening in Greater Moncton - June 2026",
+     "author": "example_poster",
+     "selftext": "Hi all, here is the list for the second half of January. Let me know if I missed something!\n\nDate & Time | Event Type | Event Information | Venue | Cost | Tickets\n:--|:--|:--|:--|:--|:--\n**Fri, Jan 15** @ 7:00 PM | Music | **The Example Trio** | Invented Pub | Free 🥳 | [Facebook](https://example.org/trio)\nSat, Jan 16 2:00 PM - 4:30 PM | Market | Winter Craft Market | Riverview Lions Club | $2 | \nJan 16-18 | Festival | Snow Days<br>Outdoor rink, sleigh rides | Various | $5-$12.50 | [Info](https://example.org/snow)\n | Comedy | Late Laughs \\| Open Stage | The Cellar | By donation | TBA\nSun, Jan 24, 7-9 PM | Hockey | ~~Moncton Example vs. Saint John Sample~~ | Avenir Centre | $18 to $40 | [Tickets](https://example.org/game)\nsometime in January | Other | Not a real date | Somewhere | ? | \n\n^(This list is made by hand.)\n",
+     "permalink": "/r/moncton/comments/old111/old/",
+     "created_utc": 1780272000,
+     "removed_by_category": null
+    }
+   }
+  ]
+ }
+}
