@@ -1,0 +1,67 @@
+---
+import { SOURCES } from "../../pipeline/sources/index.ts";
+import Page from "../layouts/Page.astro";
+import { about } from "../lib/about.ts";
+import { status } from "../lib/data.ts";
+import { updatedText } from "../lib/format.ts";
+import { CONTACT, t, type Lang } from "../lib/i18n.ts";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const s = about[lang];
+const rows = SOURCES.flatMap((source) => {
+  const state = status?.sources.find((x) => x.id === source.id);
+  if (!state || (state.state === "skipped" && source.gate.type !== "open") || (source.id === "community" && !state.events)) return [];
+  return [{ source, state }];
+});
+const report = (subject: string) => `mailto:${CONTACT}?subject=${encodeURIComponent(subject)}`;
+---
+
+<Page lang={lang} title={t[lang].nav.about} description={s.intro} page={{ page: "about" }}>
+  <div class="hero small">
+    <h1>{s.title}</h1>
+    <p>{s.intro}</p>
+  </div>
+  <div class="wrap prose">
+    <h2>{s.sources.title}</h2>
+    {s.sources.text.map((p) => <p>{p}</p>)}
+    <div class="table" tabindex="0" role="region" aria-labelledby="sources-caption">
+      <table>
+        <caption id="sources-caption">{s.sources.caption}</caption>
+        <thead>
+          <tr>
+            <th scope="col">{s.sources.source}</th>
+            <th scope="col">{s.sources.method}</th>
+            <th scope="col" class="num">{s.sources.events}</th>
+            <th scope="col">{s.sources.checked}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            rows.map(({ source, state }) => (
+              <tr>
+                <th scope="row"><a href={source.homepage} rel="noopener">{source.name[lang]}</a></th>
+                <td>{source.method[lang]}</td>
+                <td class="num">{state.events}</td>
+                <td>
+                  {state.lastSuccess ? updatedText(state.lastSuccess, lang) : s.sources.never}
+                  {state.state === "failed" && <strong class="notice">{s.sources.failed}</strong>}
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p>{s.sources.after}</p>
+    {s.sections.map((section) => (
+      <Fragment>
+        <h2 id={section.id}>{section.title}</h2>
+        {section.text.map((p) => <p>{p}</p>)}
+        {section.mail && <p><a href={report(section.mail)}>{CONTACT}</a></p>}
+      </Fragment>
+    ))}
+  </div>
+</Page>

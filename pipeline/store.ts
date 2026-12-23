@@ -12,11 +12,13 @@ export interface Paths {
   status: string;
 }
 
-export const PATHS: Paths = {
-  repo: join(ROOT, "data/sources"),
-  cache: join(ROOT, ".cache/sources"),
-  status: join(ROOT, "data/status.json"),
-};
+export const pathsIn = (root: string): Paths => ({
+  repo: join(root, "data/sources"),
+  cache: join(root, ".cache/sources"),
+  status: join(root, "data/status.json"),
+});
+
+export const PATHS = pathsIn(ROOT);
 
 export const fileFor = (source: Pick<Source, "id" | "storage">, paths = PATHS) => join(paths[source.storage], `${source.id}.json`);
 

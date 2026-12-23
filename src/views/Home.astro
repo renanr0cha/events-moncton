@@ -1,0 +1,31 @@
+---
+import Page from "../layouts/Page.astro";
+import Days from "../components/Days.astro";
+import Filters from "../components/Filters.astro";
+import Tide from "../components/Tide.astro";
+import { dateRange, daysOf, events, items, ongoing, TODAY, updatedAt } from "../lib/data.ts";
+import { updatedText } from "../lib/format.ts";
+import { t, type Lang } from "../lib/i18n.ts";
+import { DAYS } from "../lib/tide.ts";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const s = t[lang];
+const all = items(events);
+const days = daysOf(all);
+---
+
+<Page lang={lang} title={s.heading} description={s.tagline} page={{ page: "home" }}>
+  <div class="hero">
+    <h1>{s.heading}</h1>
+    <p>{s.lead}</p>
+  </div>
+  <Tide lang={lang} label={s.tide.label} dates={dateRange(TODAY, DAYS)} days={days} />
+  <div class="wrap">
+    <Filters lang={lang} count={events.length} />
+    <Days lang={lang} days={days} ongoing={ongoing(all)} empty={s.filters.none} />
+    <p class="updated">{s.footer.updated}{lang === "fr" ? " : " : ": "}<time datetime={updatedAt}>{updatedText(updatedAt, lang)}</time></p>
+  </div>
+</Page>

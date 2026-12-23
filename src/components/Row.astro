@@ -1,0 +1,45 @@
+---
+import { dateOf } from "../../pipeline/lib/time.ts";
+import type { Item } from "../lib/data.ts";
+import { dayMonth, isSpan, placeLine, priceText, timeRange, titleLang, titleOf, venueOf } from "../lib/format.ts";
+import { t, type Lang } from "../lib/i18n.ts";
+import { href } from "../lib/urls.ts";
+
+interface Props {
+  lang: Lang;
+  item: Item;
+}
+const { lang, item } = Astro.props;
+const { event, occurrence: o } = item;
+const s = t[lang];
+const time = isSpan(o) ? s.event.until(dayMonth(dateOf(o.end!), lang)) : timeRange(o, lang) || s.event.noTime;
+const price = priceText(event.price, lang);
+/** Names in the other language, so that a search finds them too. */
+const other = (lang === "fr" ? [event.title, event.venue.name] : [event.titleFr, event.venue.nameFr])
+  .filter((name) => name && name !== titleOf(event, lang) && name !== venueOf(event, lang))
+  .join(" ");
+---
+
+<li
+  class:list={["row", { off: event.status === "cancelled" }]}
+  data-id={event.id}
+  data-kind={event.category}
+  data-place={event.venue.municipality}
+  data-free={event.price?.free ? "" : undefined}
+  data-family={event.family ? "" : undefined}
+  data-start={o.start}
+  data-end={o.end}
+  data-other={other || undefined}
+>
+  <span class:list={["row-time", { vague: o.allDay && !isSpan(o) }]}>{time}</span>
+  <span class="row-main">
+    <a href={href({ page: "event", event }, lang)} lang={titleLang(event, lang)}>{titleOf(event, lang)}</a>
+    {event.status && <strong class="notice">{s.event.status[event.status]}</strong>}
+    {event.registration === "full" && <strong class="notice">{s.event.registrationText.full}</strong>}
+    <span class="row-place">{placeLine(event, lang)}</span>
+  </span>
+  <span class="row-facts">
+    <span>{s.category[event.category]}</span>
+    {price && <span class:list={{ free: event.price?.free }}>{price}</span>}
+  </span>
+</li>
