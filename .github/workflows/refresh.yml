@@ -1,0 +1,113 @@
+name: Refresh events
+
+# Reads the sources, saves the result in data/, builds the site and publishes it to GitHub Pages.
+# Before Pages is enabled the build still runs, and only the publishing part is skipped.
+
+on:
+  schedule:
+    # 5:17 in winter, 6:17 in summer, Moncton time. Off the hour, when GitHub is less busy.
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "docs/**", "README.md"]
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      pages: ${{ steps.pages.outputs.enabled }}
+      # "failure" even though the job goes on, because of continue-on-error.
+      sources: ${{ steps.sources.outcome }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+
+      # Sources whose terms do not allow keeping their content in git live here instead.
+      - uses: actions/cache@v6.1.0
+        with:
+          path: .cache/sources
+          key: sources-${{ github.run_id }}
+          restore-keys: sources-
+
+      - name: Read the sources
+        id: sources
+        continue-on-error: true
+        env:
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          REDDIT_USER_AGENT: ${{ secrets.REDDIT_USER_AGENT }}
+          CITY_OF_MONCTON_PERMISSION: ${{ vars.CITY_OF_MONCTON_PERMISSION }}
+          # A push may bring a new community table. That is a file, so no website is visited.
+          ONLY: ${{ github.event_name == 'push' && 'community' || '' }}
+        run: npm run refresh -- $ONLY
+
+      - name: Save the result
+        run: |
+          git add data
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Refresh events"
+          git pull --rebase
+          git push
+
+      - name: Is GitHub Pages enabled?
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if url=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .html_url 2>/dev/null); then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+            echo "SITE_URL=$(node -p 'new URL(process.argv[1]).origin' "$url")" >> "$GITHUB_ENV"
+            echo "BASE_PATH=$(node -p 'new URL(process.argv[1]).pathname' "$url")" >> "$GITHUB_ENV"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "GitHub Pages is not enabled, so nothing is published. See docs/OWNER-STEPS.md." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v5.0.1
+        if: steps.pages.outputs.enabled == 'true'
+        with:
+          path: dist
+
+  publish:
+    needs: refresh
+    if: needs.refresh.outputs.pages == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5.0.1
+
+  # The good data is saved and published by now. This turns the run red so that somebody looks.
+  sources:
+    name: All sources could be read
+    needs: [refresh, publish]
+    if: ${{ !cancelled() && needs.refresh.outputs.sources == 'failure' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::At least one source could not be read. Its last good list is still on the site. The summary of the refresh job says which one."
+          exit 1

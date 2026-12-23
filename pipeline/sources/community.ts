@@ -36,7 +36,7 @@ export const community: Source = {
   gate: { type: "open" },
   storage: "repo",
   priority: 40,
-  mayBeEmpty: true,
+  mayBeEmpty: "always",
   async fetch({ log }) {
     const files = (await readdir(INBOX).catch(() => [])).filter((f) => f.endsWith(".md") && f !== "README.md");
     const events: RawEvent[] = [];

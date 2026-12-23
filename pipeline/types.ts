@@ -144,8 +144,11 @@ export interface Source {
   priority: number;
   /** This source collects from others, so it can hold the same event twice. */
   aggregator?: boolean;
-  /** Returning nothing is normal for this source. */
-  mayBeEmpty?: boolean;
+  /**
+   * Returning nothing is normal for this source. A sudden drop to nothing is still taken for a
+   * failure, except with "always": that is for files the owner deletes on purpose.
+   */
+  mayBeEmpty?: boolean | "always";
   /** Returns null when there is nothing to do, for example an empty inbox. */
   fetch(ctx: FetchContext): Promise<RawEvent[]>;
 }

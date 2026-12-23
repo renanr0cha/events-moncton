@@ -1,6 +1,6 @@
 {
  "source": "library",
- "fetchedAt": "2026-12-23T23:08:36.498Z",
+ "fetchedAt": "2026-12-23T23:31:26.134Z",
  "events": [
   {
    "id": "library-azf3uz",
@@ -257,6 +257,8 @@
    "languages": [
     "en"
    ],
+   "ages": "18+",
+   "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -1965,7 +1967,7 @@
     "free": true
    },
    "languages": [
-    "en"
+    "fr"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",

@@ -16,10 +16,12 @@ if (unknown.length) {
 }
 
 const now = new Date();
+const sources = only.length ? SOURCES.filter((s) => only.includes(s.id)) : SOURCES;
 const status = await refresh(
-  only.length ? SOURCES.filter((s) => only.includes(s.id)) : SOURCES,
+  sources,
   { now, http: createHttp(), env: process.env, log: (m) => console.log(`  ${m}`) },
   PATHS,
+  SOURCES,
 );
 const events = await loadEvents(now);
 
@@ -28,4 +30,4 @@ const report = [`${events.length} events after joining duplicates`, "", "| Sourc
 console.log(report);
 if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `${report}\n`);
 
-process.exitCode = status.sources.some((s) => s.state === "failed") ? 1 : 0;
+process.exitCode = status.sources.some((s) => s.state === "failed" && sources.some((source) => source.id === s.id)) ? 1 : 0;

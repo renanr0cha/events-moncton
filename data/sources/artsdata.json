@@ -1,6 +1,6 @@
 {
  "source": "artsdata",
- "fetchedAt": "2026-12-23T23:13:28.597Z",
+ "fetchedAt": "2026-12-23T23:31:26.134Z",
  "events": [
   {
    "id": "artsdata-1gejdp",
@@ -123,7 +123,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "stage",
+   "category": "comedy",
    "family": false,
    "url": "https://capitol.nb.ca/en/tickets-events/savage-society",
    "sources": [
@@ -1599,7 +1599,7 @@
     "address": "331 avenue Acadie",
     "municipality": "dieppe"
    },
-   "category": "music",
+   "category": "stage",
    "family": false,
    "url": "https://scenesfrancophones.ca/spectacles/guillaume-arsenault-les-plantes-continuent-de-pousser-meme-quand-tu-dors-14436",
    "sources": [
@@ -1750,7 +1750,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "stage",
+   "category": "music",
    "family": true,
    "url": "https://capitol.nb.ca/en/tickets-events/when-you-wish-upon-a-star",
    "sources": [

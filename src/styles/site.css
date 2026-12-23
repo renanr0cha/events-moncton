@@ -312,6 +312,15 @@ h2 {
   .tide svg {
     animation: bore 1.1s cubic-bezier(0.3, 0, 0.2, 1) backwards;
   }
+  /* The numbers wait for the water. */
+  .tide-count {
+    animation: surface 0.3s 0.85s backwards;
+  }
+  @keyframes surface {
+    from {
+      opacity: 0;
+    }
+  }
   @keyframes bore {
     from {
       clip-path: inset(0 100% 0 0);
@@ -482,7 +491,7 @@ button:hover,
 }
 .row {
   display: grid;
-  grid-template-columns: 5.6rem 1fr;
+  grid-template-columns: 5.6rem minmax(0, 1fr);
   gap: 0.1rem 0.9rem;
   padding: 0.65rem 1.1rem;
 }
@@ -495,6 +504,9 @@ button:hover,
 .row-time.vague,
 .vague {
   color: var(--silt);
+}
+.row-main {
+  overflow-wrap: break-word;
 }
 .row-main > a {
   font-weight: 650;
@@ -547,7 +559,7 @@ button:hover,
 
 @media (min-width: 48rem) {
   .day {
-    grid-template-columns: 13rem 1fr;
+    grid-template-columns: 13rem minmax(0, 1fr);
     gap: 2rem;
   }
   .day h2 {
@@ -560,16 +572,9 @@ button:hover,
     display: block;
   }
   .row {
-    grid-template-columns: 8.5rem 1fr 13rem;
+    grid-template-columns: 8.5rem minmax(0, 1fr);
     gap: 0 1.5rem;
     padding: 0.75rem 1.5rem;
-  }
-  .row-facts {
-    grid-column: auto;
-    display: grid;
-    align-content: start;
-    justify-items: start;
-    line-height: 1.45;
   }
   .filters {
     grid-template-columns: minmax(14rem, 1.6fr) 5fr;
@@ -582,6 +587,18 @@ button:hover,
     grid-column: auto;
     display: grid;
     grid-template-columns: 1.3fr 1fr 1fr auto;
+  }
+}
+@media (min-width: 64rem) {
+  .row {
+    grid-template-columns: 8.5rem minmax(0, 1fr) 13rem;
+  }
+  .row-facts {
+    grid-column: auto;
+    display: grid;
+    align-content: start;
+    justify-items: start;
+    line-height: 1.45;
   }
 }
 @media (min-width: 48rem) and (max-width: 63.99rem) {

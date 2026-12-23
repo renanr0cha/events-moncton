@@ -151,6 +151,21 @@ describe("a source that fails", () => {
     const status = await refresh([source(async () => [], { mayBeEmpty: true })], ctx, paths);
     expect(status.sources[0]).toMatchObject({ state: "failed", events: 6 });
   });
+  it("believes an empty folder of files the owner manages", async () => {
+    await refresh([source(many, { mayBeEmpty: "always" })], ctx, paths);
+    const status = await refresh([source(async () => [], { mayBeEmpty: "always" })], ctx, paths);
+    expect(status.sources[0]).toMatchObject({ state: "ok", events: 0 });
+  });
+  it("leaves the rest alone when only some sources run", async () => {
+    const all = [source(many), source(many, { id: "y" })];
+    await refresh(all, ctx, paths);
+    const later = { ...ctx, now: new Date(NOW.getTime() + 3600000) };
+    const status = await refresh([all[1]!], later, paths, all);
+    expect(status.generatedAt).toBe(NOW.toISOString());
+    expect(status.sources.map((s) => [s.id, s.lastAttempt])).toEqual([["x", NOW.toISOString()], ["y", later.now.toISOString()]]);
+    const gone = await refresh([all[1]!], later, paths, [all[1]!]);
+    expect(gone.sources.map((s) => s.id)).toEqual(["y"]);
+  });
   it("does not stop the others", async () => {
     const status = await refresh([source(async () => Promise.reject(new Error("no"))), source(many, { id: "y" })], ctx, paths);
     expect(status.sources.map((s) => s.state)).toEqual(["failed", "ok"]);

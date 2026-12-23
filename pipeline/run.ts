@@ -19,9 +19,10 @@ export function skipReason(source: Source, env: FetchContext["env"]): string | u
 
 /**
  * Runs every source on its own. A failure is recorded and the last good result stays where it is.
- * Only a complete, believable answer replaces it.
+ * Only a complete, believable answer replaces it. `all` is every source there is, when `sources`
+ * is only some of them.
  */
-export async function refresh(sources: Source[], ctx: FetchContext, paths: Paths): Promise<StatusFile> {
+export async function refresh(sources: Source[], ctx: FetchContext, paths: Paths, all = sources): Promise<StatusFile> {
   const previous = await readJson<StatusFile>(paths.status);
   const attempt = ctx.now.toISOString();
 
@@ -41,7 +42,7 @@ export async function refresh(sources: Source[], ctx: FetchContext, paths: Paths
       try {
         const raws = await source.fetch({ ...ctx, log: (m) => ctx.log(`${source.id}: ${m}`) });
         const events = finish(source, raws, ctx.now);
-        if (!events.length && upcoming(before) >= SUSPICIOUS_FROM) {
+        if (!events.length && source.mayBeEmpty !== "always" && upcoming(before) >= SUSPICIOUS_FROM) {
           throw new Error(`Found nothing, but ${upcoming(before)} events were expected`);
         }
         if (!events.length && !source.mayBeEmpty) throw new Error("Found no events");
@@ -54,9 +55,12 @@ export async function refresh(sources: Source[], ctx: FetchContext, paths: Paths
     }),
   );
 
-  // After a partial run, the other sources keep the status they had.
-  const others = (previous?.sources ?? []).filter((s) => !sources.some((source) => source.id === s.id));
-  const status: StatusFile = { generatedAt: attempt, sources: [...statuses, ...others] };
+  // After a partial run the other sources keep the status they had, and "last updated" does not move.
+  const known = [...statuses, ...(previous?.sources ?? []).filter((s) => !statuses.some((x) => x.id === s.id))];
+  const status: StatusFile = {
+    generatedAt: (sources.length < all.length && previous?.generatedAt) || attempt,
+    sources: all.flatMap((source) => known.find((s) => s.id === source.id) ?? []),
+  };
   await writeJson(paths.status, status);
   return status;
 }
