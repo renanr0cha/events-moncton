@@ -1,12 +1,8 @@
 import { defineConfig } from "astro/config";
 
-// Both are set by the workflow for GitHub Pages and by build arguments for Docker.
-const site = process.env.SITE_URL || "http://localhost:4321";
-const base = process.env.BASE_PATH || "/";
-
 export default defineConfig({
-  site,
-  base,
+  // The one place for the address of the site: canonical links, feeds, calendar files, sitemap.
+  site: process.env.SITE_URL || "https://events.northedge.app",
   output: "static",
   trailingSlash: "always",
   // Styles and scripts stay in files so the pages work under a strict Content-Security-Policy.

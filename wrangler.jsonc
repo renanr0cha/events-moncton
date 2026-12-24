@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Only files: no Worker script runs, and requests for static files are free.
+  "name": "events-moncton",
+  "compatibility_date": "2026-12-23",
+  "assets": {
+    "directory": "./dist",
+    // dist/404.html, with status 404. Folders get their slash at the end, which is the default.
+    "not_found_handling": "404-page"
+  },
+  // The custom domain is set in the dashboard. Before that, the site answers on workers.dev, where
+  // public/_headers keeps it out of search engines.
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "send_metrics": false
+}

@@ -1,11 +1,13 @@
 name: Refresh events
 
-# Reads the sources, saves the result in data/, builds the site and publishes it to GitHub Pages.
-# Before Pages is enabled the build still runs, and only the publishing part is skipped.
+# Reads the sources, builds the site, sends it to Cloudflare, and saves what was read in data/.
+# Without the two Cloudflare secrets everything still runs, and only the sending is skipped.
 
 on:
   schedule:
     # 5:17 in winter, 6:17 in summer, Moncton time. Off the hour, when GitHub is less busy.
+    # GitHub only runs this from the default branch, and writes to whoever last changed this line
+    # when a run fails.
     - cron: "17 9 * * *"
   workflow_dispatch:
   push:
@@ -25,9 +27,7 @@ jobs:
     timeout-minutes: 30
     permissions:
       contents: write
-      pages: read
     outputs:
-      pages: ${{ steps.pages.outputs.enabled }}
       # "failure" even though the job goes on, because of continue-on-error.
       sources: ${{ steps.sources.outcome }}
     steps:
@@ -38,7 +38,7 @@ jobs:
           cache: npm
       - run: npm ci
 
-      # Sources whose terms do not allow keeping their content in git live here instead.
+      # Sources whose content should not be kept in git live here instead.
       - uses: actions/cache@v6.1.0
         with:
           path: .cache/sources
@@ -54,11 +54,50 @@ jobs:
           REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
           REDDIT_USER_AGENT: ${{ secrets.REDDIT_USER_AGENT }}
           CITY_OF_MONCTON_PERMISSION: ${{ vars.CITY_OF_MONCTON_PERMISSION }}
+          COMMUNITY_SHEET: ${{ vars.COMMUNITY_SHEET }}
+          COMMUNITY_SHEET_CREDIT: ${{ vars.COMMUNITY_SHEET_CREDIT }}
           # A push may bring a new community table. That is a file, so no website is visited.
           ONLY: ${{ github.event_name == 'push' && 'community' || '' }}
         run: npm run refresh -- $ONLY
 
+      - name: Build the site
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          CLOUDFLARE_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_ANALYTICS_TOKEN }}
+        run: npm run build
+
+      - name: Can it be published?
+        id: cloudflare
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          MAIN: ${{ github.ref_name == github.event.repository.default_branch }}
+        run: |
+          if [ "$MAIN" != "true" ]; then
+            message="Not published: only the default branch is."
+          elif [ -z "$TOKEN" ] || [ -z "$ACCOUNT" ]; then
+            message="Not published: the secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID are not set. See docs/OWNER-STEPS.md."
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "::notice::$message"
+          echo "$message" >> "$GITHUB_STEP_SUMMARY"
+
+      # Sent from here and not built by Cloudflare from git, because some sources are not in git.
+      - name: Publish to Cloudflare
+        if: steps.cloudflare.outputs.ready == 'true'
+        uses: cloudflare/wrangler-action@953926a2e2182532811c01a25e53647d93bf07c0 # v4.1.3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy
+
+      # Last, so that a branch that refuses the push does not keep the site from being updated.
+      # data/status.json changes on every daily run, so there is a commit every day. That also shows
+      # GitHub that the repository is in use: it stops the schedule of public ones after 60 quiet days.
       - name: Save the result
+        if: ${{ !cancelled() }}
         run: |
           git add data
           if git diff --cached --quiet; then exit 0; fi
@@ -67,47 +106,13 @@ jobs:
           git pull --rebase
           git push
 
-      - name: Is GitHub Pages enabled?
-        id: pages
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          if url=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .html_url 2>/dev/null); then
-            echo "enabled=true" >> "$GITHUB_OUTPUT"
-            echo "SITE_URL=$(node -p 'new URL(process.argv[1]).origin' "$url")" >> "$GITHUB_ENV"
-            echo "BASE_PATH=$(node -p 'new URL(process.argv[1]).pathname' "$url")" >> "$GITHUB_ENV"
-          else
-            echo "enabled=false" >> "$GITHUB_OUTPUT"
-            echo "GitHub Pages is not enabled, so nothing is published. See docs/OWNER-STEPS.md." >> "$GITHUB_STEP_SUMMARY"
-          fi
-
-      - run: npm run build
-      - uses: actions/upload-pages-artifact@v5.0.1
-        if: steps.pages.outputs.enabled == 'true'
-        with:
-          path: dist
-
-  publish:
-    needs: refresh
-    if: needs.refresh.outputs.pages == 'true'
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - id: deploy
-        uses: actions/deploy-pages@v5.0.1
-
   # The good data is saved and published by now. This turns the run red so that somebody looks.
   sources:
-    name: All sources could be read
-    needs: [refresh, publish]
+    name: All sources answered
+    needs: refresh
     if: ${{ !cancelled() && needs.refresh.outputs.sources == 'failure' }}
     runs-on: ubuntu-latest
     steps:
       - run: |
-          echo "::error::At least one source could not be read. Its last good list is still on the site. The summary of the refresh job says which one."
+          echo "::error::A source could not be read, or has had no events for days. Its last good list is still on the site. The summary of the refresh job says which one and why."
           exit 1
