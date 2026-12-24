@@ -61,7 +61,7 @@
   }
  },
  "0h4r1w": {
-  "hash": "1d3tiu",
+  "hash": "bt0oqo",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-0h4r1w",
@@ -73,7 +73,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -149,7 +149,7 @@
   }
  },
  "10fpgq": {
-  "hash": "qin1am",
+  "hash": "x5n53k",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-10fpgq",
@@ -161,7 +161,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -179,7 +179,7 @@
   }
  },
  "1335ts": {
-  "hash": "wedlbl",
+  "hash": "tiznxz",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-1335ts",
@@ -191,7 +191,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -1383,7 +1383,7 @@
   }
  },
  "7ex2i2": {
-  "hash": "1jcgcv",
+  "hash": "onx8jl",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-7ex2i2",
@@ -1395,7 +1395,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -1493,7 +1493,7 @@
   }
  },
  "7opgd0": {
-  "hash": "v53b7o",
+  "hash": "pt63ca",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-7opgd0",
@@ -1505,7 +1505,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -2289,7 +2289,7 @@
   }
  },
  "az4j13": {
-  "hash": "5b43rs",
+  "hash": "ij1a5j",
   "changed": "2026-12-23",
   "event": {
    "id": "library-az4j13",
@@ -2316,7 +2316,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2367,7 +2367,7 @@
   }
  },
  "b1qh3l": {
-  "hash": "yko6ey",
+  "hash": "gsf6xg",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-b1qh3l",
@@ -2379,7 +2379,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -3149,7 +3149,7 @@
   }
  },
  "e5h4sv": {
-  "hash": "649kzr",
+  "hash": "np8cmx",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-e5h4sv",
@@ -3161,7 +3161,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -3255,7 +3255,7 @@
   }
  },
  "ek8rp2": {
-  "hash": "btq68s",
+  "hash": "uplaqy",
   "changed": "2026-12-23",
   "event": {
    "id": "library-ek8rp2",
@@ -3284,6 +3284,8 @@
    "languages": [
     "en"
    ],
+   "ages": "18+",
+   "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -3294,7 +3296,7 @@
   }
  },
  "el5gkm": {
-  "hash": "ravpv8",
+  "hash": "4p0e66",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-el5gkm",
@@ -3306,7 +3308,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -3348,7 +3350,7 @@
   }
  },
  "f6rt8w": {
-  "hash": "ln3dwr",
+  "hash": "ca92x9",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-f6rt8w",
@@ -3360,7 +3362,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -4164,7 +4166,7 @@
   }
  },
  "lcf830": {
-  "hash": "6k0ek3",
+  "hash": "5u7j9s",
   "changed": "2026-12-23",
   "event": {
    "id": "library-lcf830",
@@ -4191,7 +4193,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -4921,7 +4923,7 @@
   }
  },
  "p1uy5l": {
-  "hash": "gxjru3",
+  "hash": "7siaft",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-p1uy5l",
@@ -4933,7 +4935,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -5021,7 +5023,7 @@
   }
  },
  "pc4ljr": {
-  "hash": "l3pbxg",
+  "hash": "b3hw6a",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-pc4ljr",
@@ -5033,7 +5035,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -5385,7 +5387,7 @@
   }
  },
  "r0r02y": {
-  "hash": "u0f8j8",
+  "hash": "ai57ra",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-r0r02y",
@@ -5397,7 +5399,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "learning",
@@ -5477,7 +5479,7 @@
   }
  },
  "rqkij9": {
-  "hash": "vozmnw",
+  "hash": "n53osm",
   "changed": "2026-12-23",
   "event": {
    "id": "artsdata-rqkij9",
@@ -5489,7 +5491,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
