@@ -22,6 +22,6 @@ const { lang, page } = Astro.props;
 
 {page.page === "home" && <Home lang={lang} />}
 {(page.page === "today" || page.page === "weekend" || page.page === "month" || page.page === "topic") && <List lang={lang} page={page} />}
-{page.page === "event" && <Event lang={lang} event={page.event} />}
+{page.page === "event" && <Event lang={lang} event={page.event} past={page.past ?? false} />}
 {page.page === "subscribe" && <Subscribe lang={lang} />}
 {page.page === "about" && <About lang={lang} />}

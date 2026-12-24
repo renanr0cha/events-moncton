@@ -1,4 +1,4 @@
-import { events, months, TOPIC_LIST } from "./data.ts";
+import { events, months, past, TOPIC_LIST } from "./data.ts";
 import type { PageRef } from "./urls.ts";
 
 export const allPages: PageRef[] = [
@@ -10,4 +10,5 @@ export const allPages: PageRef[] = [
   ...months.map((month) => ({ page: "month" as const, month })),
   ...TOPIC_LIST.map((topic) => ({ page: "topic" as const, topic })),
   ...events.map((event) => ({ page: "event" as const, event })),
+  ...past.map((event) => ({ page: "event" as const, event, past: true })),
 ];

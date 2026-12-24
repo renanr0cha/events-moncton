@@ -1,10 +1,15 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import ICAL from "ical.js";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import type { EventRecord } from "../pipeline/types.ts";
 import { clock, describe as sentence, dayMonth, placeLine, priceText, timeRange, titleLang } from "../src/lib/format.ts";
 import { fold, googleUrl, toIcs } from "../src/lib/ics.ts";
-import { eventJsonLd } from "../src/lib/jsonld.ts";
+import { eventGraph, listGraph } from "../src/lib/jsonld.ts";
+import { GET as robots } from "../src/pages/robots.txt.ts";
 import { level, LEVELS, tidePath } from "../src/lib/tide.ts";
+
+vi.stubEnv("SITE", "https://site.example");
 
 const event: EventRecord = {
   id: "abc123def456",
@@ -83,16 +88,67 @@ describe("calendar files", () => {
 });
 
 describe("search engine data", () => {
-  it("has one event for each date", () => {
-    const graph = (eventJsonLd(event, "en", "https://site.example/e/") as { "@graph": Record<string, unknown>[] })["@graph"];
-    expect(graph).toHaveLength(2);
-    expect(graph[0]).toMatchObject({
+  type Nodes = Record<string, unknown>[];
+  const nodes = (over: Partial<EventRecord> = {}, lang: "en" | "fr" = "en") => (eventGraph({ ...event, ...over }, lang, "https://site.example/e/") as { "@graph": Nodes })["@graph"];
+
+  it("has one event for each date, as Google asks", () => {
+    const [first, second, crumbs] = nodes();
+    expect(first).toMatchObject({
       "@type": "Event",
+      name: event.title,
       startDate: "2027-01-15T19:30:00-04:00",
+      endDate: "2027-01-15T21:00:00-04:00",
       eventStatus: "https://schema.org/EventScheduled",
-      offers: { lowPrice: 20, highPrice: 35.5, priceCurrency: "CAD" },
-      location: { address: { addressLocality: "Moncton", addressRegion: "NB" } },
+      offers: { "@type": "Offer", price: 20, priceCurrency: "CAD", url: event.url },
+      location: { "@type": "Place", name: "Capitol Theatre", address: { "@type": "PostalAddress", streetAddress: "811 Main Street", addressLocality: "Moncton", addressRegion: "NB", addressCountry: "CA" } },
     });
+    // No time is known, so there is none.
+    expect(second).toMatchObject({ startDate: "2027-07-01", endDate: "2027-07-03" });
+    expect(crumbs).toMatchObject({ "@type": "BreadcrumbList" });
+  });
+  it("tells about the event and not about its date and place, which have their own fields", () => {
+    expect(nb(String(nodes()[0]!.description))).toBe("Theatre and dance: Soirée; contes, légendes. Language: French. $20 to $35.50.");
+    expect(nb(String(nodes({}, "fr")[0]!.description))).toBe("Théâtre et danse : Soirée; contes, légendes. Langue : français. De 20 $ à 35,50 $.");
+  });
+  it("says what is cancelled, sold out or free, and leaves out what is not known", () => {
+    expect(nodes({ status: "cancelled" })[0]).toMatchObject({ eventStatus: "https://schema.org/EventCancelled", startDate: "2027-01-15T19:30:00-04:00" });
+    expect(nodes({ registration: "soldout" })[0]).toMatchObject({ offers: { availability: "https://schema.org/SoldOut" } });
+    expect(nodes({ price: { free: true } })[0]).toMatchObject({ isAccessibleForFree: true, offers: { price: 0 } });
+    const [bare] = nodes({ price: undefined, venue: { name: "", municipality: "dieppe" } });
+    expect(bare).not.toHaveProperty("offers");
+    expect(bare).not.toHaveProperty("organizer");
+    expect(bare!.location).not.toHaveProperty("name");
+  });
+  it("names the organizer when the source is the organizer", () => {
+    expect(nodes({ sources: [{ id: "library", url: "https://example.org" }] }, "fr")[0]).toMatchObject({ organizer: { "@type": "Organization", name: "Bibliothèque publique de Moncton" } });
+  });
+  it("points from a list to the pages of its events, once each", () => {
+    const [page] = (listGraph("Comedy", "https://site.example/comedy/", [event, event], "en") as { "@graph": Nodes })["@graph"];
+    expect(page).toMatchObject({ "@type": "CollectionPage", mainEntity: { "@type": "ItemList", numberOfItems: 1, itemListElement: [{ position: 1, url: expect.stringMatching(/^https:.*\/event\/soiree-contes-legendes-def456\/$/) as string }] } });
+  });
+});
+
+describe("robots.txt", () => {
+  it("lets everybody in and names the sitemap", async () => {
+    const text = await ((await robots({} as never)) as Response).text();
+    expect(text).toMatch(/^User-agent: \*\nAllow: \/\n/);
+    expect(text).not.toMatch(/disallow|noindex/i);
+    for (const name of ["OAI-SearchBot", "Claude-SearchBot", "PerplexityBot", "Googlebot", "bingbot"]) expect(text).toContain(`User-agent: ${name}\n`);
+    expect(text).toContain("Sitemap: https://site.example/sitemap.xml");
+  });
+});
+
+describe("what Cloudflare sends", () => {
+  const rules = readFileSync(join(import.meta.dirname, "../public/_headers"), "utf8");
+  it("keeps to the limits, and replaces instead of joining the cache rule", () => {
+    for (const line of rules.split("\n")) expect(line.length).toBeLessThan(2000);
+    const blocks = rules.split(/\n(?=\S)/).filter((b) => /Cache-Control:/.test(b));
+    expect(blocks).toHaveLength(4);
+    for (const block of blocks.filter((b) => !b.startsWith("/*\n"))) expect(block).toMatch(/! Cache-Control\n/);
+  });
+  it("lets scripts in from this site and from Web Analytics only", () => {
+    expect(/script-src ([^;]+);/.exec(rules)?.[1]).toBe("'self' https://static.cloudflareinsights.com/beacon.min.js");
+    expect(/connect-src ([^;]+);/.exec(rules)?.[1]).toBe("'self' https://cloudflareinsights.com");
   });
 });
 

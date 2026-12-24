@@ -121,4 +121,17 @@ export function describe(e: EventRecord, lang: Lang): string {
   return parts.filter(Boolean).map((p) => String(p).replace(/\.$/, "")).join(". ") + ".";
 }
 
+/** What the event is, for places that show its date and address on their own. */
+export function details(e: EventRecord, lang: Lang): string {
+  const s = t[lang];
+  const colon = lang === "fr" ? " : " : ": ";
+  const parts = [
+    `${s.category[e.category]}${colon}${titleOf(e, lang)}`,
+    e.languages && `${s.event.language}${colon}${languages(e.languages, lang)}`,
+    e.ages && `${s.event.ages}${colon}${e.ages}`,
+    priceText(e.price, lang),
+  ];
+  return parts.filter(Boolean).map((p) => String(p).replace(/\.$/, "")).join(". ") + ".";
+}
+
 export const hostOf = (url: string) => new URL(url).hostname.replace(/^www\./, "");

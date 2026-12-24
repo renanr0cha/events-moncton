@@ -9,7 +9,7 @@ export type PageRef =
   | { page: "today" | "weekend" }
   | { page: "month"; month: string }
   | { page: "topic"; topic: Topic }
-  | { page: "event"; event: EventRecord };
+  | { page: "event"; event: EventRecord; past?: boolean };
 
 const FIXED: Record<Lang, Record<"home" | "today" | "weekend" | "subscribe" | "about", string>> = {
   en: { home: "", today: "today", weekend: "weekend", subscribe: "subscribe", about: "about" },
@@ -33,7 +33,7 @@ export const TOPICS: Record<Topic, Record<Lang, string>> = {
 /** The end of the id depends on the title and place only, so an address stays the same. */
 export const eventSlug = (e: EventRecord) => `${slug(e.title, 60)}-${e.id.slice(-6)}`;
 
-/** Path inside the site, without the base and without slashes around it. */
+/** Path inside the site, without slashes around it. */
 export function pathOf(ref: PageRef, lang: Lang): string {
   const root = lang === "fr" ? "fr/" : "";
   switch (ref.page) {
@@ -48,13 +48,11 @@ export function pathOf(ref: PageRef, lang: Lang): string {
   }
 }
 
-const BASE = import.meta.env.BASE_URL.replace(/\/$/, "");
-
-/** Address of a file such as "calendar.ics", with the base path of the site. */
-export const fileUrl = (path: string) => `${BASE}/${path}`;
+/** Address of a file such as "calendar.ics". */
+export const fileUrl = (path: string) => `/${path}`;
 export const href = (ref: PageRef, lang: Lang) => {
   const path = pathOf(ref, lang);
-  return path ? `${BASE}/${path}/` : `${BASE}/`;
+  return path ? `/${path}/` : "/";
 };
 export const absolute = (path: string) => new URL(path, import.meta.env.SITE).href;
 

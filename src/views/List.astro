@@ -6,7 +6,8 @@ import Tide from "../components/Tide.astro";
 import { dateRange, daysOf, events, inTopic, items, monthDates, months, ongoing, TODAY, weekendDays, weekendOf, type Day, type Item } from "../lib/data.ts";
 import { dayMonth, monthName, monthYear, fullDate } from "../lib/format.ts";
 import { t, type Lang } from "../lib/i18n.ts";
-import { feedName, fileUrl, href, type PageRef } from "../lib/urls.ts";
+import { listGraph } from "../lib/jsonld.ts";
+import { absolute, feedName, fileUrl, href, type PageRef } from "../lib/urls.ts";
 
 interface Props {
   lang: Lang;
@@ -23,6 +24,8 @@ interface Intro {
 }
 interface View {
   title: string;
+  /** For search results. Gets the number of events in the list. */
+  text: (n: number) => string;
   intro: string;
   empty: string;
   days: Day[];
@@ -38,6 +41,7 @@ function view(): View {
     case "today":
       return {
         title: s.views.today.title,
+        text: (n) => s.seo.todayText(fullDate(TODAY, lang), n),
         intro: s.views.today.intro(fullDate(TODAY, lang)),
         empty: s.views.today.empty,
         days: daysOf(all, TODAY, TODAY),
@@ -48,12 +52,13 @@ function view(): View {
     case "weekend": {
       const [now, next] = [0, 1].map((ahead) => {
         const { friday, sunday } = weekendOf(TODAY, ahead);
-        return { from: friday, to: sunday, text: s.views.weekend.intro(dayMonth(friday, lang), dayMonth(sunday, lang)) };
-      }) as [Intro, Intro];
+        return { from: friday, to: sunday, days: [dayMonth(friday, lang), dayMonth(sunday, lang)] as const, text: s.views.weekend.intro(dayMonth(friday, lang), dayMonth(sunday, lang)) };
+      }) as [Intro & { days: readonly [string, string] }, Intro];
       return {
         title: s.views.weekend.title,
+        text: (n) => s.seo.weekendText(...now.days, n),
         intro: now.text,
-        intros: [now, next],
+        intros: [now, next].map(({ from, to, text }) => ({ from, to, text })),
         empty: s.views.weekend.empty,
         days: weekendDays(all),
         later: weekendDays(all, 1),
@@ -64,6 +69,7 @@ function view(): View {
       const current = page.month === TODAY.slice(0, 7);
       return {
         title: s.views.month.title(monthYear(page.month, lang)),
+        text: (n) => s.seo.monthText(monthYear(page.month, lang), n),
         intro: s.views.month.intro,
         empty: s.views.month.empty,
         days: daysOf(all, current ? TODAY : `${page.month}-01`, `${page.month}-31`),
@@ -73,8 +79,10 @@ function view(): View {
     }
     case "topic": {
       const list = items(events.filter((e) => inTopic(e, page.topic)));
+      const title = page.topic === "free" ? s.views.free.title : page.topic === "family" ? s.views.family.title : s.categoryTitle[page.topic];
       return {
-        title: page.topic === "free" ? s.views.free.title : page.topic === "family" ? s.views.family.title : s.categoryTitle[page.topic],
+        title,
+        text: (n) => s.seo.topicText(title, n),
         intro: page.topic === "free" ? s.views.free.intro : page.topic === "family" ? s.views.family.intro : s.views.kindIntro,
         empty: s.views.emptyKind,
         days: daysOf(list),
@@ -84,9 +92,10 @@ function view(): View {
   }
 }
 const v = view();
+const listed = [...(v.ongoing ?? []), ...v.days.flatMap((day) => day.items)].map((i) => i.event);
 ---
 
-<Page lang={lang} title={v.title} description={`${v.title}. ${s.tagline}`} page={page}>
+<Page lang={lang} title={v.title} description={v.text(new Set(listed).size)} page={page} jsonLd={listGraph(v.title, absolute(href(page, lang)), listed, lang)}>
   <div class="hero small">
     <h1>{v.title}</h1>
     <p data-intro={v.intros && JSON.stringify(v.intros)}>{v.intro}</p>

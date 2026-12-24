@@ -1,4 +1,5 @@
 ---
+import { isFull } from "../../pipeline/lib/normalize.ts";
 import { dateOf } from "../../pipeline/lib/time.ts";
 import type { Item } from "../lib/data.ts";
 import { dayMonth, isSpan, placeLine, priceText, timeRange, titleLang, titleOf, venueOf } from "../lib/format.ts";
@@ -35,7 +36,7 @@ const other = (lang === "fr" ? [event.title, event.venue.name] : [event.titleFr,
   <span class="row-main">
     <a href={href({ page: "event", event }, lang)} lang={titleLang(event, lang)}>{titleOf(event, lang)}</a>
     {event.status && <strong class="notice">{s.event.status[event.status]}</strong>}
-    {event.registration === "full" && <strong class="notice">{s.event.registrationText.full}</strong>}
+    {isFull(event) && <strong class="notice">{s.event.registrationText[event.registration!]}</strong>}
     <span class="row-place">{placeLine(event, lang)}</span>
   </span>
   <span class="row-facts">

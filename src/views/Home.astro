@@ -6,6 +6,7 @@ import Tide from "../components/Tide.astro";
 import { dateRange, daysOf, events, items, ongoing, TODAY, updatedAt } from "../lib/data.ts";
 import { updatedText } from "../lib/format.ts";
 import { t, type Lang } from "../lib/i18n.ts";
+import { homeGraph } from "../lib/jsonld.ts";
 import { DAYS } from "../lib/tide.ts";
 
 interface Props {
@@ -17,7 +18,7 @@ const all = items(events);
 const days = daysOf(all);
 ---
 
-<Page lang={lang} title={s.heading} description={s.tagline} page={{ page: "home" }}>
+<Page lang={lang} title={s.seo.home} description={s.seo.homeText(events.length)} page={{ page: "home" }} jsonLd={homeGraph(all.map((i) => i.event), lang)}>
   <div class="hero">
     <h1>{s.heading}</h1>
     <p>{s.lead}</p>
