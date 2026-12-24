@@ -58,8 +58,16 @@ kept in git, apart from a few old rows that the tests use.
 A source is checked strictly. A renamed column, a new kind of tab name, a date that cannot be read or
 a page that is not what it should be makes the source fail as a whole: its last good list stays on the
 site and the job turns red. The job also turns red when a source still answers but has had no events
-for 14 days (10 for the community sheet). The About page shows when each source last answered. If the
-daily job itself stops, every page says so after three days.
+for 14 days (10 for the community sheet).
+
+A site that refuses the program (401, 403, 429 or 451) is different: some of them turn away GitHub's
+servers, and there is nothing to fix. Its last good list stays, the job summary and the About page say
+that it was refused, and the job only turns red once it has not been read for 14 days. That goes for
+the sources that are open to everybody. Where a key or somebody's agreement is behind it, a refusal
+turns the job red at once.
+
+The About page shows when each source last answered. If the daily job itself stops, every page says
+so after three days.
 
 ### Events that are over
 

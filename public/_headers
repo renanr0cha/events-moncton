@@ -1,8 +1,9 @@
 # Sent by Cloudflare with every file. Rules run in the order of their paths, not of these lines.
-# The two cloudflareinsights.com addresses are for Cloudflare Web Analytics, which only loads when
-# CLOUDFLARE_ANALYTICS_TOKEN is set.
+# The two cloudflareinsights.com addresses are for Cloudflare Web Analytics. The script is allowed by
+# host and not by path: Cloudflare can add its own copy to a page on the way out, and that one comes
+# from beacon.min.js/v<hash>, which changes with every version.
 /*
-  Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com/beacon.min.js; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   Strict-Transport-Security: max-age=31536000
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY

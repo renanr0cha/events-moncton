@@ -114,5 +114,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          echo "::error::A source could not be read, or has had no events for days. Its last good list is still on the site. The summary of the refresh job says which one and why."
+          echo "::error::A source could not be read, or has refused us or had no events for days. Its last good list is still on the site. The summary of the refresh job says which one and why."
           exit 1

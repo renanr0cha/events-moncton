@@ -51,6 +51,7 @@ const sections = [...s.sections, { ...s.privacy, text: [s.privacy.host, analytic
                 <td>
                   {state.lastSuccess ? updatedText(state.lastSuccess, lang) : s.sources.never}
                   {state.state === "failed" && <strong class="notice">{s.sources.failed}</strong>}
+                  {state.state === "refused" && <strong class="notice">{s.sources.refused}</strong>}
                   {state.emptySince && <strong class="notice">{s.sources.quiet(dayMonth(dateOf(instantToLocalIso(new Date(state.emptySince))), lang))}</strong>}
                 </td>
               </tr>

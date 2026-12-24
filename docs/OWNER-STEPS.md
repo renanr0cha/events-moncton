@@ -66,6 +66,9 @@ These are for the whole domain in Cloudflare, and some would change what this si
   that you are told: **GitHub settings > Notifications > System > Actions**.
 - **A source that goes silent** turns the run red as well, after 14 days without events (10 for the
   community sheet). The About page shows when each one last answered.
+- **A source that refuses the job** keeps its last good list, is marked `refused` in the summary of the
+  `refresh` job, and turns the run red once it has not been read for 14 days. The Dieppe Market does
+  this to GitHub's servers.
 - **The schedule itself.** In public repositories GitHub stops schedules after 60 days without
   activity. The daily run saves its result in a commit, so there is activity every day. GitHub does
   not say in writing whether commits by its own bot count. We found a public repository with nothing
@@ -169,4 +172,5 @@ something off:
 
 The site keeps the last good events. The summary of the `refresh` job says which source failed and
 why. Once is usually their server. Several days in a row means that the site changed: fix or remove
-that source.
+that source. "Not read for 14 days" means that the site refuses the job: ask the publisher for a way
+in, or remove that source.
