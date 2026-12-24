@@ -1,0 +1,49 @@
+---
+import { addDays, weekday } from "../../pipeline/lib/time.ts";
+import { TODAY, type Day, type Item } from "../lib/data.ts";
+import { headingDate } from "../lib/format.ts";
+import { t, type Lang } from "../lib/i18n.ts";
+import Row from "./Row.astro";
+
+interface Props {
+  lang: Lang;
+  days: Day[];
+  ongoing?: Item[];
+  /** Days that are in the page for when it is read later than it was built. The script shows them. */
+  later?: Day[];
+  empty: string;
+}
+const { lang, days, ongoing = [], later = [], empty } = Astro.props;
+const s = t[lang];
+const relative = (date: string) => (date === TODAY ? s.relative.today : date === addDays(TODAY, 1) ? s.relative.tomorrow : "");
+const year = TODAY.slice(0, 4);
+---
+
+<div class="days" data-days data-today={s.relative.today} data-tomorrow={s.relative.tomorrow}>
+  {
+    [...days.map((day) => ({ day, wait: false })), ...later.map((day) => ({ day, wait: true }))].map(({ day, wait }) => {
+      const [name, date] = headingDate(day.date, lang, day.date.slice(0, 4) !== year);
+      return (
+        <section class:list={["day", { weekend: [0, 6].includes(weekday(day.date)) }]} id={`d-${day.date}`} data-date={day.date} data-later={wait ? "" : undefined} hidden={wait} aria-labelledby={`h-${day.date}`}>
+          <h2 id={`h-${day.date}`}>
+            <span class="day-near" data-near>{relative(day.date)}</span>
+            <span class="day-name">{name}</span> <span class="day-date">{date}</span>
+          </h2>
+          <ul class="rows">
+            {day.items.map((item) => (
+              <Row lang={lang} item={item} />
+            ))}
+          </ul>
+        </section>
+      );
+    })
+  }
+  <section class="day still" id="still" data-still hidden={!ongoing.length} aria-labelledby="h-still">
+    <h2 id="h-still"><span class="day-name">{s.views.ongoing}</span></h2>
+    <ul class="rows">{ongoing.map((item) => <Row lang={lang} item={item} />)}</ul>
+  </section>
+  <p class="empty" data-empty hidden={days.length > 0}>{empty}</p>
+</div>
+<script>
+  import "../scripts/list.ts";
+</script>

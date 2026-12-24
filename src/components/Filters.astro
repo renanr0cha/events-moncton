@@ -1,0 +1,55 @@
+---
+import { CATEGORIES, MUNICIPALITIES } from "../../pipeline/types.ts";
+import { TODAY, TOPIC_LIST } from "../lib/data.ts";
+import { topicName } from "../lib/format.ts";
+import { t, type Lang } from "../lib/i18n.ts";
+import { href } from "../lib/urls.ts";
+
+interface Props {
+  lang: Lang;
+  count: number;
+}
+const { lang, count } = Astro.props;
+const s = t[lang].filters;
+---
+
+{/* Without scripts the same choices are plain pages. */}
+<nav class="kinds no-script" aria-label={t[lang].views.browse}>
+  <ul>{TOPIC_LIST.map((topic) => <li><a href={href({ page: "topic", topic }, lang)}>{topicName(topic, lang)}</a></li>)}</ul>
+</nav>
+
+<form class="filters needs-script" role="search" aria-label={s.label} data-filters data-one={s.one} data-many={s.many} data-none={s.none}>
+  <div class="field field-search">
+    <label for="q">{s.search}</label>
+    <input id="q" name="q" type="search" autocomplete="off" placeholder={s.searchHint} />
+  </div>
+  <button type="button" class="more" aria-expanded="false" aria-controls="more-filters" data-more>{s.more}</button>
+  <div class="field-more" id="more-filters">
+    <div class="field">
+      <label for="kind">{s.kind}</label>
+      <select id="kind" name="kind">
+        <option value="">{s.anyKind}</option>
+        {CATEGORIES.map((c) => <option value={c}>{t[lang].category[c]}</option>)}
+      </select>
+    </div>
+    <div class="field">
+      <label for="place">{s.place}</label>
+      <select id="place" name="place">
+        <option value="">{s.anyPlace}</option>
+        {MUNICIPALITIES.map((m) => <option value={m}>{t[lang].city[m]}</option>)}
+      </select>
+    </div>
+    <div class="field">
+      <label for="from">{s.from}</label>
+      <input id="from" name="from" type="date" min={TODAY} />
+    </div>
+    <div class="checks">
+      <label><input type="checkbox" name="free" value="1" /> {s.free}</label>
+      <label><input type="checkbox" name="family" value="1" /> {s.family}</label>
+    </div>
+  </div>
+  <p class="found">
+    <span role="status" data-count>{s.count(count)}</span>
+    <button type="reset" class="clear" hidden data-clear>{s.clear}</button>
+  </p>
+</form>

@@ -1,0 +1,104 @@
+{
+ "source": "downtown",
+ "fetchedAt": "2026-12-24T01:52:02.680Z",
+ "events": [
+  {
+   "id": "downtown-30835o",
+   "title": "2026 Grand Year-End Gala – Caribbean Glow Night-Grand Gala De Fin D’année 2026 – Nuit Éclat Caribéen",
+   "occurrences": [
+    {
+     "start": "2026-12-26T20:00:00-04:00",
+     "end": "2026-12-27T01:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Crowne Plaza Downtown Moncton",
+    "address": "1005 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "festival",
+   "family": false,
+   "url": "https://allevents.in/moncton/2026-grand-year-end-gala-caribbean-glow-night-grand-gala-de-fin-dann%C3%89e-2026-nuit-%C3%89clat-carib%C3%89en-tick/80003118753003",
+   "sources": [
+    {
+     "id": "downtown",
+     "url": "https://downtownmoncton.com/event/2026-grand-year-end-gala-caribbean-glow-night-grand-gala-de-fin-dannee-2026-nuit-eclat-caribeen/"
+    }
+   ]
+  },
+  {
+   "id": "downtown-avn5x5",
+   "title": "New Year’s Eve Family Fun Fest",
+   "occurrences": [
+    {
+     "start": "2026-12-31T12:00:00-04:00",
+     "end": "2027-01-01T00:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Downtown Moncton",
+    "nameFr": "Centre-ville de Moncton",
+    "municipality": "moncton"
+   },
+   "category": "festival",
+   "family": true,
+   "url": "https://www.moncton.ca/en/things-do/events/calendar/new-years-eve-family-fun-fest",
+   "sources": [
+    {
+     "id": "downtown",
+     "url": "https://downtownmoncton.com/event/new-years-eve-family-fun-fest/"
+    }
+   ]
+  },
+  {
+   "id": "downtown-ykdjrm",
+   "title": "HubCap Comedy Festival 2027",
+   "occurrences": [
+    {
+     "start": "2027-01-20",
+     "allDay": true,
+     "end": "2027-01-30"
+    }
+   ],
+   "venue": {
+    "name": "Downtown Moncton",
+    "nameFr": "Centre-ville de Moncton",
+    "municipality": "moncton"
+   },
+   "category": "comedy",
+   "family": false,
+   "url": "https://hubcapcomedyfestival.ca/",
+   "sources": [
+    {
+     "id": "downtown",
+     "url": "https://downtownmoncton.com/event/hubcap-comedy-festival-2027/"
+    }
+   ]
+  },
+  {
+   "id": "downtown-j86qft",
+   "title": "Hotel California: The Original Eagles Tribute",
+   "occurrences": [
+    {
+     "start": "2027-03-11T19:30:00-04:00",
+     "end": "2027-03-11T21:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Capitol Theatre",
+    "nameFr": "Théâtre Capitol",
+    "address": "811 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://capitol.nb.ca/en/tickets-events/hotel-california-2027",
+   "sources": [
+    {
+     "id": "downtown",
+     "url": "https://downtownmoncton.com/event/hotel-california-the-original-eagles-tribute/"
+    }
+   ]
+  }
+ ]
+}

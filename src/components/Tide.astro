@@ -1,0 +1,46 @@
+---
+import { dayNumber, shortWeekday } from "../lib/format.ts";
+import { t, type Lang } from "../lib/i18n.ts";
+import { COLUMN, HEIGHT, level, tidePath } from "../lib/tide.ts";
+import { TODAY, type Day } from "../lib/data.ts";
+import { weekday } from "../../pipeline/lib/time.ts";
+
+interface Props {
+  lang: Lang;
+  label: string;
+  dates: string[];
+  days: Day[];
+}
+const { lang, label, dates, days } = Astro.props;
+const s = t[lang];
+const counts = dates.map((d) => days.find((day) => day.date === d)?.items.length ?? 0);
+const most = Math.max(...counts);
+const levels = counts.map((c) => level(c, most));
+---
+
+<nav class="tide" aria-label={label} data-tide data-one={s.tide.one} data-many={s.tide.many} data-none={s.tide.none}>
+  <div class="tide-scroll">
+    <div class:list={["tide-chart", `tide-${dates.length > 21 ? "month" : "weeks"}`]}>
+      <svg viewBox={`0 0 ${dates.length * COLUMN} ${HEIGHT}`} preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path class="tide-back" d={tidePath(levels, true)}></path>
+        <path class="tide-water" d={tidePath(levels, true)}></path>
+        <path class="tide-foam" d={tidePath(levels, false)}></path>
+      </svg>
+      <ol>
+        {
+          dates.map((date, i) => (
+            <li class:list={["tide-day", `lv-${levels[i]}`, { weekend: [0, 6].includes(weekday(date)), now: date === TODAY }]} data-date={date}>
+              <a href={counts[i] ? `#d-${date}` : undefined} >
+                <span class="tide-date">
+                  <span>{shortWeekday(date, lang)}</span> <b>{dayNumber(date)}</b>
+                </span>
+                <span class="tide-count">{counts[i] || ""}</span>
+                <span class="unseen" data-word>{counts[i] ? s.tide.word(counts[i]!) : s.tide.none}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </div>
+</nav>

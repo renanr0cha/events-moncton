@@ -1,0 +1,47 @@
+---
+import Page from "../layouts/Page.astro";
+import { TOPIC_LIST } from "../lib/data.ts";
+import { topicName } from "../lib/format.ts";
+import { t, type Lang } from "../lib/i18n.ts";
+import { absolute, feedName, fileUrl, type Topic } from "../lib/urls.ts";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const s = t[lang].subscribe;
+const feeds = (["all", ...TOPIC_LIST] as (Topic | "all")[]).map((topic) => ({
+  name: topic === "all" ? s.everything : topicName(topic, lang),
+  url: absolute(fileUrl(feedName(topic, lang))),
+}));
+---
+
+<Page lang={lang} title={s.title} description={s.intro} page={{ page: "subscribe" }}>
+  <div class="hero small">
+    <h1>{s.title}</h1>
+    <p>{s.intro}</p>
+  </div>
+  <div class="wrap prose">
+    <h2>{s.how}</h2>
+    <ol>{s.steps.map((step) => <li>{step}</li>)}</ol>
+    <p>{s.note}</p>
+    <h2>{s.feedsTitle}</h2>
+    <ul class="feeds">
+      {
+        feeds.map(({ name, url }) => (
+          <li>
+            <strong>{name}</strong>
+            <code>{url}</code>
+            <span>
+              <button type="button" class="needs-script" data-copy={url} data-done={s.copied} aria-label={`${s.copy} (${name})`}>{s.copy}</button>
+              <a href={url.replace(/^https?:/, "webcal:")} aria-label={`${s.open} (${name})`}>{s.open}</a>
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</Page>
+<script>
+  import "../scripts/copy.ts";
+</script>

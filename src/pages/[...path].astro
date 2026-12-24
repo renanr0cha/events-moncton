@@ -1,0 +1,27 @@
+---
+import type { GetStaticPaths } from "astro";
+import About from "../views/About.astro";
+import Event from "../views/Event.astro";
+import Home from "../views/Home.astro";
+import List from "../views/List.astro";
+import Subscribe from "../views/Subscribe.astro";
+import { LANGS, type Lang } from "../lib/i18n.ts";
+import { allPages } from "../lib/pages.ts";
+import { pathOf, type PageRef } from "../lib/urls.ts";
+
+// Every page of the site, in both languages, comes from this file.
+export const getStaticPaths = (() =>
+  LANGS.flatMap((lang) => allPages.map((page) => ({ params: { path: pathOf(page, lang) || undefined }, props: { lang, page } })))) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+  page: PageRef;
+}
+const { lang, page } = Astro.props;
+---
+
+{page.page === "home" && <Home lang={lang} />}
+{(page.page === "today" || page.page === "weekend" || page.page === "month" || page.page === "topic") && <List lang={lang} page={page} />}
+{page.page === "event" && <Event lang={lang} event={page.event} past={page.past ?? false} />}
+{page.page === "subscribe" && <Subscribe lang={lang} />}
+{page.page === "about" && <About lang={lang} />}

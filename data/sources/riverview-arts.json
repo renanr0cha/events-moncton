@@ -1,0 +1,207 @@
+{
+ "source": "riverview-arts",
+ "fetchedAt": "2026-12-24T01:52:02.680Z",
+ "events": [
+  {
+   "id": "riverview-arts-s3xp1z",
+   "title": "Banff Mountain Film Festival",
+   "occurrences": [
+    {
+     "start": "2027-01-30T19:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Riverview Arts Centre",
+    "nameFr": "Centre des arts de Riverview",
+    "address": "400 Whitepine Road",
+    "municipality": "riverview"
+   },
+   "category": "arts",
+   "family": false,
+   "url": "https://riverviewartscentre.tuxedobillet.com/main/lennie-gallant-2026",
+   "sources": [
+    {
+     "id": "riverview-arts",
+     "url": "https://riverviewartscentre.ca/upcoming-events/"
+    }
+   ]
+  },
+  {
+   "id": "riverview-arts-nzdxsh",
+   "title": "Outlaws Tribute",
+   "occurrences": [
+    {
+     "start": "2027-02-07T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Riverview Arts Centre",
+    "nameFr": "Centre des arts de Riverview",
+    "address": "400 Whitepine Road",
+    "municipality": "riverview"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://riverviewartscentre.tuxedobillet.com/main/highwaymen-show-great-outlaws-tribute",
+   "sources": [
+    {
+     "id": "riverview-arts",
+     "url": "https://riverviewartscentre.ca/upcoming-events/"
+    }
+   ]
+  },
+  {
+   "id": "riverview-arts-gncwvu",
+   "title": "Classic Albums Live Performs: The Cars – The Cars",
+   "occurrences": [
+    {
+     "start": "2027-02-10T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Riverview Arts Centre",
+    "nameFr": "Centre des arts de Riverview",
+    "address": "400 Whitepine Road",
+    "municipality": "riverview"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://riverviewartscentre.tuxedobillet.com/main/classic-albums-live-performs-the-cars-the-cars",
+   "sources": [
+    {
+     "id": "riverview-arts",
+     "url": "https://riverviewartscentre.ca/upcoming-events/"
+    }
+   ]
+  },
+  {
+   "id": "riverview-arts-ux9r0j",
+   "title": "The Barra MacNeils – In Concert",
+   "occurrences": [
+    {
+     "start": "2027-03-18T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Riverview Arts Centre",
+    "nameFr": "Centre des arts de Riverview",
+    "address": "400 Whitepine Road",
+    "municipality": "riverview"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://riverviewartscentre.tuxedobillet.com/main/the-barra-macneils",
+   "sources": [
+    {
+     "id": "riverview-arts",
+     "url": "https://riverviewartscentre.ca/upcoming-events/"
+    }
+   ]
+  },
+  {
+   "id": "riverview-arts-vum8li",
+   "title": "An Acoustic Evening with The Grapes of Wrath With Special Guest Kylie Fox",
+   "occurrences": [
+    {
+     "start": "2027-04-03T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Riverview Arts Centre",
+    "nameFr": "Centre des arts de Riverview",
+    "address": "400 Whitepine Road",
+    "municipality": "riverview"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://riverviewartscentre.tuxedobillet.com/main/an-acoustic-evening-with-the-grapes-of-wrath-with-special-guest-kylie-fox",
+   "sources": [
+    {
+     "id": "riverview-arts",
+     "url": "https://riverviewartscentre.ca/upcoming-events/"
+    }
+   ]
+  },
+  {
+   "id": "riverview-arts-63ou6z",
+   "title": "Disney’s Frozen The Musical",
+   "occurrences": [
+    {
+     "start": "2027-04-15T19:00:00-03:00"
+    },
+    {
+     "start": "2027-04-16T19:00:00-03:00"
+    },
+    {
+     "start": "2027-04-17T19:00:00-03:00"
+    },
+    {
+     "start": "2027-04-18T13:00:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Riverview Arts Centre",
+    "nameFr": "Centre des arts de Riverview",
+    "address": "400 Whitepine Road",
+    "municipality": "riverview"
+   },
+   "category": "stage",
+   "family": true,
+   "url": "https://riverviewartscentre.tuxedobillet.com/main/disneys-frozen-the-musical",
+   "sources": [
+    {
+     "id": "riverview-arts",
+     "url": "https://riverviewartscentre.ca/upcoming-events/"
+    }
+   ]
+  },
+  {
+   "id": "riverview-arts-ww3v3q",
+   "title": "Wes Barker: Mostly Magic",
+   "occurrences": [
+    {
+     "start": "2027-05-08T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Riverview Arts Centre",
+    "nameFr": "Centre des arts de Riverview",
+    "address": "400 Whitepine Road",
+    "municipality": "riverview"
+   },
+   "category": "stage",
+   "family": false,
+   "url": "https://riverviewartscentre.tuxedobillet.com/main/wes-barker-mostly-magic",
+   "sources": [
+    {
+     "id": "riverview-arts",
+     "url": "https://riverviewartscentre.ca/upcoming-events/"
+    }
+   ]
+  },
+  {
+   "id": "riverview-arts-35aj12",
+   "title": "The Ultimate Tribute to CCR & John Fogerty – Mystic Highway",
+   "occurrences": [
+    {
+     "start": "2027-06-25T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Riverview Arts Centre",
+    "nameFr": "Centre des arts de Riverview",
+    "address": "400 Whitepine Road",
+    "municipality": "riverview"
+   },
+   "category": "music",
+   "family": false,
+   "url": "https://riverviewartscentre.tuxedobillet.com/main/the-ultimate-tribute-to-ccr-et-john-fogerty-mystic-highway",
+   "sources": [
+    {
+     "id": "riverview-arts",
+     "url": "https://riverviewartscentre.ca/upcoming-events/"
+    }
+   ]
+  }
+ ]
+}

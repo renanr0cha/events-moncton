@@ -1,0 +1,44 @@
+---
+import { updatedAt, months, TOPIC_LIST } from "../lib/data.ts";
+import { updatedText, topicName, monthYear } from "../lib/format.ts";
+import { CONTACT, CONTACT_PAGE, MAKER, REPOSITORY, t, type Lang } from "../lib/i18n.ts";
+import { href } from "../lib/urls.ts";
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const s = t[lang];
+---
+
+<footer class="foot">
+  <div class="foot-in">
+    <nav aria-label={s.footer.browse}>
+      <h2>{s.footer.browse}</h2>
+      <ul class="foot-kinds">
+        {TOPIC_LIST.map((topic) => <li><a href={href({ page: "topic", topic }, lang)}>{topicName(topic, lang)}</a></li>)}
+      </ul>
+    </nav>
+    <nav aria-label={s.footer.months}>
+      <h2>{s.footer.months}</h2>
+      <ul class="foot-kinds">
+        {months.map((month) => <li><a href={href({ page: "month", month }, lang)}>{monthYear(month, lang)}</a></li>)}
+      </ul>
+    </nav>
+    <div>
+      <h2>{s.footer.site}</h2>
+      <ul>
+        <li><a href={href({ page: "about" }, lang)}>{s.nav.about}</a></li>
+        <li><a href={href({ page: "subscribe" }, lang)}>{s.nav.subscribe}</a></li>
+        <li><a href={CONTACT_PAGE}>{s.footer.contact}</a></li>
+        <li><a href={CONTACT_PAGE}>{s.footer.report}</a></li>
+        <li><a href={`mailto:${CONTACT}`}>{CONTACT}</a></li>
+        <li><a href={REPOSITORY}>{s.footer.code}</a></li>
+      </ul>
+    </div>
+    <div class="foot-note">
+      <p>{s.footer.updated}{lang === "fr" ? " : " : ": "}<time datetime={updatedAt}>{updatedText(updatedAt, lang)}</time></p>
+      <p>{s.footer.madeBy} <a href={MAKER.url}>{MAKER.name}</a>. {s.footer.notOfficial}</p>
+    </div>
+  </div>
+</footer>

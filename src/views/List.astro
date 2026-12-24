@@ -1,0 +1,123 @@
+---
+import { addDays } from "../../pipeline/lib/time.ts";
+import Page from "../layouts/Page.astro";
+import Days from "../components/Days.astro";
+import Tide from "../components/Tide.astro";
+import { dateRange, daysOf, events, inTopic, items, monthDates, months, ongoing, TODAY, weekendDays, weekendOf, type Day, type Item } from "../lib/data.ts";
+import { dayMonth, monthName, monthYear, fullDate } from "../lib/format.ts";
+import { t, type Lang } from "../lib/i18n.ts";
+import { listGraph } from "../lib/jsonld.ts";
+import { absolute, feedName, fileUrl, href, type PageRef } from "../lib/urls.ts";
+
+interface Props {
+  lang: Lang;
+  page: Exclude<PageRef, { page: "event" } | { page: "home" | "subscribe" | "about" }>;
+}
+const { lang, page } = Astro.props;
+const s = t[lang];
+const all = items(events);
+
+interface Intro {
+  from: string;
+  to: string;
+  text: string;
+}
+interface View {
+  title: string;
+  /** For search results. Gets the number of events in the list. */
+  text: (n: number) => string;
+  intro: string;
+  empty: string;
+  days: Day[];
+  later?: Day[];
+  ongoing?: Item[];
+  dates?: string[];
+  /** Intros for the days that follow, for a page read later than it was built. */
+  intros?: Intro[];
+}
+
+function view(): View {
+  switch (page.page) {
+    case "today":
+      return {
+        title: s.views.today.title,
+        text: (n) => s.seo.todayText(fullDate(TODAY, lang), n),
+        intro: s.views.today.intro(fullDate(TODAY, lang)),
+        empty: s.views.today.empty,
+        days: daysOf(all, TODAY, TODAY),
+        later: daysOf(all, addDays(TODAY, 1), addDays(TODAY, 6)),
+        ongoing: ongoing(all),
+        intros: dateRange(TODAY, 7).map((d) => ({ from: d, to: d, text: s.views.today.intro(fullDate(d, lang)) })),
+      };
+    case "weekend": {
+      const [now, next] = [0, 1].map((ahead) => {
+        const { friday, sunday } = weekendOf(TODAY, ahead);
+        return { from: friday, to: sunday, days: [dayMonth(friday, lang), dayMonth(sunday, lang)] as const, text: s.views.weekend.intro(dayMonth(friday, lang), dayMonth(sunday, lang)) };
+      }) as [Intro & { days: readonly [string, string] }, Intro];
+      return {
+        title: s.views.weekend.title,
+        text: (n) => s.seo.weekendText(...now.days, n),
+        intro: now.text,
+        intros: [now, next].map(({ from, to, text }) => ({ from, to, text })),
+        empty: s.views.weekend.empty,
+        days: weekendDays(all),
+        later: weekendDays(all, 1),
+        ongoing: all.filter((i) => i.occurrence.end && i.occurrence.start < now.from && i.occurrence.end.slice(0, 10) >= now.from),
+      };
+    }
+    case "month": {
+      const current = page.month === TODAY.slice(0, 7);
+      return {
+        title: s.views.month.title(monthYear(page.month, lang)),
+        text: (n) => s.seo.monthText(monthYear(page.month, lang), n),
+        intro: s.views.month.intro,
+        empty: s.views.month.empty,
+        days: daysOf(all, current ? TODAY : `${page.month}-01`, `${page.month}-31`),
+        ...(current ? { ongoing: ongoing(all) } : {}),
+        dates: monthDates(page.month),
+      };
+    }
+    case "topic": {
+      const list = items(events.filter((e) => inTopic(e, page.topic)));
+      const title = page.topic === "free" ? s.views.free.title : page.topic === "family" ? s.views.family.title : s.categoryTitle[page.topic];
+      return {
+        title,
+        text: (n) => s.seo.topicText(title, n),
+        intro: page.topic === "free" ? s.views.free.intro : page.topic === "family" ? s.views.family.intro : s.views.kindIntro,
+        empty: s.views.emptyKind,
+        days: daysOf(list),
+        ongoing: ongoing(list),
+      };
+    }
+  }
+}
+const v = view();
+const listed = [...(v.ongoing ?? []), ...v.days.flatMap((day) => day.items)].map((i) => i.event);
+---
+
+<Page lang={lang} title={v.title} description={v.text(new Set(listed).size)} page={page} jsonLd={listGraph(v.title, absolute(href(page, lang)), listed, lang)}>
+  <div class="hero small">
+    <h1>{v.title}</h1>
+    <p data-intro={v.intros && JSON.stringify(v.intros)}>{v.intro}</p>
+  </div>
+  {v.dates && v.dates.length > 6 && v.days.length > 0 && <Tide lang={lang} label={s.tide.monthLabel} dates={v.dates} days={v.days} />}
+  <div class="wrap">
+    <Days lang={lang} days={v.days} later={v.later ?? []} ongoing={v.ongoing ?? []} empty={v.empty} />
+    {
+      page.page === "month" && months.length > 1 && (
+        <nav class="kinds" aria-labelledby="months">
+          <h2 id="months">{s.views.otherMonths}</h2>
+          <ul>
+            {months.filter((m) => m !== page.month).map((m) => (
+              <li><a href={href({ page: "month", month: m }, lang)}>{m.slice(0, 4) === page.month.slice(0, 4) ? monthName(m, lang) : monthYear(m, lang)}</a></li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+    <p class="updated">
+      <a href={href({ page: "home" }, lang)}>{s.views.all}</a>
+      {page.page === "topic" && <a href={fileUrl(feedName(page.topic, lang))}>{s.views.feed}</a>}
+    </p>
+  </div>
+</Page>

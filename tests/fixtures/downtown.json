@@ -1,0 +1,82 @@
+{
+ "events": [
+  {
+   "title": "2026 Grand Year-End Gala – Caribbean Glow Night-Grand Gala De Fin D’année 2026 – Nuit Éclat Caribéen",
+   "url": "https://downtownmoncton.com/event/2026-grand-year-end-gala-caribbean-glow-night-grand-gala-de-fin-dannee-2026-nuit-eclat-caribeen/",
+   "website": "https://allevents.in/moncton/2026-grand-year-end-gala-caribbean-glow-night-grand-gala-de-fin-dann%C3%89e-2026-nuit-%C3%89clat-carib%C3%89en-tick/80003118753003",
+   "start_date": "2026-12-26 20:00:00",
+   "end_date": "2026-12-27 01:00:00",
+   "all_day": false,
+   "cost": "",
+   "categories": [
+    {
+     "name": "Cultural"
+    }
+   ],
+   "venue": {
+    "venue": "Crowne Plaza Downtown Moncton",
+    "address": "1005 Main Street",
+    "city": "Moncton"
+   }
+  },
+  {
+   "title": "New Year&#8217;s Eve Family Fun Fest",
+   "url": "https://downtownmoncton.com/event/new-years-eve-family-fun-fest/",
+   "website": "https://www.moncton.ca/en/things-do/events/calendar/new-years-eve-family-fun-fest",
+   "start_date": "2026-12-31 12:00:00",
+   "end_date": "2027-01-01 00:00:00",
+   "all_day": false,
+   "cost": "",
+   "categories": [
+    {
+     "name": "Holidays"
+    }
+   ],
+   "venue": {
+    "venue": "Downtown",
+    "city": "Moncton"
+   }
+  },
+  {
+   "title": "HubCap Comedy Festival 2027",
+   "url": "https://downtownmoncton.com/event/hubcap-comedy-festival-2027/",
+   "website": "https://hubcapcomedyfestival.ca/",
+   "start_date": "2027-01-20 00:00:00",
+   "end_date": "2027-01-30 23:59:59",
+   "all_day": true,
+   "cost": "",
+   "categories": [
+    {
+     "name": "Arts"
+    },
+    {
+     "name": "City Life"
+    }
+   ],
+   "venue": {
+    "venue": "Downtown",
+    "city": "Moncton"
+   }
+  },
+  {
+   "title": "Hotel California: The Original Eagles Tribute",
+   "url": "https://downtownmoncton.com/event/hotel-california-the-original-eagles-tribute/",
+   "website": "https://capitol.nb.ca/en/tickets-events/hotel-california-2027",
+   "start_date": "2027-03-11 19:30:00",
+   "end_date": "2027-03-11 21:30:00",
+   "all_day": false,
+   "cost": "",
+   "categories": [
+    {
+     "name": "Arts"
+    }
+   ],
+   "venue": {
+    "venue": "Théâtre Capitol Theatre",
+    "address": "811 Main Street"
+   }
+  }
+ ],
+ "total": 4,
+ "total_pages": 1
+}

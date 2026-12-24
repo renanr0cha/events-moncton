@@ -1,0 +1,100 @@
+---
+import type { EventRecord } from "../../pipeline/types.ts";
+import { dateOf } from "../../pipeline/lib/time.ts";
+import { lastDay } from "../../pipeline/archive.ts";
+import { sourceById } from "../../pipeline/sources/index.ts";
+import Page from "../layouts/Page.astro";
+import { dayMonth, dayNumber, describe, fullDate, hostOf, isSpan, longDate, placeLine, priceText, shortMonth, shortWeekday, timeRange, titleLang, titleOf, venueOf } from "../lib/format.ts";
+import { CONTACT_PAGE, t, type Lang } from "../lib/i18n.ts";
+import { eventGraph } from "../lib/jsonld.ts";
+import { googleUrl } from "../lib/ics.ts";
+import { absolute, eventFile, fileUrl, href } from "../lib/urls.ts";
+
+interface Props {
+  lang: Lang;
+  event: EventRecord;
+  /** It is over. The page says so and offers nothing to buy or to put in a calendar. */
+  past: boolean;
+}
+const { lang, event, past } = Astro.props;
+const s = t[lang];
+const e = s.event;
+const title = titleOf(event, lang);
+const [next, ...rest] = event.occurrences as [EventRecord["occurrences"][number], ...EventRecord["occurrences"]];
+const nextDate = dateOf(next.start);
+const price = priceText(event.price, lang);
+const self = absolute(href({ page: "event", event }, lang));
+const map = `https://www.openstreetmap.org/search?query=${encodeURIComponent([event.venue.name || "", event.venue.address ?? "", s.city[event.venue.municipality], "New Brunswick"].filter(Boolean).join(", "))}`;
+const when = isSpan(next) ? e.ongoing(dayMonth(nextDate, lang), dayMonth(dateOf(next.end!), lang)) : dayMonth(nextDate, lang);
+const facts: [string, string][] = [
+  [e.price, price],
+  [e.language, event.languages ? e.languages(event.languages) : ""],
+  [e.ages, event.ages ?? ""],
+  [event.registration === "soldout" ? e.tickets : e.registration, event.registration ? e.registrationText[event.registration] : ""],
+];
+---
+
+<Page lang={lang} title={s.seo.event(title, when, placeLine(event, lang))} description={`${past ? `${e.passed} ` : ""}${describe(event, lang)}`} page={{ page: "event", event }} jsonLd={eventGraph(event, lang, self)}>
+  <article class="event">
+    <header>
+      <p class="stub" aria-hidden="true">
+        <span>{shortWeekday(nextDate, lang)}</span><b>{dayNumber(nextDate)}</b><span>{shortMonth(nextDate, lang)}</span>
+      </p>
+      <div>
+        <h1 lang={titleLang(event, lang)}>{title}</h1>
+        <p class="alert" data-over={lastDay(event)} hidden={!past}><strong>{e.passed}</strong> {e.passedHelp} <a href={href({ page: "home" }, lang)}>{s.notFound.link}</a></p>
+        {event.status && <p class="alert"><strong>{e.status[event.status]}.</strong> {e.statusHelp}</p>}
+      </div>
+    </header>
+    <div class="event-body">
+      <section aria-labelledby="when">
+        <h2 id="when">{e.when}</h2>
+        <p class="big">
+          {isSpan(next)
+            ? <>{e.ongoing(dayMonth(nextDate, lang), dayMonth(dateOf(next.end!), lang))}</>
+            : <><time datetime={next.start}>{fullDate(nextDate, lang)}</time><br />{timeRange(next, lang) || <span class="vague">{e.timeUnknown}</span>}</>}
+        </p>
+        {rest.length > 0 && (
+          <details open={rest.length < 7}>
+            <summary>{e.moreDates(rest.length)}</summary>
+            <ul class="dates">
+              {rest.map((o) => (
+                <li>
+                  <time datetime={o.start}>{isSpan(o) ? e.ongoing(dayMonth(dateOf(o.start), lang), dayMonth(dateOf(o.end!), lang)) : longDate(dateOf(o.start), lang)}</time>
+                  {!o.allDay && <span>{timeRange(o, lang)}</span>}
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
+      </section>
+      <section aria-labelledby="where">
+        <h2 id="where">{e.where}</h2>
+        <p class="big">{venueOf(event, lang) ? placeLine(event, lang) : e.placeUnknown(s.city[event.venue.municipality])}</p>
+        {event.venue.address && <p>{event.venue.address}</p>}
+        {event.venue.name && <p><a href={map} rel="noopener">{e.map}</a></p>}
+      </section>
+      <dl class="facts">
+        <div><dt>{e.kind}</dt><dd><a href={href({ page: "topic", topic: event.category }, lang)}>{s.category[event.category]}</a></dd></div>
+        {facts.filter(([, value]) => value).map(([name, value]) => <div><dt>{name}</dt><dd>{value}</dd></div>)}
+      </dl>
+    </div>
+    <p class="actions">
+      <a class="button main" href={event.url} rel="noopener">{e.official(hostOf(event.url))}</a>
+      {!past && <a class="button" href={fileUrl(eventFile(event, lang))}>{e.addToCalendar}</a>}
+      {!past && <a class="button" href={googleUrl(event, lang, self)} rel="noopener">{e.googleCalendar}</a>}
+    </p>
+    <section class="credit" aria-labelledby="credit">
+      <h2 id="credit">{e.sourcesTitle}</h2>
+      <ul>
+        {event.sources.map((ref) => (
+          <li>
+            <a href={ref.url} rel="noopener">{sourceById.get(ref.id)?.name[lang] ?? hostOf(ref.url)}</a>{ref.credit && <>, {e.postedBy(ref.credit)}</>}
+          </li>
+        ))}
+      </ul>
+      <p>{e.sourcesIntro} <a href={CONTACT_PAGE}>{e.report}</a></p>
+    </section>
+    <p class="updated"><a href={href({ page: "home" }, lang)}>{e.back}</a></p>
+  </article>
+</Page>

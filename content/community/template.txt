@@ -1,0 +1,10 @@
+---
+title: What's Happening in Greater Moncton - January 1-15, 2027
+author: u/name-of-the-author
+link: https://www.reddit.com/r/moncton/comments/...
+posted: 2026-12-30
+permission: yes
+---
+
+Date & Time | Event Type | Event Information | Venue | Cost | Tickets
+:--|:--|:--|:--|:--|:--

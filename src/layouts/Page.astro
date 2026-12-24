@@ -1,0 +1,92 @@
+---
+import "@fontsource/caprasimo/400.css";
+import "@fontsource-variable/atkinson-hyperlegible-next/wght.css";
+import "../styles/site.css";
+import Footer from "../components/Footer.astro";
+import { updatedText } from "../lib/format.ts";
+import { LANGS, t, type Lang } from "../lib/i18n.ts";
+import { analyticsToken, months, updatedAt } from "../lib/data.ts";
+import { absolute, feedName, fileUrl, href, type PageRef } from "../lib/urls.ts";
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  page: PageRef;
+  jsonLd?: object | undefined;
+  noindex?: boolean;
+}
+const { lang, title, description, page, jsonLd, noindex } = Astro.props;
+const s = t[lang];
+const other: Lang = lang === "en" ? "fr" : "en";
+const url = absolute(href(page, lang));
+const nav: { label: string; ref: PageRef }[] = [
+  { label: s.nav.all, ref: { page: "home" } },
+  { label: s.nav.today, ref: { page: "today" } },
+  { label: s.nav.weekend, ref: { page: "weekend" } },
+  { label: s.nav.month, ref: { page: "month", month: months[0]! } },
+  { label: s.nav.subscribe, ref: { page: "subscribe" } },
+  { label: s.nav.about, ref: { page: "about" } },
+];
+// The name of the site goes last and is the first to go: results cut titles at about 60 letters.
+const fullTitle = title.length > 45 ? title : `${title} | ${s.siteName}`;
+---
+
+<!doctype html>
+<html lang={lang === "fr" ? "fr-CA" : "en-CA"}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#dfe8ec" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
+    {LANGS.map((l) => <link rel="alternate" hreflang={l} href={absolute(href(page, l))} />)}
+    <link rel="alternate" hreflang="x-default" href={absolute(href(page, "en"))} />
+    <link rel="alternate" type="text/calendar" title={s.siteName} href={fileUrl(feedName("all", lang))} />
+    <link rel="icon" href={fileUrl("favicon.svg")} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={fileUrl("apple-touch-icon.png")} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={s.siteName} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:locale" content={lang === "fr" ? "fr_CA" : "en_CA"} />
+    <meta property="og:image" content={absolute(fileUrl(`og-${lang}.png`))} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={s.seo.image} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replaceAll("<", "\\u003c")} />}
+  </head>
+  <body>
+    <a class="skip" href="#content">{s.skip}</a>
+    <header class="top">
+      <a class="wordmark" href={href({ page: "home" }, lang)}>{s.siteName}</a>
+      <nav aria-label={s.nav.label}>
+        <ul>
+          {
+            nav.map(({ label, ref }) => (
+              <li>
+                <a href={href(ref, lang)} aria-current={!noindex && href(ref, lang) === href(page, lang) ? "page" : undefined}>
+                  {label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+      <a class="language" href={href(page, other)} lang={other} hreflang={other}>{s.otherLanguage}</a>
+    </header>
+    <p class="stale" role="status" data-updated={updatedAt} hidden>{s.footer.stale(updatedText(updatedAt, lang))}</p>
+    <main id="content" tabindex="-1">
+      <slot />
+    </main>
+    <Footer lang={lang} />
+    <script>
+      import "../scripts/fresh.ts";
+    </script>
+    {analyticsToken && <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: analyticsToken })} />}
+  </body>
+</html>

@@ -1,0 +1,22 @@
+---
+import Page from "../layouts/Page.astro";
+import { LANGS, t } from "../lib/i18n.ts";
+import { href } from "../lib/urls.ts";
+---
+
+{/* One file answers for both languages, so it speaks both. */}
+<Page lang="en" title={t.en.notFound.title} description={t.en.notFound.text} page={{ page: "home" }} noindex>
+  <div class="wrap lost">
+    {
+      LANGS.map((lang) => (
+        <section lang={lang}>
+          <h1>{t[lang].notFound.title}</h1>
+          <p>{t[lang].notFound.text}</p>
+          <p>
+            <a class="button main" href={href({ page: "home" }, lang)}>{t[lang].notFound.link}</a>
+          </p>
+        </section>
+      ))
+    }
+  </div>
+</Page>

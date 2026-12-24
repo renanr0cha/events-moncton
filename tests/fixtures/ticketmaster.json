@@ -1,0 +1,130 @@
+{
+ "_embedded": {
+  "events": [
+   {
+    "id": "a",
+    "name": "Moncton Wildcats vs. Example Team",
+    "url": "https://www.ticketmaster.ca/event/a",
+    "dates": {
+     "start": {
+      "localDate": "2027-01-15",
+      "localTime": "19:00:00",
+      "dateTBA": false,
+      "dateTBD": false,
+      "timeTBA": false,
+      "noSpecificTime": false
+     },
+     "status": {
+      "code": "onsale"
+     }
+    },
+    "priceRanges": [
+     {
+      "type": "standard",
+      "currency": "CAD",
+      "min": 18.5,
+      "max": 39
+     }
+    ],
+    "classifications": [
+     {
+      "primary": true,
+      "family": false,
+      "segment": {
+       "name": "Sports"
+      },
+      "genre": {
+       "name": "Hockey"
+      }
+     }
+    ],
+    "_embedded": {
+     "venues": [
+      {
+       "name": "Avenir Centre",
+       "city": {
+        "name": "Moncton"
+       },
+       "address": {
+        "line1": "150 Canada Street"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "b",
+    "name": "Example Comedy Night",
+    "url": "https://www.ticketmaster.ca/event/b",
+    "dates": {
+     "start": {
+      "localDate": "2027-02-20",
+      "timeTBA": true
+     },
+     "status": {
+      "code": "cancelled"
+     }
+    },
+    "classifications": [
+     {
+      "primary": true,
+      "segment": {
+       "name": "Arts & Theatre"
+      },
+      "genre": {
+       "name": "Comedy"
+      }
+     }
+    ],
+    "_embedded": {
+     "venues": [
+      {
+       "name": "Molson Canadian Centre at Casino New Brunswick",
+       "city": {
+        "name": "Moncton"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "c",
+    "name": "Date to be announced",
+    "url": "https://www.ticketmaster.ca/event/c",
+    "dates": {
+     "start": {
+      "localDate": "2027-12-31",
+      "dateTBA": true
+     }
+    }
+   },
+   {
+    "id": "d",
+    "name": "Far Away Show",
+    "url": "https://www.ticketmaster.ca/event/d",
+    "dates": {
+     "start": {
+      "localDate": "2027-02-21",
+      "localTime": "20:00:00"
+     }
+    },
+    "_embedded": {
+     "venues": [
+      {
+       "name": "Some Hall",
+       "city": {
+        "name": "Sackville"
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "page": {
+  "size": 100,
+  "totalElements": 4,
+  "totalPages": 1,
+  "number": 0
+ }
+}

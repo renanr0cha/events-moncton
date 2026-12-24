@@ -1,0 +1,101 @@
+{
+ "source": "city-of-dieppe",
+ "fetchedAt": "2026-12-24T01:52:02.680Z",
+ "events": [
+  {
+   "id": "city-of-dieppe-1p09oh",
+   "title": "Fun on Ice",
+   "titleFr": "Plaisirs sur glace",
+   "occurrences": [
+    {
+     "start": "2026-12-25T18:30:00-04:00"
+    },
+    {
+     "start": "2027-01-01T18:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "",
+    "municipality": "dieppe"
+   },
+   "category": "sports",
+   "family": false,
+   "url": "https://calendrier-calendar.dieppe.ca/default/detail/2026-12-25-1830-Fun-on-Ice",
+   "sources": [
+    {
+     "id": "city-of-dieppe",
+     "url": "https://www.dieppe.ca/en/"
+    }
+   ]
+  },
+  {
+   "id": "city-of-dieppe-9b4mv6",
+   "title": "Sledge Hockey",
+   "titleFr": "Hockey luge",
+   "occurrences": [
+    {
+     "start": "2027-01-02T15:45:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "",
+    "municipality": "dieppe"
+   },
+   "category": "sports",
+   "family": false,
+   "url": "https://calendrier-calendar.dieppe.ca/default/detail/2027-01-02-1545-Sledge-Hockey",
+   "sources": [
+    {
+     "id": "city-of-dieppe",
+     "url": "https://www.dieppe.ca/en/"
+    }
+   ]
+  },
+  {
+   "id": "city-of-dieppe-jurv87",
+   "title": "Recreational Badminton (14 years and under)",
+   "titleFr": "Badminton récréatif (14 ans et moins)",
+   "occurrences": [
+    {
+     "start": "2027-01-04T18:15:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "",
+    "municipality": "dieppe"
+   },
+   "category": "sports",
+   "family": false,
+   "url": "https://calendrier-calendar.dieppe.ca/default/detail/2027-01-04-1815-Recreational-Badminton-14-years-and-under",
+   "sources": [
+    {
+     "id": "city-of-dieppe",
+     "url": "https://www.dieppe.ca/en/"
+    }
+   ]
+  },
+  {
+   "id": "city-of-dieppe-ex4l2o",
+   "title": "Recreational Badminton (15 years and over)",
+   "titleFr": "Badminton récréatif (15 ans et plus)",
+   "occurrences": [
+    {
+     "start": "2027-01-04T19:15:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "",
+    "municipality": "dieppe"
+   },
+   "category": "sports",
+   "family": false,
+   "url": "https://calendrier-calendar.dieppe.ca/default/detail/2027-01-04-1915-Recreational-Badminton-15-years-and-over",
+   "sources": [
+    {
+     "id": "city-of-dieppe",
+     "url": "https://www.dieppe.ca/en/"
+    }
+   ]
+  }
+ ]
+}
