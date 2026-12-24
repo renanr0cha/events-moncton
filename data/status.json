@@ -1,68 +1,70 @@
 {
- "generatedAt": "2026-12-24T03:02:29.268Z",
+ "generatedAt": "2026-12-24T16:31:37.211Z",
  "sources": [
   {
    "id": "capitol",
+   "state": "failed",
+   "reason": "Found nothing, but 64 events were expected",
    "events": 64,
-   "lastAttempt": "2026-12-24T03:02:29.268Z",
-   "lastSuccess": "2026-12-24T03:02:29.268Z",
-   "state": "ok"
+   "lastAttempt": "2026-12-24T16:31:37.211Z",
+   "lastSuccess": "2026-12-24T03:02:29.268Z"
   },
   {
    "id": "riverview-arts",
+   "state": "failed",
+   "reason": "Found nothing, but 8 events were expected",
    "events": 8,
-   "lastAttempt": "2026-12-24T03:02:29.268Z",
-   "lastSuccess": "2026-12-24T03:02:29.268Z",
-   "state": "ok"
+   "lastAttempt": "2026-12-24T16:31:37.211Z",
+   "lastSuccess": "2026-12-24T03:02:29.268Z"
   },
   {
    "id": "library",
    "events": 80,
-   "lastAttempt": "2026-12-24T03:02:29.268Z",
-   "lastSuccess": "2026-12-24T03:02:29.268Z",
+   "lastAttempt": "2026-12-24T16:31:37.211Z",
+   "lastSuccess": "2026-12-24T16:31:37.211Z",
    "state": "ok"
   },
   {
    "id": "dieppe-market",
-   "state": "failed",
-   "reason": "403 from https://marchedieppemarket.com/events",
-   "events": 4,
-   "lastAttempt": "2026-12-24T03:02:29.268Z",
+   "state": "refused",
+   "reason": "403 from https://marchedieppemarket.com/events. Last read on 2026-12-23, and that list is kept. Red after 14 days",
+   "events": 3,
+   "lastAttempt": "2026-12-24T16:31:37.211Z",
    "lastSuccess": "2026-12-24T01:52:02.680Z"
   },
   {
    "id": "city-of-dieppe",
    "events": 4,
-   "lastAttempt": "2026-12-24T03:02:29.268Z",
-   "lastSuccess": "2026-12-24T03:02:29.268Z",
+   "lastAttempt": "2026-12-24T16:31:37.211Z",
+   "lastSuccess": "2026-12-24T16:31:37.211Z",
    "state": "ok"
   },
   {
    "id": "downtown",
    "events": 4,
-   "lastAttempt": "2026-12-24T03:02:29.268Z",
-   "lastSuccess": "2026-12-24T03:02:29.268Z",
+   "lastAttempt": "2026-12-24T16:31:37.211Z",
+   "lastSuccess": "2026-12-24T16:31:37.211Z",
    "state": "ok"
   },
   {
    "id": "artsdata",
    "events": 100,
-   "lastAttempt": "2026-12-24T03:02:29.268Z",
-   "lastSuccess": "2026-12-24T03:02:29.268Z",
+   "lastAttempt": "2026-12-24T16:31:37.211Z",
+   "lastSuccess": "2026-12-24T16:31:37.211Z",
    "state": "ok"
   },
   {
    "id": "community-sheet",
    "events": 3,
-   "lastAttempt": "2026-12-24T03:02:29.268Z",
-   "lastSuccess": "2026-12-24T03:02:29.268Z",
+   "lastAttempt": "2026-12-24T16:31:37.211Z",
+   "lastSuccess": "2026-12-24T16:31:37.211Z",
    "state": "ok"
   },
   {
    "id": "community",
    "events": 0,
-   "lastAttempt": "2026-12-24T03:50:12.515Z",
-   "lastSuccess": "2026-12-24T03:50:12.515Z",
+   "lastAttempt": "2026-12-24T16:31:37.211Z",
+   "lastSuccess": "2026-12-24T16:31:37.211Z",
    "state": "ok"
   },
   {
@@ -70,21 +72,21 @@
    "state": "skipped",
    "reason": "Needs TICKETMASTER_API_KEY",
    "events": 0,
-   "lastAttempt": "2026-12-24T03:02:29.268Z"
+   "lastAttempt": "2026-12-24T16:31:37.211Z"
   },
   {
    "id": "reddit",
    "state": "skipped",
    "reason": "Needs REDDIT_CLIENT_ID, REDDIT_CLIENT_SECRET, REDDIT_USER_AGENT",
    "events": 0,
-   "lastAttempt": "2026-12-24T03:02:29.268Z"
+   "lastAttempt": "2026-12-24T16:31:37.211Z"
   },
   {
    "id": "city-of-moncton",
    "state": "skipped",
    "reason": "Waiting for permission from the publisher",
    "events": 0,
-   "lastAttempt": "2026-12-24T03:02:29.268Z"
+   "lastAttempt": "2026-12-24T16:31:37.211Z"
   }
  ]
 }

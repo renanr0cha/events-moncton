@@ -1,6 +1,6 @@
 {
  "source": "artsdata",
- "fetchedAt": "2026-12-24T03:02:29.268Z",
+ "fetchedAt": "2026-12-24T16:31:37.211Z",
  "events": [
   {
    "id": "artsdata-1gejdp",
@@ -227,7 +227,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -301,7 +301,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -533,7 +533,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -613,7 +613,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -735,7 +735,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -1005,7 +1005,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -1106,7 +1106,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "learning",
@@ -1426,7 +1426,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -1619,7 +1619,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -1669,7 +1669,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -1750,7 +1750,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "stage",
+   "category": "music",
    "family": true,
    "url": "https://capitol.nb.ca/en/tickets-events/when-you-wish-upon-a-star",
    "sources": [
@@ -1801,7 +1801,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "stage",
+   "category": "music",
    "family": false,
    "url": "https://capitol.nb.ca/en/tickets-events/k-hunters-the-show",
    "sources": [
@@ -2070,7 +2070,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -2100,7 +2100,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "stage",
+   "category": "comedy",
    "family": false,
    "url": "https://capitol.nb.ca/en/tickets-events/pierre-hebert",
    "sources": [
@@ -2196,7 +2196,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -2266,7 +2266,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",

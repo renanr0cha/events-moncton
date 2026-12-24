@@ -1,168 +1,7 @@
 {
  "source": "library",
- "fetchedAt": "2026-12-24T03:02:29.268Z",
+ "fetchedAt": "2026-12-24T16:31:37.211Z",
  "events": [
-  {
-   "id": "library-azf3uz",
-   "title": "NO FACILITATOR - English Conversation Circle",
-   "occurrences": [
-    {
-     "start": "2026-12-23T11:00:00-04:00",
-     "end": "2026-12-23T12:00:00-04:00"
-    },
-    {
-     "start": "2026-12-30T11:00:00-04:00",
-     "end": "2026-12-30T12:00:00-04:00"
-    }
-   ],
-   "venue": {
-    "name": "Moncton Public Library",
-    "nameFr": "Bibliothèque publique de Moncton",
-    "address": "644 Main Street",
-    "municipality": "moncton"
-   },
-   "category": "learning",
-   "family": false,
-   "price": {
-    "free": true
-   },
-   "ages": "16+",
-   "registration": "none",
-   "url": "https://monctonpubliclibrary.ca/activities/",
-   "sources": [
-    {
-     "id": "library",
-     "url": "https://monctonpubliclibrary.ca/activities/"
-    }
-   ]
-  },
-  {
-   "id": "library-lnpts4",
-   "title": "Tech & Connect",
-   "occurrences": [
-    {
-     "start": "2026-12-23T14:30:00-04:00",
-     "end": "2026-12-23T16:00:00-04:00"
-    },
-    {
-     "start": "2026-12-30T14:30:00-04:00",
-     "end": "2026-12-30T16:00:00-04:00"
-    }
-   ],
-   "venue": {
-    "name": "Moncton Public Library",
-    "nameFr": "Bibliothèque publique de Moncton",
-    "address": "644 Main Street",
-    "municipality": "moncton"
-   },
-   "category": "community",
-   "family": false,
-   "price": {
-    "free": true
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "status": "cancelled",
-   "url": "https://monctonpubliclibrary.ca/activities/",
-   "sources": [
-    {
-     "id": "library",
-     "url": "https://monctonpubliclibrary.ca/activities/"
-    }
-   ]
-  },
-  {
-   "id": "library-qimdoe",
-   "title": "French Conversation Circle",
-   "occurrences": [
-    {
-     "start": "2026-12-23T18:00:00-04:00",
-     "end": "2026-12-23T19:00:00-04:00"
-    },
-    {
-     "start": "2027-01-03T15:00:00-04:00",
-     "end": "2027-01-03T16:00:00-04:00"
-    },
-    {
-     "start": "2027-01-06T18:00:00-04:00",
-     "end": "2027-01-06T19:00:00-04:00"
-    },
-    {
-     "start": "2027-01-10T15:00:00-04:00",
-     "end": "2027-01-10T16:00:00-04:00"
-    },
-    {
-     "start": "2027-01-13T18:00:00-04:00",
-     "end": "2027-01-13T19:00:00-04:00"
-    },
-    {
-     "start": "2027-01-17T15:00:00-04:00",
-     "end": "2027-01-17T16:00:00-04:00"
-    },
-    {
-     "start": "2027-01-20T18:00:00-04:00",
-     "end": "2027-01-20T19:00:00-04:00"
-    },
-    {
-     "start": "2027-01-24T15:00:00-04:00",
-     "end": "2027-01-24T16:00:00-04:00"
-    },
-    {
-     "start": "2027-01-27T18:00:00-04:00",
-     "end": "2027-01-27T19:00:00-04:00"
-    },
-    {
-     "start": "2027-01-31T15:00:00-04:00",
-     "end": "2027-01-31T16:00:00-04:00"
-    },
-    {
-     "start": "2027-02-03T18:00:00-04:00",
-     "end": "2027-02-03T19:00:00-04:00"
-    },
-    {
-     "start": "2027-02-07T15:00:00-04:00",
-     "end": "2027-02-07T16:00:00-04:00"
-    },
-    {
-     "start": "2027-02-10T18:00:00-04:00",
-     "end": "2027-02-10T19:00:00-04:00"
-    },
-    {
-     "start": "2027-02-14T15:00:00-04:00",
-     "end": "2027-02-14T16:00:00-04:00"
-    },
-    {
-     "start": "2027-02-17T18:00:00-04:00",
-     "end": "2027-02-17T19:00:00-04:00"
-    },
-    {
-     "start": "2027-02-21T15:00:00-04:00",
-     "end": "2027-02-21T16:00:00-04:00"
-    }
-   ],
-   "venue": {
-    "name": "Moncton Public Library",
-    "nameFr": "Bibliothèque publique de Moncton",
-    "address": "644 Main Street",
-    "municipality": "moncton"
-   },
-   "category": "learning",
-   "family": false,
-   "price": {
-    "free": true
-   },
-   "ages": "16+",
-   "registration": "none",
-   "url": "https://monctonpubliclibrary.ca/activities/",
-   "sources": [
-    {
-     "id": "library",
-     "url": "https://monctonpubliclibrary.ca/activities/"
-    }
-   ]
-  },
   {
    "id": "library-lybvhr",
    "title": "Creat-ABILITY Mornings",
@@ -241,6 +80,10 @@
     {
      "start": "2027-01-25T15:00:00-04:00",
      "end": "2027-01-25T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-22T15:00:00-04:00",
+     "end": "2027-02-22T16:00:00-04:00"
     }
    ],
    "venue": {
@@ -259,6 +102,69 @@
    ],
    "ages": "18+",
    "registration": "required",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
+    }
+   ]
+  },
+  {
+   "id": "library-azf3uz",
+   "title": "NO FACILITATOR - English Conversation Circle",
+   "occurrences": [
+    {
+     "start": "2026-12-30T11:00:00-04:00",
+     "end": "2026-12-30T12:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "learning",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "ages": "16+",
+   "registration": "none",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
+    }
+   ]
+  },
+  {
+   "id": "library-lnpts4",
+   "title": "Tech & Connect",
+   "occurrences": [
+    {
+     "start": "2026-12-30T14:30:00-04:00",
+     "end": "2026-12-30T16:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "community",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "status": "cancelled",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -616,6 +522,92 @@
    ]
   },
   {
+   "id": "library-qimdoe",
+   "title": "French Conversation Circle",
+   "occurrences": [
+    {
+     "start": "2027-01-03T15:00:00-04:00",
+     "end": "2027-01-03T16:00:00-04:00"
+    },
+    {
+     "start": "2027-01-06T18:00:00-04:00",
+     "end": "2027-01-06T19:00:00-04:00"
+    },
+    {
+     "start": "2027-01-10T15:00:00-04:00",
+     "end": "2027-01-10T16:00:00-04:00"
+    },
+    {
+     "start": "2027-01-13T18:00:00-04:00",
+     "end": "2027-01-13T19:00:00-04:00"
+    },
+    {
+     "start": "2027-01-17T15:00:00-04:00",
+     "end": "2027-01-17T16:00:00-04:00"
+    },
+    {
+     "start": "2027-01-20T18:00:00-04:00",
+     "end": "2027-01-20T19:00:00-04:00"
+    },
+    {
+     "start": "2027-01-24T15:00:00-04:00",
+     "end": "2027-01-24T16:00:00-04:00"
+    },
+    {
+     "start": "2027-01-27T18:00:00-04:00",
+     "end": "2027-01-27T19:00:00-04:00"
+    },
+    {
+     "start": "2027-01-31T15:00:00-04:00",
+     "end": "2027-01-31T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-03T18:00:00-04:00",
+     "end": "2027-02-03T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-07T15:00:00-04:00",
+     "end": "2027-02-07T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-10T18:00:00-04:00",
+     "end": "2027-02-10T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-14T15:00:00-04:00",
+     "end": "2027-02-14T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-17T18:00:00-04:00",
+     "end": "2027-02-17T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-21T15:00:00-04:00",
+     "end": "2027-02-21T16:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "learning",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "ages": "16+",
+   "registration": "none",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
+    }
+   ]
+  },
+  {
    "id": "library-mn2gze",
    "title": "Create-Ability Mornings",
    "occurrences": [
@@ -684,6 +676,10 @@
     {
      "start": "2027-02-15T10:00:00-04:00",
      "end": "2027-02-15T12:00:00-04:00"
+    },
+    {
+     "start": "2027-02-22T10:00:00-04:00",
+     "end": "2027-02-22T12:00:00-04:00"
     }
    ],
    "venue": {
@@ -1596,6 +1592,10 @@
     {
      "start": "2027-02-15T10:30:00-04:00",
      "end": "2027-02-15T12:00:00-04:00"
+    },
+    {
+     "start": "2027-02-22T10:30:00-04:00",
+     "end": "2027-02-22T12:00:00-04:00"
     }
    ],
    "venue": {
@@ -1686,7 +1686,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2343,7 +2343,7 @@
     "free": true
    },
    "languages": [
-    "en"
+    "fr"
    ],
    "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2710,6 +2710,10 @@
     {
      "start": "2027-01-25T13:30:00-04:00",
      "end": "2027-01-25T15:30:00-04:00"
+    },
+    {
+     "start": "2027-02-22T13:30:00-04:00",
+     "end": "2027-02-22T15:30:00-04:00"
     }
    ],
    "venue": {
