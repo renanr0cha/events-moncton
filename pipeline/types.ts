@@ -154,7 +154,7 @@ export interface Source {
    * failure, except with "always": that is for files the owner deletes on purpose.
    */
   mayBeEmpty?: boolean | "always";
-  /** Days of answers without any event before the run turns red. */
+  /** Days of answers without any event, or of refusals, before the run turns red. */
   quietDays?: number;
   /** Returns null when there is nothing to do, for example an empty inbox. */
   fetch(ctx: FetchContext): Promise<RawEvent[]>;
@@ -166,8 +166,11 @@ export interface SourceFile {
   events: EventRecord[];
 }
 
-/** "quiet": it answers, but has given nothing for so long that somebody should look. */
-export type SourceState = "ok" | "quiet" | "failed" | "skipped";
+/**
+ * "quiet": it answers, but has given nothing for so long that somebody should look.
+ * "refused": it does not let us in, and its last good list is still young enough to wait.
+ */
+export type SourceState = "ok" | "quiet" | "refused" | "failed" | "skipped";
 
 export interface SourceStatus {
   id: string;

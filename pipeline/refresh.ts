@@ -1,7 +1,7 @@
 /**
  * npm run refresh [-- source-id ...]
- * Exit code 0: all sources answered or were skipped. 1: at least one failed (its last good data is
- * kept), or has answered without any event for too long.
+ * Exit code 0: all sources answered, were skipped, or refused us not long ago. 1: at least one failed
+ * (its last good data is kept), or has refused us or answered without any event for too long.
  */
 import { appendFile } from "node:fs/promises";
 import { updateArchive } from "./archive.ts";

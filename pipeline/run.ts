@@ -1,11 +1,15 @@
 import type { FetchContext, Source, SourceFile, SourceStatus, StatusFile } from "./types.ts";
+import { isRefusal } from "./lib/http.ts";
 import { cleanOccurrences, finish } from "./lib/normalize.ts";
 import { daysBetween, today } from "./lib/time.ts";
 import { fileFor, readJson, removeFile, writeJson, type Paths } from "./store.ts";
 
 /** Below this many events, an empty answer from a source is believable. */
 const SUSPICIOUS_FROM = 5;
-/** An answer without events can be true for a while. After this many days somebody should look. */
+/**
+ * An answer without events can be true for a while, and so can a refusal: some sites turn away the
+ * servers this runs on. After this many days somebody should look.
+ */
 export const QUIET_DAYS = 14;
 
 /** Red for the job: a person has to look at it. */
@@ -24,6 +28,21 @@ export function skipReason(source: Source, env: FetchContext["env"]): string | u
     return /^\s*(off|no|false|0)\s*$/i.test(env[gate.env] ?? "") ? `Switched off with ${gate.env}` : undefined;
   }
   return undefined;
+}
+
+/**
+ * What to say when a source could not be read. A refusal can wait while the last good list is recent.
+ * Anything else means that the source changed or broke, and so does a refusal where there was an
+ * agreement: a key that no longer works, or an owner who closed the door.
+ */
+function trouble(source: Source, error: unknown, lastSuccess: string | undefined, now: Date): Pick<SourceStatus, "state" | "reason"> {
+  const message = (error instanceof Error ? error.message : String(error)).slice(0, 200);
+  if (source.gate.type !== "open" || !lastSuccess || !isRefusal(error)) return { state: "failed", reason: message };
+  const read = today(new Date(lastSuccess));
+  const days = daysBetween(read, today(now));
+  const limit = source.quietDays ?? QUIET_DAYS;
+  if (days >= limit) return { state: "failed", reason: `${message}. Not read for ${days} days` };
+  return { state: "refused", reason: `${message}. Last read on ${read}, and that list is kept. Red after ${limit} days` };
 }
 
 /**
@@ -64,8 +83,7 @@ export async function refresh(sources: Source[], ctx: FetchContext, paths: Paths
         if (days < (source.quietDays ?? QUIET_DAYS)) return { ...answer, state: "ok", emptySince };
         return { ...answer, state: "quiet", reason: `Answers, but has had no events for ${days} days`, emptySince };
       } catch (error) {
-        const message = error instanceof Error ? error.message : String(error);
-        return { id: source.id, state: "failed", reason: message.slice(0, 200), events: upcoming(before), lastAttempt: attempt, lastSuccess, emptySince: known?.emptySince };
+        return { id: source.id, ...trouble(source, error, lastSuccess, ctx.now), events: upcoming(before), lastAttempt: attempt, lastSuccess, emptySince: known?.emptySince };
       }
     }),
   );

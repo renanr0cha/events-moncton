@@ -147,7 +147,8 @@ describe("what Cloudflare sends", () => {
     for (const block of blocks.filter((b) => !b.startsWith("/*\n"))) expect(block).toMatch(/! Cache-Control\n/);
   });
   it("lets scripts in from this site and from Web Analytics only", () => {
-    expect(/script-src ([^;]+);/.exec(rules)?.[1]).toBe("'self' https://static.cloudflareinsights.com/beacon.min.js");
+    // By host: the copy that Cloudflare adds itself is at beacon.min.js/v<hash>, and a path would block it.
+    expect(/script-src ([^;]+);/.exec(rules)?.[1]).toBe("'self' https://static.cloudflareinsights.com");
     expect(/connect-src ([^;]+);/.exec(rules)?.[1]).toBe("'self' https://cloudflareinsights.com");
   });
 });

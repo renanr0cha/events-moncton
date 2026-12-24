@@ -20,6 +20,13 @@ export class HttpError extends Error {
   }
 }
 
+/** The server answered, and the answer was no: to us, or to where we ask from. */
+const REFUSALS = new Set([401, 403, 429, 451]);
+
+/** True as well when it was robots.txt that was refused. */
+export const isRefusal = (error: unknown): boolean =>
+  error instanceof HttpError ? REFUSALS.has(error.status) : error instanceof Error && isRefusal(error.cause);
+
 const stripQuery = (url: string) => url.replace(/\?.*$/, "");
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 

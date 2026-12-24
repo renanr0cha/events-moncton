@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { beforeEach, describe, expect, it } from "vitest";
 import { pastEvents, updateArchive } from "../pipeline/archive.ts";
 import { agesIn, categorize, isFamily, languagesIn, parsePrice } from "../pipeline/lib/classify.ts";
-import { createHttp } from "../pipeline/lib/http.ts";
+import { createHttp, HttpError, isRefusal } from "../pipeline/lib/http.ts";
 import { mergeSources } from "../pipeline/lib/merge.ts";
 import { cleanOccurrences, finish } from "../pipeline/lib/normalize.ts";
 import { titleSimilarity } from "../pipeline/lib/text.ts";
@@ -180,6 +180,51 @@ describe("a source that fails", () => {
     expect(await after(11, source(async () => Promise.reject(new Error("503")), { mayBeEmpty: true }))).toMatchObject({ state: "failed", emptySince: NOW.toISOString() });
     expect((await after(12, source(many, { mayBeEmpty: true }))).emptySince).toBeUndefined();
   });
+  describe("that refuses us", () => {
+    const refusal = async () => Promise.reject(new HttpError(403, "https://example.org/events?locale=en"));
+    const on = async (days: number, one: Source, env = {}) =>
+      (await refresh([one], { ...ctx, env, now: new Date(NOW.getTime() + days * 86400000) }, paths)).sources[0]!;
+
+    it("waits for 14 days before it turns red, and keeps the last good list all along", async () => {
+      await on(0, source(many));
+      const good = await readFile(fileFor(source(many), paths), "utf8");
+      const first = await on(1, source(refusal));
+      expect(first).toMatchObject({ state: "refused", events: 6, lastSuccess: NOW.toISOString() });
+      expect(first.reason).toBe("403 from https://example.org/events. Last read on 2026-12-23, and that list is kept. Red after 14 days");
+      expect(needsAttention(first)).toBe(false);
+      expect(needsAttention(await on(13, source(refusal)))).toBe(false);
+      const late = await on(14, source(refusal));
+      expect(late).toMatchObject({ state: "failed", events: 6, reason: "403 from https://example.org/events. Not read for 14 days" });
+      expect(needsAttention(late)).toBe(true);
+      expect(await readFile(fileFor(source(many), paths), "utf8")).toBe(good);
+    });
+    it("starts the count again after one good answer", async () => {
+      await on(0, source(many));
+      await on(13, source(many));
+      expect((await on(20, source(refusal))).state).toBe("refused");
+    });
+    it("counts days that failed in another way too", async () => {
+      await on(0, source(many));
+      expect((await on(8, source(async () => Promise.reject(new HttpError(503, "https://example.org"))))).state).toBe("failed");
+      expect((await on(13, source(refusal))).state).toBe("refused");
+      expect((await on(14, source(refusal))).state).toBe("failed");
+    });
+    it("is red at once when it was never read", async () => {
+      expect(await on(0, source(refusal))).toMatchObject({ state: "failed", events: 0 });
+    });
+    it("is red at once when a key or an agreement is behind it", async () => {
+      const gates: Source["gate"][] = [{ type: "key", env: ["OK"] }, { type: "permission", env: "OK" }, { type: "switch", env: "OK" }];
+      for (const gate of gates) {
+        await on(0, source(many, { gate }), { OK: "granted" });
+        expect((await on(1, source(refusal, { gate }), { OK: "granted" })).state, gate.type).toBe("failed");
+      }
+    });
+    it("is not the same as a page that is gone, or a server in trouble", () => {
+      expect([401, 403, 429, 451].every((code) => isRefusal(new HttpError(code, "https://a.example")))).toBe(true);
+      expect([404, 410, 500, 503].some((code) => isRefusal(new HttpError(code, "https://a.example")))).toBe(false);
+      expect(isRefusal(new Error("Found no events"))).toBe(false);
+    });
+  });
   it("leaves the rest alone when only some sources run", async () => {
     const all = [source(many), source(many, { id: "y" })];
     await refresh(all, ctx, paths);
@@ -226,7 +271,9 @@ describe("polite fetching", () => {
   });
   it("leaves a site alone when robots.txt is refused", async () => {
     const { impl } = answer({ "https://b.example/robots.txt": [403, ""] });
-    await expect(createHttp(impl, noWait).text("https://b.example/")).rejects.toThrow("Could not read robots.txt");
+    const error = await createHttp(impl, noWait).text("https://b.example/").catch((e: unknown) => e);
+    expect(String(error)).toContain("Could not read robots.txt");
+    expect(isRefusal(error)).toBe(true);
   });
   it("does not retry a refusal, retries server trouble once, and hides keys in errors", async () => {
     const { impl, calls } = answer({ "https://c.example/robots.txt": [404, ""], "https://c.example/no?apikey=hidden": [403, ""], "https://c.example/down": [503, ""] });

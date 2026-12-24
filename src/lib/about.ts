@@ -3,7 +3,7 @@ import type { Lang } from "./i18n.ts";
 interface About {
   title: string;
   intro: string;
-  sources: { title: string; text: string[]; sheet: string; caption: string; source: string; method: string; events: string; checked: string; never: string; failed: string; quiet: (since: string) => string; after: string };
+  sources: { title: string; text: string[]; sheet: string; caption: string; source: string; method: string; events: string; checked: string; never: string; failed: string; refused: string; quiet: (since: string) => string; after: string };
   sections: { id: string; title: string; text: string[]; contact?: string }[];
   /** `analytics` only shows when there are analytics. */
   privacy: { id: string; title: string; host: string; analytics: string; links: string };
@@ -28,6 +28,7 @@ export const about: Record<Lang, About> = {
       checked: "Last answered",
       never: "Not yet",
       failed: "Last try failed",
+      refused: "Last try refused",
       quiet: (since) => `No events since ${since}`,
       after: "One event can be in several sources, so the numbers add up to more than the site shows. When a source cannot be read, its last good list stays until the next try.",
     },
@@ -87,6 +88,7 @@ export const about: Record<Lang, About> = {
       checked: "Dernière réponse",
       never: "Pas encore",
       failed: "Dernier essai raté",
+      refused: "Dernier essai refusé",
       quiet: (since) => `Aucun événement depuis le ${since}`,
       after: "Un même événement peut figurer dans plusieurs sources : le total dépasse donc le nombre affiché sur le site. Quand une source ne répond pas, sa dernière bonne liste reste en place jusqu’à l’essai suivant.",
     },
