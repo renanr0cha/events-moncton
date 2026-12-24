@@ -49,7 +49,8 @@ export interface SourceRef {
 }
 
 export type EventStatus = "cancelled" | "postponed" | "rescheduled";
-export type Registration = "required" | "none" | "full";
+/** "full" is about places in a class, "soldout" about tickets. */
+export type Registration = "required" | "none" | "full" | "soldout";
 
 export interface EventRecord {
   id: string;
@@ -123,11 +124,13 @@ export interface HttpOptions {
  * - open: runs every time
  * - key: needs credentials from the environment
  * - permission: the terms ask for permission first, so it stays off until the owner has it in writing
+ * - switch: runs until the owner sets the variable to "off"
  */
 export type Gate =
   | { type: "open" }
   | { type: "key"; env: string[] }
-  | { type: "permission"; env: string };
+  | { type: "permission"; env: string }
+  | { type: "switch"; env: string };
 
 export interface Source {
   id: string;
@@ -144,11 +147,15 @@ export interface Source {
   priority: number;
   /** This source collects from others, so it can hold the same event twice. */
   aggregator?: boolean;
+  /** Set when everything in this source is put on by the one who publishes it. */
+  organizer?: { name: Text; url: string };
   /**
    * Returning nothing is normal for this source. A sudden drop to nothing is still taken for a
    * failure, except with "always": that is for files the owner deletes on purpose.
    */
   mayBeEmpty?: boolean | "always";
+  /** Days of answers without any event before the run turns red. */
+  quietDays?: number;
   /** Returns null when there is nothing to do, for example an empty inbox. */
   fetch(ctx: FetchContext): Promise<RawEvent[]>;
 }
@@ -159,7 +166,8 @@ export interface SourceFile {
   events: EventRecord[];
 }
 
-export type SourceState = "ok" | "failed" | "skipped";
+/** "quiet": it answers, but has given nothing for so long that somebody should look. */
+export type SourceState = "ok" | "quiet" | "failed" | "skipped";
 
 export interface SourceStatus {
   id: string;
@@ -170,7 +178,21 @@ export interface SourceStatus {
   events: number;
   lastAttempt: string;
   lastSuccess?: string;
+  /** The first of the answers without any event, when the latest ones had none. */
+  emptySince?: string;
 }
+
+/** What the site has shown of one event. It outlives the event, so that its page does too. */
+export interface ArchiveEntry {
+  /** Changes when anything on the page of the event changes. */
+  hash: string;
+  /** The day of the last change. */
+  changed: string;
+  /** Left out when a source of the event does not allow keeping it. */
+  event?: EventRecord;
+}
+/** By the last six characters of the event id, which are also the end of its address. */
+export type Archive = Record<string, ArchiveEntry>;
 
 export interface StatusFile {
   generatedAt: string;

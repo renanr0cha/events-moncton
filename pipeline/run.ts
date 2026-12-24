@@ -1,9 +1,15 @@
 import type { FetchContext, Source, SourceFile, SourceStatus, StatusFile } from "./types.ts";
 import { cleanOccurrences, finish } from "./lib/normalize.ts";
+import { daysBetween, today } from "./lib/time.ts";
 import { fileFor, readJson, removeFile, writeJson, type Paths } from "./store.ts";
 
 /** Below this many events, an empty answer from a source is believable. */
 const SUSPICIOUS_FROM = 5;
+/** An answer without events can be true for a while. After this many days somebody should look. */
+export const QUIET_DAYS = 14;
+
+/** Red for the job: a person has to look at it. */
+export const needsAttention = (status: Pick<SourceStatus, "state">) => status.state === "failed" || status.state === "quiet";
 
 export function skipReason(source: Source, env: FetchContext["env"]): string | undefined {
   const { gate } = source;
@@ -13,6 +19,9 @@ export function skipReason(source: Source, env: FetchContext["env"]): string | u
   }
   if (gate.type === "permission") {
     return env[gate.env] === "granted" ? undefined : "Waiting for permission from the publisher";
+  }
+  if (gate.type === "switch") {
+    return /^\s*(off|no|false|0)\s*$/i.test(env[gate.env] ?? "") ? `Switched off with ${gate.env}` : undefined;
   }
   return undefined;
 }
@@ -31,7 +40,8 @@ export async function refresh(sources: Source[], ctx: FetchContext, paths: Paths
       const path = fileFor(source, paths);
       const before = await readJson<SourceFile>(path);
       const upcoming = (file?: SourceFile) => (file?.events ?? []).filter((e) => cleanOccurrences(e.occurrences, ctx.now).length).length;
-      const lastSuccess = before?.fetchedAt ?? previous?.sources.find((s) => s.id === source.id)?.lastSuccess;
+      const known = previous?.sources.find((s) => s.id === source.id);
+      const lastSuccess = before?.fetchedAt ?? known?.lastSuccess;
 
       const skipped = skipReason(source, ctx.env);
       if (skipped) {
@@ -47,10 +57,15 @@ export async function refresh(sources: Source[], ctx: FetchContext, paths: Paths
         }
         if (!events.length && !source.mayBeEmpty) throw new Error("Found no events");
         await writeJson(path, { source: source.id, fetchedAt: attempt, events } satisfies SourceFile);
-        return { id: source.id, state: "ok", events: events.length, lastAttempt: attempt, lastSuccess: attempt };
+        const answer = { id: source.id, events: events.length, lastAttempt: attempt, lastSuccess: attempt };
+        if (events.length || source.mayBeEmpty === "always") return { ...answer, state: "ok" };
+        const emptySince = known?.emptySince ?? attempt;
+        const days = daysBetween(today(new Date(emptySince)), today(ctx.now));
+        if (days < (source.quietDays ?? QUIET_DAYS)) return { ...answer, state: "ok", emptySince };
+        return { ...answer, state: "quiet", reason: `Answers, but has had no events for ${days} days`, emptySince };
       } catch (error) {
         const message = error instanceof Error ? error.message : String(error);
-        return { id: source.id, state: "failed", reason: message.slice(0, 200), events: upcoming(before), lastAttempt: attempt, lastSuccess };
+        return { id: source.id, state: "failed", reason: message.slice(0, 200), events: upcoming(before), lastAttempt: attempt, lastSuccess, emptySince: known?.emptySince };
       }
     }),
   );

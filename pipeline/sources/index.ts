@@ -4,6 +4,7 @@ import { capitol } from "./capitol.ts";
 import { cityOfDieppe } from "./city-of-dieppe.ts";
 import { cityOfMoncton } from "./city-of-moncton.ts";
 import { community } from "./community.ts";
+import { communitySheet } from "./community-sheet.ts";
 import { dieppeMarket } from "./dieppe-market.ts";
 import { downtown } from "./downtown.ts";
 import { library } from "./library.ts";
@@ -19,6 +20,7 @@ export const SOURCES: Source[] = [
   cityOfDieppe,
   downtown,
   artsdata,
+  communitySheet,
   community,
   ticketmaster,
   reddit,

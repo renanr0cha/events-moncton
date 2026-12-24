@@ -10,12 +10,15 @@ export interface Paths {
   repo: string;
   cache: string;
   status: string;
+  /** Two files, for the same reason as the sources: one may go into git and one may not. */
+  archive: Record<Source["storage"], string>;
 }
 
 export const pathsIn = (root: string): Paths => ({
   repo: join(root, "data/sources"),
   cache: join(root, ".cache/sources"),
   status: join(root, "data/status.json"),
+  archive: { repo: join(root, "data/archive.json"), cache: join(root, ".cache/sources/archive.json") },
 });
 
 export const PATHS = pathsIn(ROOT);

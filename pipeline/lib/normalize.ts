@@ -16,8 +16,11 @@ const PREFIXES: [RegExp, Pick<RawEvent, "status" | "registration">][] = [
   [/^\s*(cancell?ed|annul[ée]e?)\s*[-–—:!]+\s*/i, { status: "cancelled" }],
   [/^\s*(postponed|report[ée]e?)\s*[-–—:!]+\s*/i, { status: "postponed" }],
   [/^\s*(rescheduled|new date|nouvelle date)\s*[-–—:!]+\s*/i, { status: "rescheduled" }],
-  [/^\s*(full|sold out|complet)\s*[-–—:!]+\s*/i, { registration: "full" }],
-  [/\s*\((full|sold out|complet)\)\s*$/i, { registration: "full" }],
+  [/^\s*(full|complet)\s*[-–—:!]+\s*/i, { registration: "full" }],
+  [/\s*\((full|complet)\)\s*$/i, { registration: "full" }],
+  [/^\s*sold out\s*[-–—:!]+\s*/i, { registration: "soldout" }],
+  [/\s*\(sold out\)\s*$/i, { registration: "soldout" }],
+  [/\s+[-–—]+\s*(full|complet)\s*$/i, { registration: "full" }],
 ];
 
 /** Shows for school groups are listed by some venues but are not open to the public. */
@@ -63,9 +66,14 @@ export function cleanOccurrences(list: Occurrence[], now: Date): Occurrence[] {
   return [...seen.values()].sort((a, b) => (a.start < b.start ? -1 : 1));
 }
 
+/** Nobody else can get in. */
+export const isFull = (event: Pick<RawEvent, "registration">) => event.registration === "full" || event.registration === "soldout";
+
 /** Validates, cleans and groups what an adapter returned. Repeated dates become one event. */
 export function finish(source: Pick<Source, "id">, raws: RawEvent[], now: Date): EventRecord[] {
   const groups = new Map<string, EventRecord>();
+  /** Title and place, for each group. The page address comes from it, so it leaves the status out. */
+  const names = new Map<string, string>();
   for (const given of raws) {
     let raw = given;
     for (const [prefix, change] of PREFIXES) {
@@ -79,7 +87,8 @@ export function finish(source: Pick<Source, "id">, raws: RawEvent[], now: Date):
     const occurrences = cleanOccurrences(raw.occurrences, now);
     if (!occurrences.length) continue;
 
-    const key = `${[...titleWords(title)].sort().join(" ")}|${venueKey(venue)}|${raw.status ?? ""}${raw.registration === "full" ? "full" : ""}`;
+    const name = `${[...titleWords(title)].sort().join(" ")}|${venueKey(venue)}|`;
+    const key = `${name}${raw.status ?? ""}${isFull(raw) ? "full" : ""}`;
     const existing = groups.get(key);
     if (existing) {
       existing.occurrences = cleanOccurrences([...existing.occurrences, ...occurrences], now);
@@ -106,6 +115,11 @@ export function finish(source: Pick<Source, "id">, raws: RawEvent[], now: Date):
       sources: [{ id: source.id, url: raw.sourceUrl ?? raw.url, credit: raw.credit }],
     };
     groups.set(key, JSON.parse(JSON.stringify(record)) as EventRecord);
+    names.set(key, name);
+  }
+  // A cancelled show keeps its page. Only when other nights go on does the odd one get its own.
+  for (const [key, name] of names) {
+    if (key !== name && !groups.has(name) && [...names].find(([, n]) => n === name)![0] === key) groups.get(key)!.id = `${source.id}-${hash(name)}`;
   }
   return [...groups.values()].sort(byDate);
 }

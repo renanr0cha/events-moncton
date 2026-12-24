@@ -48,9 +48,9 @@ export function parsePrice(text: string | undefined): Price | undefined {
   return max > min ? { free: false, min, max } : { free: false, min };
 }
 
-/** Reads tags such as "(EN)", "(FR)", "(EN/FR)" and phrases such as "Presented in English". */
+/** Reads tags such as "(EN)", "[FR]", "(EN/FR)" and phrases such as "Presented in English". */
 export function languagesIn(text: string): Lang[] | undefined {
-  const tag = /\(\s*(en|fr|bil)\s*(?:[/&,+-]\s*(en|fr)\s*)?\)/i.exec(text);
+  const tag = /[([]\s*(en|fr|bil)\s*(?:[/&,+-]\s*(en|fr)\s*)?[)\]]/i.exec(text);
   if (tag) {
     if (tag[2] || /bil/i.test(tag[1]!)) return ["en", "fr"];
     return [tag[1]!.toLowerCase() as Lang];

@@ -2,15 +2,16 @@ import { mkdtemp, readFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { beforeEach, describe, expect, it } from "vitest";
+import { pastEvents, updateArchive } from "../pipeline/archive.ts";
 import { agesIn, categorize, isFamily, languagesIn, parsePrice } from "../pipeline/lib/classify.ts";
 import { createHttp } from "../pipeline/lib/http.ts";
 import { mergeSources } from "../pipeline/lib/merge.ts";
 import { cleanOccurrences, finish } from "../pipeline/lib/normalize.ts";
 import { titleSimilarity } from "../pipeline/lib/text.ts";
 import { instantToLocalIso, localIso, parseIso } from "../pipeline/lib/time.ts";
-import { refresh } from "../pipeline/run.ts";
-import { fileFor, readJson, type Paths } from "../pipeline/store.ts";
-import type { RawEvent, Source, SourceFile } from "../pipeline/types.ts";
+import { needsAttention, refresh } from "../pipeline/run.ts";
+import { fileFor, pathsIn, readJson, type Paths } from "../pipeline/store.ts";
+import type { Archive, EventRecord, RawEvent, Source, SourceFile } from "../pipeline/types.ts";
 import { context, fakeHttp, NOW } from "./helpers.ts";
 
 const raw = (over: Partial<RawEvent> = {}): RawEvent => ({
@@ -47,15 +48,26 @@ describe("normalizing", () => {
     expect(list.map((o) => o.start)).toEqual(["2026-12-01", "2026-12-23T07:00:00-04:00"]);
   });
   it("groups performances of one show and moves notices out of the title", () => {
-    const events = finish({ id: "x" }, [raw(), raw({ occurrences: [{ start: "2027-01-11T19:30:00" }] }), raw({ title: "CANCELLED - Example Show", occurrences: [{ start: "2027-01-12T19:30:00" }] }), raw({ title: "FULL-Book Club (EN)" })], NOW);
+    const events = finish({ id: "x" }, [raw(), raw({ occurrences: [{ start: "2027-01-11T19:30:00" }] }), raw({ title: "CANCELLED - Example Show", occurrences: [{ start: "2027-01-12T19:30:00" }] }), raw({ title: "FULL-Book Club (EN)" }), raw({ title: "Jazz Night (Sold Out)" }), raw({ title: "Atelier de tapis - COMPLET" })], NOW);
     expect(events.map((e) => [e.title, e.occurrences.length, e.status, e.registration])).toEqual([
+      ["Atelier de tapis", 1, undefined, "full"],
       ["Book Club", 1, undefined, "full"],
       ["Example Show", 2, undefined, undefined],
+      ["Jazz Night", 1, undefined, "soldout"],
       ["Example Show", 1, "cancelled", undefined],
     ]);
   });
   it("rejects other towns, school shows and links that are not web links", () => {
     expect(finish({ id: "x" }, [raw({ venue: "Hall", city: "Fredericton" }), raw({ title: "Glob (Scolaire)" }), raw({ url: "javascript:alert(1)" })], NOW)).toEqual([]);
+  });
+  it("keeps the address of a show that is cancelled or sold out", () => {
+    const id = (list: RawEvent[]) => finish({ id: "x" }, list, NOW).map((e) => e.id);
+    const [plain] = id([raw()]);
+    expect(id([raw({ status: "cancelled" })])).toEqual([plain]);
+    expect(id([raw({ title: "Example Show (Sold Out)" })])).toEqual([plain]);
+    const both = id([raw({ occurrences: [{ start: "2027-01-12T19:30:00" }], status: "cancelled" }), raw({ occurrences: [{ start: "2027-01-13T19:30:00" }] })]);
+    expect(new Set(both).size).toBe(2);
+    expect(both[1]).toBe(plain);
   });
   it("gives the same id on every run", () => {
     expect(finish({ id: "x" }, [raw()], NOW)[0]!.id).toBe(finish({ id: "x" }, [raw({ occurrences: [{ start: "2027-02-01" }] })], NOW)[0]!.id);
@@ -131,7 +143,7 @@ describe("a source that fails", () => {
   let paths: Paths;
   beforeEach(async () => {
     const dir = await mkdtemp(join(tmpdir(), "events-"));
-    paths = { repo: join(dir, "repo"), cache: join(dir, "cache"), status: join(dir, "status.json") };
+    paths = pathsIn(dir);
   });
   const source = (fetch: Source["fetch"], over: Partial<Source> = {}): Source => ({
     id: "x", name: { en: "X", fr: "X" }, homepage: "https://example.org", method: { en: "", fr: "" }, gate: { type: "open" }, storage: "repo", priority: 1, fetch, ...over,
@@ -155,6 +167,18 @@ describe("a source that fails", () => {
     await refresh([source(many, { mayBeEmpty: "always" })], ctx, paths);
     const status = await refresh([source(async () => [], { mayBeEmpty: "always" })], ctx, paths);
     expect(status.sources[0]).toMatchObject({ state: "ok", events: 0 });
+  });
+  it("turns red when a source has been silent for too long, and says since when", async () => {
+    const silent = source(async () => [], { mayBeEmpty: true, quietDays: 10 });
+    const after = async (days: number, one = silent) => (await refresh([one], { ...ctx, now: new Date(NOW.getTime() + days * 86400000) }, paths)).sources[0]!;
+    expect(await after(0)).toMatchObject({ state: "ok", emptySince: NOW.toISOString() });
+    expect(await after(9)).toMatchObject({ state: "ok", emptySince: NOW.toISOString() });
+    const quiet = await after(10);
+    expect(quiet).toMatchObject({ state: "quiet", emptySince: NOW.toISOString(), reason: "Answers, but has had no events for 10 days" });
+    expect(needsAttention(quiet)).toBe(true);
+    // A day of trouble in between does not start the count again. One event does.
+    expect(await after(11, source(async () => Promise.reject(new Error("503")), { mayBeEmpty: true }))).toMatchObject({ state: "failed", emptySince: NOW.toISOString() });
+    expect((await after(12, source(many, { mayBeEmpty: true }))).emptySince).toBeUndefined();
   });
   it("leaves the rest alone when only some sources run", async () => {
     const all = [source(many), source(many, { id: "y" })];
@@ -219,5 +243,49 @@ describe("polite fetching", () => {
     await http.text("https://d.example/1");
     await http.text("https://d.example/2");
     expect(waits[0]).toBeGreaterThan(3500);
+  });
+});
+
+describe("the archive", () => {
+  const day = (n: number) => new Date(NOW.getTime() + n * 86400000);
+  const base = { homepage: "https://example.org", method: { en: "", fr: "" }, priority: 1, fetch: async () => [], name: { en: "", fr: "" } };
+  const sources: Source[] = [
+    { ...base, id: "open", gate: { type: "open" }, storage: "repo" },
+    { ...base, id: "sheet", gate: { type: "switch", env: "SHEET" }, storage: "cache" },
+    { ...base, id: "key", gate: { type: "key", env: ["KEY"] }, storage: "cache" },
+  ];
+  const make = (id: string, title: string, start = "2026-12-24T19:00:00", price?: number) => finish({ id }, [raw({ title, occurrences: [{ start }], price: price ? { free: false, min: price } : undefined })], NOW);
+  const keys = (archive: Archive) => Object.values(archive).map((e) => e.event?.title);
+  let paths: Paths;
+  let run: (events: EventRecord[], n: number, env?: Record<string, string>) => Promise<Archive>;
+  beforeEach(async () => {
+    paths = pathsIn(await mkdtemp(join(tmpdir(), "archive-")));
+    run = (events, n, env = { KEY: "k" }) => updateArchive(events, { now: day(n), env, sources }, paths);
+  });
+
+  it("remembers the day of the last change", async () => {
+    const changed = async (events: EventRecord[], n: number) => Object.values(await run(events, n))[0]!.changed;
+    expect(await changed(make("open", "Gala", undefined, 10), 0)).toBe("2026-12-23");
+    expect(await changed(make("open", "Gala", undefined, 10), 1)).toBe("2026-12-23");
+    expect(await changed(make("open", "Gala", undefined, 12), 1)).toBe("2026-12-24");
+  });
+  it("keeps what is over for half a year, and nothing that was taken down before its day", async () => {
+    await run([...make("open", "Gala"), ...make("open", "Withdrawn", "2027-02-01T19:00:00")], 0);
+    const after = await run([], 2);
+    expect(keys(after)).toEqual(["Gala"]);
+    expect(pastEvents(after, [], day(2)).map((e) => e.title)).toEqual(["Gala"]);
+    expect(pastEvents(after, [], day(1))).toEqual([]);
+    expect(keys(await run([], 181))).toEqual(["Gala"]);
+    expect(keys(await run([], 183))).toEqual([]);
+  });
+  it("keeps out of git what does not belong there, and does not keep what comes with a key", async () => {
+    await run([...make("open", "Gala"), ...make("sheet", "Bingo"), ...make("key", "Hockey")], 0);
+    expect(keys((await readJson<Archive>(paths.archive.repo))!)).toEqual(["Gala"]);
+    expect(keys((await readJson<Archive>(paths.archive.cache))!).sort()).toEqual(["Bingo", undefined]);
+    expect(keys(await run([], 2)).sort()).toEqual(["Bingo", "Gala"]);
+  });
+  it("drops the past events of a source that is switched off", async () => {
+    await run([...make("open", "Gala"), ...make("sheet", "Bingo")], 0);
+    expect(keys(await run([], 2, { SHEET: "off" }))).toEqual(["Gala"]);
   });
 });

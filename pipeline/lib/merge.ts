@@ -1,5 +1,5 @@
 import type { EventRecord, Occurrence } from "../types.ts";
-import { byDate, cleanOccurrences } from "./normalize.ts";
+import { byDate, cleanOccurrences, isFull } from "./normalize.ts";
 import { dateOf } from "./time.ts";
 import { titleSimilarity } from "./text.ts";
 import { isSingleStage, venueKey } from "./venues.ts";
@@ -43,6 +43,8 @@ function combine(main: EventRecord, other: EventRecord, now: Date): EventRecord 
     if (o.allDay && !o.end && !twin.allDay) return twin;
     return !o.end && twin.end && twin.start === o.start ? { ...o, end: twin.end } : o;
   });
+  // "Sold out" on one night of three says nothing about the other two.
+  const sameDates = main.occurrences.every((o) => other.occurrences.some((p) => dateOf(p.start) === dateOf(o.start)));
   const frenchTitle = main.titleFr ?? other.titleFr ?? (isFrenchOnly(other) && other.title !== main.title ? other.title : undefined);
   const merged: EventRecord = {
     ...main,
@@ -54,8 +56,8 @@ function combine(main: EventRecord, other: EventRecord, now: Date): EventRecord 
     price: main.price ?? other.price,
     languages: main.languages ?? other.languages,
     ages: main.ages ?? other.ages,
-    registration: main.registration ?? other.registration,
-    status: main.status ?? other.status,
+    registration: main.registration ?? (sameDates || !isFull(other) ? other.registration : undefined),
+    status: main.status ?? (sameDates ? other.status : undefined),
     sources: [...main.sources, ...other.sources.filter((s) => !main.sources.some((m) => m.id === s.id))],
   };
   return JSON.parse(JSON.stringify(merged)) as EventRecord;

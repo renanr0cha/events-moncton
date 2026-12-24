@@ -1,6 +1,6 @@
 {
  "source": "artsdata",
- "fetchedAt": "2026-12-23T23:31:26.134Z",
+ "fetchedAt": "2026-12-24T01:52:02.680Z",
  "events": [
   {
    "id": "artsdata-1gejdp",
@@ -227,7 +227,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -301,7 +301,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -533,7 +533,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -613,7 +613,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -735,7 +735,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -1005,7 +1005,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -1106,7 +1106,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "learning",
@@ -1211,7 +1211,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "comedy",
+   "category": "stage",
    "family": false,
    "url": "https://capitol.nb.ca/en/tickets-events/figaro",
    "sources": [
@@ -1426,7 +1426,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -1599,7 +1599,7 @@
     "address": "331 avenue Acadie",
     "municipality": "dieppe"
    },
-   "category": "stage",
+   "category": "music",
    "family": false,
    "url": "https://scenesfrancophones.ca/spectacles/guillaume-arsenault-les-plantes-continuent-de-pousser-meme-quand-tu-dors-14436",
    "sources": [
@@ -1619,7 +1619,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -1669,7 +1669,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -1750,7 +1750,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "music",
+   "category": "stage",
    "family": true,
    "url": "https://capitol.nb.ca/en/tickets-events/when-you-wish-upon-a-star",
    "sources": [
@@ -2070,7 +2070,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -2196,7 +2196,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -2266,7 +2266,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "331",
+    "address": "ave. Acadie",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -2443,7 +2443,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "stage",
+   "category": "comedy",
    "family": false,
    "url": "https://capitol.nb.ca/en/tickets-events/real-beland",
    "sources": [
@@ -2491,7 +2491,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "festival",
+   "category": "stage",
    "family": false,
    "url": "https://capitol.nb.ca/en/tickets-events/jason-cyrus-live-2027",
    "sources": [

@@ -27,8 +27,22 @@ const KNOWN: KnownVenue[] = [
   { match: /moncton public library|bibliotheque publique de moncton/, name: "Moncton Public Library", nameFr: "Bibliothèque publique de Moncton", address: "644 Main Street", municipality: "moncton" },
   { match: /resurgo/, name: "Resurgo Place", nameFr: "Place Resurgo", address: "20 Mountain Road", municipality: "moncton" },
   { match: /tide (&|and) boar.*ballroom/, name: "Tide & Boar Ballroom", municipality: "moncton", single: true },
+  { match: /tide (&|and) boar/, name: "Tide & Boar", municipality: "moncton" },
+  { match: /o'?creek brewing/, name: "O’Creek Brewing Company", address: "175 Barker Street", municipality: "moncton" },
+  { match: /tire shack/, name: "Tire Shack Brewing Company", municipality: "moncton" },
+  { match: /holy whale/, name: "Holy Whale Beer Hall and Garden", address: "391 Coverdale Road", municipality: "riverview" },
+  { match: /riverview lions/, name: "Riverview Lions Community Centre", address: "701 Coverdale Road", municipality: "riverview" },
+  { match: /legion.*branch 6\b/, name: "Royal Canadian Legion Branch 6", nameFr: "Légion royale canadienne, filiale 6", address: "100 War Veterans Avenue", municipality: "moncton" },
+  { match: /xeroz/, name: "Xeroz Arcade/Bar", address: "234 St. George Street", municipality: "moncton" },
+  { match: /comic hunter/, name: "The Comic Hunter", address: "321 St. George Street", municipality: "moncton" },
+  { match: /chris rock tavern/, name: "Chris Rock Tavern", address: "48 Albert Street", municipality: "moncton" },
+  { match: /hub city pub/, name: "Hub City Pub", municipality: "moncton" },
+  { match: /moncton coliseum|colisee de moncton/, name: "Moncton Coliseum", nameFr: "Colisée de Moncton", municipality: "moncton" },
   { match: /magnetic hill zoo|zoo de magnetic hill/, name: "Magnetic Hill Zoo", nameFr: "Zoo de Magnetic Hill", address: "125 Magic Mountain Road", municipality: "moncton" },
 ];
+
+/** Halls and towns near the three this site is about. "Shediac Road" is a street in Moncton. */
+const OUTSIDE = /\b(memramcook|monument.lefebvre|shediac(?! r)|cap.pele|sackville|bouctouche|hillsborough|salisbury(?! r))\b/;
 
 const plainName = (name: string) => stripAccents(name).toLowerCase().replace(/[’‘]/g, "'");
 
@@ -52,7 +66,7 @@ export function resolveVenue(name = "", nameFr?: string, address?: string, city?
     return { name: known.name, nameFr: known.nameFr, address: known.address ?? address, municipality: known.municipality };
   }
   const municipality = municipalityOf(city ?? "") ?? municipalityOf(`${address ?? ""} ${name}`);
-  if (!municipality && city) return null;
+  if (!municipality && (city || OUTSIDE.test(plainName(name)))) return null;
   return {
     name: name.trim(),
     nameFr: nameFr && nameFr !== name ? nameFr.trim() : undefined,

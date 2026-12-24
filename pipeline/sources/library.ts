@@ -106,6 +106,7 @@ export const library: Source = {
   gate: { type: "open" },
   storage: "repo",
   priority: 80,
+  organizer: { name: { en: "Moncton Public Library", fr: "Bibliothèque publique de Moncton" }, url: "https://monctonpubliclibrary.ca/" },
   async fetch({ http, now }) {
     const events: RawEvent[] = [];
     for (const { id, audience } of CALENDARS) {
