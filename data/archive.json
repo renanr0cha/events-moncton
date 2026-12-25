@@ -91,8 +91,8 @@
   }
  },
  "0mt3v5": {
-  "hash": "ydwdbq",
-  "changed": "2026-12-23",
+  "hash": "uqrr2v",
+  "changed": "2026-12-25",
   "event": {
    "id": "artsdata-0mt3v5",
    "title": "Guillaume Arsenault",
@@ -106,7 +106,7 @@
     "address": "331 avenue Acadie",
     "municipality": "dieppe"
    },
-   "category": "music",
+   "category": "stage",
    "family": false,
    "url": "https://scenesfrancophones.ca/spectacles/guillaume-arsenault-les-plantes-continuent-de-pousser-meme-quand-tu-dors-14436",
    "sources": [
@@ -588,8 +588,8 @@
   }
  },
  "2txal5": {
-  "hash": "qzam4l",
-  "changed": "2026-12-23",
+  "hash": "idhlk0",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-2txal5",
    "title": "Hackmatack Children’s Choice Award book club",
@@ -625,7 +625,7 @@
    "languages": [
     "fr"
    ],
-   "registration": "required",
+   "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -1417,8 +1417,8 @@
   }
  },
  "7hczbm": {
-  "hash": "307shc",
-  "changed": "2026-12-24",
+  "hash": "p1lkjg",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-7hczbm",
    "title": "Toddler Time",
@@ -1470,6 +1470,10 @@
     {
      "start": "2027-02-17T10:15:00-04:00",
      "end": "2027-02-17T11:15:00-04:00"
+    },
+    {
+     "start": "2027-02-23T10:15:00-04:00",
+     "end": "2027-02-23T11:15:00-04:00"
     }
    ],
    "venue": {
@@ -1573,8 +1577,8 @@
   }
  },
  "7xy43e": {
-  "hash": "79od1y",
-  "changed": "2026-12-23",
+  "hash": "2kqyws",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-7xy43e",
    "title": "SOS Homework",
@@ -1602,6 +1606,10 @@
     {
      "start": "2027-02-16T15:45:00-04:00",
      "end": "2027-02-16T16:45:00-04:00"
+    },
+    {
+     "start": "2027-02-23T15:45:00-04:00",
+     "end": "2027-02-23T16:45:00-04:00"
     }
    ],
    "venue": {
@@ -2297,8 +2305,8 @@
   }
  },
  "az4j13": {
-  "hash": "ij1a5j",
-  "changed": "2026-12-23",
+  "hash": "5b43rs",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-az4j13",
    "title": "Family Film",
@@ -2324,7 +2332,7 @@
     "free": true
    },
    "languages": [
-    "en"
+    "fr"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2629,8 +2637,8 @@
   }
  },
  "boaozy": {
-  "hash": "ry0tap",
-  "changed": "2026-12-23",
+  "hash": "8f0epb",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-boaozy",
    "title": "Spanish Conversation Circle",
@@ -2662,6 +2670,10 @@
     {
      "start": "2027-02-16T17:30:00-04:00",
      "end": "2027-02-16T18:30:00-04:00"
+    },
+    {
+     "start": "2027-02-23T17:30:00-04:00",
+     "end": "2027-02-23T18:30:00-04:00"
     }
    ],
    "venue": {
@@ -3117,8 +3129,8 @@
   }
  },
  "e5fm74": {
-  "hash": "r7l2mp",
-  "changed": "2026-12-23",
+  "hash": "52jxdx",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-e5fm74",
    "title": "Let's Speak French",
@@ -3126,6 +3138,10 @@
     {
      "start": "2027-01-26T18:00:00-04:00",
      "end": "2027-01-26T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-23T18:00:00-04:00",
+     "end": "2027-02-23T19:00:00-04:00"
     }
    ],
    "venue": {
@@ -3259,8 +3275,8 @@
   }
  },
  "ek8rp2": {
-  "hash": "ciadlc",
-  "changed": "2026-12-24",
+  "hash": "fvk79m",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-ek8rp2",
    "title": "Book Club: Monday Afternoon",
@@ -3292,8 +3308,6 @@
    "languages": [
     "en"
    ],
-   "ages": "18+",
-   "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -4178,8 +4192,8 @@
   }
  },
  "lcf830": {
-  "hash": "6k0ek3",
-  "changed": "2026-12-24",
+  "hash": "5u7j9s",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-lcf830",
    "title": "Wills, Power of Attorney, and Estate Planning",
@@ -4205,7 +4219,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -4328,8 +4342,8 @@
   }
  },
  "lxa8i7": {
-  "hash": "tjw1th",
-  "changed": "2026-12-23",
+  "hash": "u3f6vm",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-lxa8i7",
    "title": "Moncton Chess Club",
@@ -4361,6 +4375,10 @@
     {
      "start": "2027-02-16T17:30:00-04:00",
      "end": "2027-02-16T19:30:00-04:00"
+    },
+    {
+     "start": "2027-02-23T17:30:00-04:00",
+     "end": "2027-02-23T19:30:00-04:00"
     }
    ],
    "venue": {
@@ -4849,8 +4867,8 @@
   }
  },
  "oq0qb4": {
-  "hash": "h1fc87",
-  "changed": "2026-12-23",
+  "hash": "0intoz",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-oq0qb4",
    "title": "YWCA Pathways Lite Community Support",
@@ -4866,6 +4884,10 @@
     {
      "start": "2027-02-09T10:30:00-04:00",
      "end": "2027-02-09T11:30:00-04:00"
+    },
+    {
+     "start": "2027-02-23T10:30:00-04:00",
+     "end": "2027-02-23T11:30:00-04:00"
     }
    ],
    "venue": {
@@ -6124,8 +6146,8 @@
   }
  },
  "vtwr86": {
-  "hash": "k9o3tu",
-  "changed": "2026-12-23",
+  "hash": "2i3ova",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-vtwr86",
    "title": "English Conversation Circle",
@@ -6217,6 +6239,10 @@
     {
      "start": "2027-02-21T15:00:00-04:00",
      "end": "2027-02-21T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-23T16:45:00-04:00",
+     "end": "2027-02-23T17:45:00-04:00"
     }
    ],
    "venue": {
@@ -6717,8 +6743,8 @@
   }
  },
  "yr1n15": {
-  "hash": "92s2zl",
-  "changed": "2026-12-23",
+  "hash": "4xa2o5",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-yr1n15",
    "title": "Book Club: Tuesday Evening",
@@ -6726,6 +6752,10 @@
     {
      "start": "2027-01-26T18:30:00-04:00",
      "end": "2027-01-26T19:30:00-04:00"
+    },
+    {
+     "start": "2027-02-23T18:30:00-04:00",
+     "end": "2027-02-23T19:30:00-04:00"
     }
    ],
    "venue": {
@@ -6753,8 +6783,8 @@
   }
  },
  "ywkgyi": {
-  "hash": "ttzwjg",
-  "changed": "2026-12-23",
+  "hash": "cr3rwg",
+  "changed": "2026-12-25",
   "event": {
    "id": "library-ywkgyi",
    "title": "Zine Workshop",
@@ -6762,6 +6792,10 @@
     {
      "start": "2027-01-26T18:00:00-04:00",
      "end": "2027-01-26T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-23T18:00:00-04:00",
+     "end": "2027-02-23T19:00:00-04:00"
     }
    ],
    "venue": {
