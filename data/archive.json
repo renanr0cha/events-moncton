@@ -91,8 +91,8 @@
   }
  },
  "0mt3v5": {
-  "hash": "uqrr2v",
-  "changed": "2026-12-25",
+  "hash": "ydwdbq",
+  "changed": "2026-12-26",
   "event": {
    "id": "artsdata-0mt3v5",
    "title": "Guillaume Arsenault",
@@ -106,7 +106,7 @@
     "address": "331 avenue Acadie",
     "municipality": "dieppe"
    },
-   "category": "stage",
+   "category": "music",
    "family": false,
    "url": "https://scenesfrancophones.ca/spectacles/guillaume-arsenault-les-plantes-continuent-de-pousser-meme-quand-tu-dors-14436",
    "sources": [
@@ -209,8 +209,8 @@
   }
  },
  "13406d": {
-  "hash": "i3gfvh",
-  "changed": "2026-12-23",
+  "hash": "t41afx",
+  "changed": "2026-12-26",
   "event": {
    "id": "library-13406d",
    "title": "Songs & Rhymes",
@@ -218,6 +218,10 @@
     {
      "start": "2027-02-10T10:00:00-04:00",
      "end": "2027-02-10T11:00:00-04:00"
+    },
+    {
+     "start": "2027-02-24T10:00:00-04:00",
+     "end": "2027-02-24T11:00:00-04:00"
     }
    ],
    "venue": {
@@ -283,16 +287,13 @@
   }
  },
  "1p09oh": {
-  "hash": "cknojb",
-  "changed": "2026-12-23",
+  "hash": "clbofj",
+  "changed": "2026-12-26",
   "event": {
    "id": "city-of-dieppe-1p09oh",
    "title": "Fun on Ice",
    "titleFr": "Plaisirs sur glace",
    "occurrences": [
-    {
-     "start": "2026-12-25T18:30:00-04:00"
-    },
     {
      "start": "2027-01-01T18:30:00-04:00"
     }
@@ -303,7 +304,7 @@
    },
    "category": "sports",
    "family": false,
-   "url": "https://calendrier-calendar.dieppe.ca/default/detail/2026-12-25-1830-Fun-on-Ice",
+   "url": "https://calendrier-calendar.dieppe.ca/default/detail/2027-01-01-1830-Fun-on-Ice",
    "sources": [
     {
      "id": "city-of-dieppe",
@@ -588,8 +589,8 @@
   }
  },
  "2txal5": {
-  "hash": "idhlk0",
-  "changed": "2026-12-25",
+  "hash": "qzam4l",
+  "changed": "2026-12-26",
   "event": {
    "id": "library-2txal5",
    "title": "Hackmatack Children’s Choice Award book club",
@@ -625,7 +626,7 @@
    "languages": [
     "fr"
    ],
-   "registration": "none",
+   "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -1417,8 +1418,8 @@
   }
  },
  "7hczbm": {
-  "hash": "p1lkjg",
-  "changed": "2026-12-25",
+  "hash": "53a1uk",
+  "changed": "2026-12-26",
   "event": {
    "id": "library-7hczbm",
    "title": "Toddler Time",
@@ -1474,6 +1475,10 @@
     {
      "start": "2027-02-23T10:15:00-04:00",
      "end": "2027-02-23T11:15:00-04:00"
+    },
+    {
+     "start": "2027-02-24T10:15:00-04:00",
+     "end": "2027-02-24T11:15:00-04:00"
     }
    ],
    "venue": {
@@ -2227,8 +2232,8 @@
   }
  },
  "awycp7": {
-  "hash": "85jmib",
-  "changed": "2026-12-23",
+  "hash": "40qq8n",
+  "changed": "2026-12-26",
   "event": {
    "id": "library-awycp7",
    "title": "Art Journal Club",
@@ -2236,6 +2241,10 @@
     {
      "start": "2027-01-27T15:30:00-04:00",
      "end": "2027-01-27T17:00:00-04:00"
+    },
+    {
+     "start": "2027-02-24T15:30:00-04:00",
+     "end": "2027-02-24T17:00:00-04:00"
     }
    ],
    "venue": {
@@ -3275,8 +3284,8 @@
   }
  },
  "ek8rp2": {
-  "hash": "fvk79m",
-  "changed": "2026-12-25",
+  "hash": "ciadlc",
+  "changed": "2026-12-26",
   "event": {
    "id": "library-ek8rp2",
    "title": "Book Club: Monday Afternoon",
@@ -3308,6 +3317,8 @@
    "languages": [
     "en"
    ],
+   "ages": "18+",
+   "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -3761,8 +3772,8 @@
   }
  },
  "iupgrw": {
-  "hash": "mxoepl",
-  "changed": "2026-12-23",
+  "hash": "vzdhhb",
+  "changed": "2026-12-26",
   "event": {
    "id": "library-iupgrw",
    "title": "Arabic Conversation Circle حلقة محادثة باللغة العربية",
@@ -3790,6 +3801,10 @@
     {
      "start": "2027-02-17T17:00:00-04:00",
      "end": "2027-02-17T18:00:00-04:00"
+    },
+    {
+     "start": "2027-02-24T17:00:00-04:00",
+     "end": "2027-02-24T18:00:00-04:00"
     }
    ],
    "venue": {
@@ -4678,8 +4693,8 @@
   }
  },
  "mtsa4c": {
-  "hash": "bn96if",
-  "changed": "2026-12-23",
+  "hash": "2ozpgh",
+  "changed": "2026-12-26",
   "event": {
    "id": "library-mtsa4c",
    "title": "Teen After School Drop-ins",
@@ -4703,6 +4718,10 @@
     {
      "start": "2027-02-17T16:30:00-04:00",
      "end": "2027-02-17T19:30:00-04:00"
+    },
+    {
+     "start": "2027-02-24T16:30:00-04:00",
+     "end": "2027-02-24T19:30:00-04:00"
     }
    ],
    "venue": {
@@ -5287,8 +5306,8 @@
   }
  },
  "qimdoe": {
-  "hash": "y0yo7m",
-  "changed": "2026-12-24",
+  "hash": "rahm16",
+  "changed": "2026-12-26",
   "event": {
    "id": "library-qimdoe",
    "title": "French Conversation Circle",
@@ -5352,6 +5371,10 @@
     {
      "start": "2027-02-21T15:00:00-04:00",
      "end": "2027-02-21T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-24T18:00:00-04:00",
+     "end": "2027-02-24T19:00:00-04:00"
     }
    ],
    "venue": {
@@ -5761,6 +5784,33 @@
    ]
   }
  },
+ "sl3kzk": {
+  "hash": "od512e",
+  "changed": "2026-12-26",
+  "event": {
+   "id": "city-of-dieppe-sl3kzk",
+   "title": "Active Tuesday",
+   "titleFr": "Mardi actif",
+   "occurrences": [
+    {
+     "start": "2027-01-05T18:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "",
+    "municipality": "dieppe"
+   },
+   "category": "community",
+   "family": false,
+   "url": "https://calendrier-calendar.dieppe.ca/default/detail/2027-01-05-1830-Active-Tuesday",
+   "sources": [
+    {
+     "id": "city-of-dieppe",
+     "url": "https://www.dieppe.ca/en/"
+    }
+   ]
+  }
+ },
  "tmfvsv": {
   "hash": "c0xpoc",
   "changed": "2026-12-23",
@@ -6146,8 +6196,8 @@
   }
  },
  "vtwr86": {
-  "hash": "2i3ova",
-  "changed": "2026-12-25",
+  "hash": "b9pvm8",
+  "changed": "2026-12-26",
   "event": {
    "id": "library-vtwr86",
    "title": "English Conversation Circle",
@@ -6243,6 +6293,10 @@
     {
      "start": "2027-02-23T16:45:00-04:00",
      "end": "2027-02-23T17:45:00-04:00"
+    },
+    {
+     "start": "2027-02-24T11:00:00-04:00",
+     "end": "2027-02-24T12:00:00-04:00"
     }
    ],
    "venue": {
@@ -6396,8 +6450,8 @@
   }
  },
  "x28xhp": {
-  "hash": "1t1e3o",
-  "changed": "2026-12-23",
+  "hash": "i3v8vo",
+  "changed": "2026-12-26",
   "event": {
    "id": "library-x28xhp",
    "title": "Tech & Connect",
@@ -6429,6 +6483,10 @@
     {
      "start": "2027-02-17T14:30:00-04:00",
      "end": "2027-02-17T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-24T14:30:00-04:00",
+     "end": "2027-02-24T16:00:00-04:00"
     }
    ],
    "venue": {
