@@ -91,8 +91,8 @@
   }
  },
  "0mt3v5": {
-  "hash": "ydwdbq",
-  "changed": "2026-12-26",
+  "hash": "uqrr2v",
+  "changed": "2026-12-27",
   "event": {
    "id": "artsdata-0mt3v5",
    "title": "Guillaume Arsenault",
@@ -106,7 +106,7 @@
     "address": "331 avenue Acadie",
     "municipality": "dieppe"
    },
-   "category": "music",
+   "category": "stage",
    "family": false,
    "url": "https://scenesfrancophones.ca/spectacles/guillaume-arsenault-les-plantes-continuent-de-pousser-meme-quand-tu-dors-14436",
    "sources": [
@@ -4635,8 +4635,8 @@
   }
  },
  "mod26c": {
-  "hash": "bffjq4",
-  "changed": "2026-12-23",
+  "hash": "xdh3sa",
+  "changed": "2026-12-27",
   "event": {
    "id": "library-mod26c",
    "title": "The Makery",
@@ -4664,6 +4664,10 @@
     {
      "start": "2027-02-18T15:30:00-04:00",
      "end": "2027-02-18T16:30:00-04:00"
+    },
+    {
+     "start": "2027-02-25T15:30:00-04:00",
+     "end": "2027-02-25T16:30:00-04:00"
     }
    ],
    "venue": {

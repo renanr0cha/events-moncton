@@ -1,6 +1,6 @@
 {
  "source": "artsdata",
- "fetchedAt": "2026-12-26T15:42:36.192Z",
+ "fetchedAt": "2026-12-27T16:12:32.198Z",
  "events": [
   {
    "id": "artsdata-1gejdp",
@@ -123,7 +123,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "comedy",
+   "category": "stage",
    "family": false,
    "url": "https://capitol.nb.ca/en/tickets-events/savage-society",
    "sources": [
@@ -1211,7 +1211,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "comedy",
+   "category": "stage",
    "family": false,
    "url": "https://capitol.nb.ca/en/tickets-events/figaro",
    "sources": [
@@ -1599,7 +1599,7 @@
     "address": "331 avenue Acadie",
     "municipality": "dieppe"
    },
-   "category": "music",
+   "category": "stage",
    "family": false,
    "url": "https://scenesfrancophones.ca/spectacles/guillaume-arsenault-les-plantes-continuent-de-pousser-meme-quand-tu-dors-14436",
    "sources": [
