@@ -1,31 +1,7 @@
 {
  "source": "downtown",
- "fetchedAt": "2026-12-27T16:12:32.198Z",
+ "fetchedAt": "2026-12-28T20:02:19.362Z",
  "events": [
-  {
-   "id": "downtown-30835o",
-   "title": "2026 Grand Year-End Gala – Caribbean Glow Night-Grand Gala De Fin D’année 2026 – Nuit Éclat Caribéen",
-   "occurrences": [
-    {
-     "start": "2026-12-26T20:00:00-04:00",
-     "end": "2026-12-27T01:00:00-04:00"
-    }
-   ],
-   "venue": {
-    "name": "Crowne Plaza Downtown Moncton",
-    "address": "1005 Main Street",
-    "municipality": "moncton"
-   },
-   "category": "festival",
-   "family": false,
-   "url": "https://allevents.in/moncton/2026-grand-year-end-gala-caribbean-glow-night-grand-gala-de-fin-dann%C3%89e-2026-nuit-%C3%89clat-carib%C3%89en-tick/80003118753003",
-   "sources": [
-    {
-     "id": "downtown",
-     "url": "https://downtownmoncton.com/event/2026-grand-year-end-gala-caribbean-glow-night-grand-gala-de-fin-dannee-2026-nuit-eclat-caribeen/"
-    }
-   ]
-  },
   {
    "id": "downtown-avn5x5",
    "title": "New Year’s Eve Family Fun Fest",
