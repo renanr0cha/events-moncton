@@ -1,7 +1,7 @@
 {
  "0304zp": {
-  "hash": "m5m31u",
-  "changed": "2026-12-23",
+  "hash": "lsbzuu",
+  "changed": "2026-12-29",
   "event": {
    "id": "library-0304zp",
    "title": "Storytime",
@@ -33,6 +33,10 @@
     {
      "start": "2027-02-20T10:30:00-04:00",
      "end": "2027-02-20T11:30:00-04:00"
+    },
+    {
+     "start": "2027-02-27T10:30:00-04:00",
+     "end": "2027-02-27T11:30:00-04:00"
     }
    ],
    "venue": {
@@ -61,8 +65,8 @@
   }
  },
  "0h4r1w": {
-  "hash": "1d3tiu",
-  "changed": "2026-12-24",
+  "hash": "bt0oqo",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-0h4r1w",
    "title": "Lilianne Cormier",
@@ -73,7 +77,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -91,8 +95,8 @@
   }
  },
  "0mt3v5": {
-  "hash": "ydwdbq",
-  "changed": "2026-12-28",
+  "hash": "uqrr2v",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-0mt3v5",
    "title": "Guillaume Arsenault",
@@ -106,7 +110,7 @@
     "address": "331 avenue Acadie",
     "municipality": "dieppe"
    },
-   "category": "music",
+   "category": "stage",
    "family": false,
    "url": "https://scenesfrancophones.ca/spectacles/guillaume-arsenault-les-plantes-continuent-de-pousser-meme-quand-tu-dors-14436",
    "sources": [
@@ -149,8 +153,8 @@
   }
  },
  "10fpgq": {
-  "hash": "qin1am",
-  "changed": "2026-12-24",
+  "hash": "x5n53k",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-10fpgq",
    "title": "Gabrielle Caron - J'ai fait deux humains",
@@ -161,7 +165,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -179,8 +183,8 @@
   }
  },
  "1335ts": {
-  "hash": "wedlbl",
-  "changed": "2026-12-24",
+  "hash": "tiznxz",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-1335ts",
    "title": "Sluice - L'histoire en chanseng",
@@ -191,7 +195,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -1177,8 +1181,8 @@
   }
  },
  "67nj38": {
-  "hash": "j0vz2p",
-  "changed": "2026-12-23",
+  "hash": "dsw4vu",
+  "changed": "2026-12-29",
   "event": {
    "id": "library-67nj38",
    "title": "Queer Social Crafternoons",
@@ -1214,6 +1218,10 @@
     {
      "start": "2027-02-20T11:30:00-04:00",
      "end": "2027-02-20T13:30:00-04:00"
+    },
+    {
+     "start": "2027-02-27T11:30:00-04:00",
+     "end": "2027-02-27T13:30:00-04:00"
     }
    ],
    "venue": {
@@ -1388,8 +1396,8 @@
   }
  },
  "7ex2i2": {
-  "hash": "1jcgcv",
-  "changed": "2026-12-24",
+  "hash": "onx8jl",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-7ex2i2",
    "title": "Sylvie Boulianne - Pu feeler ma tête",
@@ -1400,7 +1408,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -1506,8 +1514,8 @@
   }
  },
  "7opgd0": {
-  "hash": "v53b7o",
-  "changed": "2026-12-24",
+  "hash": "pt63ca",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-7opgd0",
    "title": "Karine et Atlantic Sinfonia - Piaf",
@@ -1518,7 +1526,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -2049,15 +2057,15 @@
   }
  },
  "abrvmn": {
-  "hash": "o1of5f",
-  "changed": "2026-12-23",
+  "hash": "too6wj",
+  "changed": "2026-12-29",
   "event": {
    "id": "library-abrvmn",
    "title": "Meet the Youth Advisory Committee",
    "occurrences": [
     {
      "start": "2027-01-13T17:30:00-04:00",
-     "end": "2027-01-13T20:30:00-04:00"
+     "end": "2027-01-13T19:30:00-04:00"
     }
    ],
    "venue": {
@@ -2314,8 +2322,8 @@
   }
  },
  "az4j13": {
-  "hash": "5b43rs",
-  "changed": "2026-12-25",
+  "hash": "ij1a5j",
+  "changed": "2026-12-29",
   "event": {
    "id": "library-az4j13",
    "title": "Family Film",
@@ -2341,7 +2349,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2388,8 +2396,8 @@
   }
  },
  "b1qh3l": {
-  "hash": "yko6ey",
-  "changed": "2026-12-24",
+  "hash": "gsf6xg",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-b1qh3l",
    "title": "Ensemble de Jazz de l'Université de Moncton - Concert de fin d’année",
@@ -2400,7 +2408,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -2744,8 +2752,8 @@
   }
  },
  "c2rpn9": {
-  "hash": "x0uzgs",
-  "changed": "2026-12-23",
+  "hash": "44450g",
+  "changed": "2026-12-29",
   "event": {
    "id": "library-c2rpn9",
    "title": "Chinese Conversation Circle",
@@ -2777,6 +2785,10 @@
     {
      "start": "2027-02-20T14:00:00-04:00",
      "end": "2027-02-20T15:00:00-04:00"
+    },
+    {
+     "start": "2027-02-27T14:00:00-04:00",
+     "end": "2027-02-27T15:00:00-04:00"
     }
    ],
    "venue": {
@@ -3178,8 +3190,8 @@
   }
  },
  "e5h4sv": {
-  "hash": "649kzr",
-  "changed": "2026-12-24",
+  "hash": "np8cmx",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-e5h4sv",
    "title": "Aluma - Hudu",
@@ -3190,7 +3202,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -3284,16 +3296,12 @@
   }
  },
  "ek8rp2": {
-  "hash": "ciadlc",
-  "changed": "2026-12-26",
+  "hash": "pk0jmm",
+  "changed": "2026-12-29",
   "event": {
    "id": "library-ek8rp2",
    "title": "Book Club: Monday Afternoon",
    "occurrences": [
-    {
-     "start": "2026-12-28T15:00:00-04:00",
-     "end": "2026-12-28T16:00:00-04:00"
-    },
     {
      "start": "2027-01-25T15:00:00-04:00",
      "end": "2027-01-25T16:00:00-04:00"
@@ -3329,8 +3337,8 @@
   }
  },
  "el5gkm": {
-  "hash": "ravpv8",
-  "changed": "2026-12-24",
+  "hash": "4p0e66",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-el5gkm",
    "title": "Caroline Raynaud - Le Téton Tardif",
@@ -3341,7 +3349,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -3383,8 +3391,8 @@
   }
  },
  "f6rt8w": {
-  "hash": "ln3dwr",
-  "changed": "2026-12-24",
+  "hash": "ca92x9",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-f6rt8w",
    "title": "Jonathan Sonier - Fond d'écran",
@@ -3395,7 +3403,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -4207,8 +4215,8 @@
   }
  },
  "lcf830": {
-  "hash": "6k0ek3",
-  "changed": "2026-12-28",
+  "hash": "5u7j9s",
+  "changed": "2026-12-29",
   "event": {
    "id": "library-lcf830",
    "title": "Wills, Power of Attorney, and Estate Planning",
@@ -4234,7 +4242,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -4325,8 +4333,8 @@
   }
  },
  "lrcc8i": {
-  "hash": "3dnpf5",
-  "changed": "2026-12-23",
+  "hash": "2h92cr",
+  "changed": "2026-12-29",
   "event": {
    "id": "capitol-lrcc8i",
    "title": "Forever Seger: The Silver Bullet Experience",
@@ -4343,11 +4351,11 @@
    },
    "category": "music",
    "family": false,
-   "url": "https://capitol.nb.ca/en/tickets-events/forever-seger-2027",
+   "url": "https://capitol.nb.ca/en/tickets-events/forever-seger-2027/",
    "sources": [
     {
      "id": "capitol",
-     "url": "https://capitol.nb.ca/en/tickets-events/forever-seger-2027"
+     "url": "https://capitol.nb.ca/en/tickets-events/forever-seger-2027/"
     },
     {
      "id": "artsdata",
@@ -4976,8 +4984,8 @@
   }
  },
  "p1uy5l": {
-  "hash": "gxjru3",
-  "changed": "2026-12-24",
+  "hash": "7siaft",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-p1uy5l",
    "title": "Le Pays de la Sagouine - Les Forlaqueries",
@@ -4988,7 +4996,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "comedy",
@@ -5076,8 +5084,8 @@
   }
  },
  "pc4ljr": {
-  "hash": "l3pbxg",
-  "changed": "2026-12-24",
+  "hash": "b3hw6a",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-pc4ljr",
    "title": "Jacques Surette",
@@ -5088,7 +5096,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -5440,8 +5448,8 @@
   }
  },
  "r0r02y": {
-  "hash": "u0f8j8",
-  "changed": "2026-12-24",
+  "hash": "ai57ra",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-r0r02y",
    "title": "Le Pays de la Sagouine - Nounours",
@@ -5452,7 +5460,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "learning",
@@ -5532,8 +5540,8 @@
   }
  },
  "rqkij9": {
-  "hash": "vozmnw",
-  "changed": "2026-12-24",
+  "hash": "n53osm",
+  "changed": "2026-12-29",
   "event": {
    "id": "artsdata-rqkij9",
    "title": "Mathias Goguen - Mes rêves ont des oreilles",
@@ -5544,7 +5552,7 @@
    ],
    "venue": {
     "name": "La Caserne",
-    "address": "ave. Acadie",
+    "address": "331",
     "municipality": "dieppe"
    },
    "category": "music",
@@ -6589,8 +6597,8 @@
   }
  },
  "xc42gb": {
-  "hash": "5un6mz",
-  "changed": "2026-12-23",
+  "hash": "vu4zrj",
+  "changed": "2026-12-29",
   "event": {
    "id": "library-xc42gb",
    "title": "Book Club: Mystery",
@@ -6598,6 +6606,10 @@
     {
      "start": "2027-01-23T10:00:00-04:00",
      "end": "2027-01-23T11:00:00-04:00"
+    },
+    {
+     "start": "2027-02-27T10:00:00-04:00",
+     "end": "2027-02-27T11:00:00-04:00"
     }
    ],
    "venue": {
@@ -7023,8 +7035,8 @@
   }
  },
  "zreu9g": {
-  "hash": "svxmzq",
-  "changed": "2026-12-23",
+  "hash": "c0ovfa",
+  "changed": "2026-12-29",
   "event": {
    "id": "library-zreu9g",
    "title": "Dungeons & Dragons",
@@ -7056,6 +7068,10 @@
     {
      "start": "2027-02-20T14:00:00-04:00",
      "end": "2027-02-20T16:30:00-04:00"
+    },
+    {
+     "start": "2027-02-27T14:00:00-04:00",
+     "end": "2027-02-27T16:30:00-04:00"
     }
    ],
    "venue": {

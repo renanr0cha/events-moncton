@@ -1,115 +1,7 @@
 {
  "source": "library",
- "fetchedAt": "2026-12-28T20:02:19.362Z",
+ "fetchedAt": "2026-12-29T17:16:54.034Z",
  "events": [
-  {
-   "id": "library-lybvhr",
-   "title": "Creat-ABILITY Mornings",
-   "occurrences": [
-    {
-     "start": "2026-12-28T10:00:00-04:00",
-     "end": "2026-12-28T12:30:00-04:00"
-    }
-   ],
-   "venue": {
-    "name": "Moncton Public Library",
-    "nameFr": "Bibliothèque publique de Moncton",
-    "address": "644 Main Street",
-    "municipality": "moncton"
-   },
-   "category": "community",
-   "family": false,
-   "price": {
-    "free": true
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "registration": "none",
-   "url": "https://monctonpubliclibrary.ca/activities/",
-   "sources": [
-    {
-     "id": "library",
-     "url": "https://monctonpubliclibrary.ca/activities/"
-    }
-   ]
-  },
-  {
-   "id": "library-6uuoo2",
-   "title": "Social Issues Film Series",
-   "occurrences": [
-    {
-     "start": "2026-12-28T13:30:00-04:00",
-     "end": "2026-12-28T15:30:00-04:00"
-    }
-   ],
-   "venue": {
-    "name": "Moncton Public Library",
-    "nameFr": "Bibliothèque publique de Moncton",
-    "address": "644 Main Street",
-    "municipality": "moncton"
-   },
-   "category": "arts",
-   "family": false,
-   "price": {
-    "free": true
-   },
-   "languages": [
-    "en"
-   ],
-   "ages": "16+",
-   "registration": "none",
-   "status": "cancelled",
-   "url": "https://monctonpubliclibrary.ca/activities/",
-   "sources": [
-    {
-     "id": "library",
-     "url": "https://monctonpubliclibrary.ca/activities/"
-    }
-   ]
-  },
-  {
-   "id": "library-ek8rp2",
-   "title": "Book Club: Monday Afternoon",
-   "occurrences": [
-    {
-     "start": "2026-12-28T15:00:00-04:00",
-     "end": "2026-12-28T16:00:00-04:00"
-    },
-    {
-     "start": "2027-01-25T15:00:00-04:00",
-     "end": "2027-01-25T16:00:00-04:00"
-    },
-    {
-     "start": "2027-02-22T15:00:00-04:00",
-     "end": "2027-02-22T16:00:00-04:00"
-    }
-   ],
-   "venue": {
-    "name": "Moncton Public Library",
-    "nameFr": "Bibliothèque publique de Moncton",
-    "address": "644 Main Street",
-    "municipality": "moncton"
-   },
-   "category": "arts",
-   "family": false,
-   "price": {
-    "free": true
-   },
-   "languages": [
-    "en"
-   ],
-   "ages": "18+",
-   "registration": "required",
-   "url": "https://monctonpubliclibrary.ca/activities/",
-   "sources": [
-    {
-     "id": "library",
-     "url": "https://monctonpubliclibrary.ca/activities/"
-    }
-   ]
-  },
   {
    "id": "library-azf3uz",
    "title": "NO FACILITATOR - English Conversation Circle",
@@ -240,6 +132,10 @@
     {
      "start": "2027-02-20T11:30:00-04:00",
      "end": "2027-02-20T13:30:00-04:00"
+    },
+    {
+     "start": "2027-02-27T11:30:00-04:00",
+     "end": "2027-02-27T13:30:00-04:00"
     }
    ],
    "venue": {
@@ -1259,6 +1155,10 @@
     {
      "start": "2027-02-20T10:30:00-04:00",
      "end": "2027-02-20T11:30:00-04:00"
+    },
+    {
+     "start": "2027-02-27T10:30:00-04:00",
+     "end": "2027-02-27T11:30:00-04:00"
     }
    ],
    "venue": {
@@ -1350,6 +1250,10 @@
     {
      "start": "2027-02-20T14:00:00-04:00",
      "end": "2027-02-20T15:00:00-04:00"
+    },
+    {
+     "start": "2027-02-27T14:00:00-04:00",
+     "end": "2027-02-27T15:00:00-04:00"
     }
    ],
    "venue": {
@@ -1404,6 +1308,10 @@
     {
      "start": "2027-02-20T14:00:00-04:00",
      "end": "2027-02-20T16:30:00-04:00"
+    },
+    {
+     "start": "2027-02-27T14:00:00-04:00",
+     "end": "2027-02-27T16:30:00-04:00"
     }
    ],
    "venue": {
@@ -1959,7 +1867,7 @@
    "occurrences": [
     {
      "start": "2027-01-13T17:30:00-04:00",
-     "end": "2027-01-13T20:30:00-04:00"
+     "end": "2027-01-13T19:30:00-04:00"
     }
    ],
    "venue": {
@@ -2011,7 +1919,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2395,7 +2303,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2586,6 +2494,10 @@
     {
      "start": "2027-01-23T10:00:00-04:00",
      "end": "2027-01-23T11:00:00-04:00"
+    },
+    {
+     "start": "2027-02-27T10:00:00-04:00",
+     "end": "2027-02-27T11:00:00-04:00"
     }
    ],
    "venue": {
@@ -2784,6 +2696,43 @@
    ],
    "ages": "16+",
    "registration": "none",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
+    }
+   ]
+  },
+  {
+   "id": "library-ek8rp2",
+   "title": "Book Club: Monday Afternoon",
+   "occurrences": [
+    {
+     "start": "2027-01-25T15:00:00-04:00",
+     "end": "2027-01-25T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-22T15:00:00-04:00",
+     "end": "2027-02-22T16:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "arts",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "languages": [
+    "en"
+   ],
+   "ages": "18+",
+   "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
