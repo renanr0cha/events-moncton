@@ -1,6 +1,6 @@
 {
  "source": "library",
- "fetchedAt": "2026-12-29T17:16:54.034Z",
+ "fetchedAt": "2026-12-30T17:01:24.914Z",
  "events": [
   {
    "id": "library-azf3uz",
@@ -215,6 +215,10 @@
     {
      "start": "2027-02-14T12:00:00-04:00",
      "end": "2027-02-14T16:30:00-04:00"
+    },
+    {
+     "start": "2027-02-28T12:00:00-04:00",
+     "end": "2027-02-28T16:30:00-04:00"
     }
    ],
    "venue": {
@@ -276,6 +280,10 @@
     {
      "start": "2027-02-21T13:00:00-04:00",
      "end": "2027-02-21T14:30:00-04:00"
+    },
+    {
+     "start": "2027-02-28T13:00:00-04:00",
+     "end": "2027-02-28T14:30:00-04:00"
     }
    ],
    "venue": {
@@ -402,6 +410,10 @@
     {
      "start": "2027-02-24T11:00:00-04:00",
      "end": "2027-02-24T12:00:00-04:00"
+    },
+    {
+     "start": "2027-02-28T15:00:00-04:00",
+     "end": "2027-02-28T16:00:00-04:00"
     }
    ],
    "venue": {
@@ -492,6 +504,10 @@
     {
      "start": "2027-02-24T18:00:00-04:00",
      "end": "2027-02-24T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-28T15:00:00-04:00",
+     "end": "2027-02-28T16:00:00-04:00"
     }
    ],
    "venue": {
@@ -660,10 +676,6 @@
      "end": "2027-01-05T19:30:00-04:00"
     },
     {
-     "start": "2027-01-12T17:30:00-04:00",
-     "end": "2027-01-12T19:30:00-04:00"
-    },
-    {
      "start": "2027-01-19T17:30:00-04:00",
      "end": "2027-01-19T19:30:00-04:00"
     },
@@ -718,10 +730,6 @@
     {
      "start": "2027-01-05T17:30:00-04:00",
      "end": "2027-01-05T18:30:00-04:00"
-    },
-    {
-     "start": "2027-01-12T17:30:00-04:00",
-     "end": "2027-01-12T18:30:00-04:00"
     },
     {
      "start": "2027-01-19T17:30:00-04:00",
@@ -841,40 +849,12 @@
    ]
   },
   {
-   "id": "library-x28xhp",
+   "id": "library-w4kvhg",
    "title": "Tech & Connect",
    "occurrences": [
     {
      "start": "2027-01-06T14:30:00-04:00",
      "end": "2027-01-06T16:00:00-04:00"
-    },
-    {
-     "start": "2027-01-13T14:30:00-04:00",
-     "end": "2027-01-13T16:00:00-04:00"
-    },
-    {
-     "start": "2027-01-20T14:30:00-04:00",
-     "end": "2027-01-20T16:00:00-04:00"
-    },
-    {
-     "start": "2027-01-27T14:30:00-04:00",
-     "end": "2027-01-27T16:00:00-04:00"
-    },
-    {
-     "start": "2027-02-03T14:30:00-04:00",
-     "end": "2027-02-03T16:00:00-04:00"
-    },
-    {
-     "start": "2027-02-10T14:30:00-04:00",
-     "end": "2027-02-10T16:00:00-04:00"
-    },
-    {
-     "start": "2027-02-17T14:30:00-04:00",
-     "end": "2027-02-17T16:00:00-04:00"
-    },
-    {
-     "start": "2027-02-24T14:30:00-04:00",
-     "end": "2027-02-24T16:00:00-04:00"
     }
    ],
    "venue": {
@@ -892,6 +872,7 @@
     "en",
     "fr"
    ],
+   "registration": "full",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -1626,7 +1607,7 @@
     "free": true
    },
    "languages": [
-    "en"
+    "fr"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -1799,6 +1780,62 @@
     "en"
    ],
    "registration": "full",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
+    }
+   ]
+  },
+  {
+   "id": "library-x28xhp",
+   "title": "Tech & Connect",
+   "occurrences": [
+    {
+     "start": "2027-01-13T14:30:00-04:00",
+     "end": "2027-01-13T16:00:00-04:00"
+    },
+    {
+     "start": "2027-01-20T14:30:00-04:00",
+     "end": "2027-01-20T16:00:00-04:00"
+    },
+    {
+     "start": "2027-01-27T14:30:00-04:00",
+     "end": "2027-01-27T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-03T14:30:00-04:00",
+     "end": "2027-02-03T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-10T14:30:00-04:00",
+     "end": "2027-02-10T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-17T14:30:00-04:00",
+     "end": "2027-02-17T16:00:00-04:00"
+    },
+    {
+     "start": "2027-02-24T14:30:00-04:00",
+     "end": "2027-02-24T16:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "community",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -2199,6 +2236,10 @@
     {
      "start": "2027-01-19T18:30:00-04:00",
      "end": "2027-01-19T19:30:00-04:00"
+    },
+    {
+     "start": "2027-02-16T18:30:00-04:00",
+     "end": "2027-02-16T19:30:00-04:00"
     }
    ],
    "venue": {
@@ -2608,6 +2649,10 @@
     {
      "start": "2027-01-24T12:00:00-04:00",
      "end": "2027-01-24T13:00:00-04:00"
+    },
+    {
+     "start": "2027-02-28T12:00:00-04:00",
+     "end": "2027-02-28T13:00:00-04:00"
     }
    ],
    "venue": {
@@ -2922,6 +2967,39 @@
    ]
   },
   {
+   "id": "library-ao1897",
+   "title": "Build a Business That Reflects Who You Are",
+   "occurrences": [
+    {
+     "start": "2027-01-29T14:30:00-04:00",
+     "end": "2027-01-29T16:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "community",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "languages": [
+    "en"
+   ],
+   "ages": "18+",
+   "registration": "required",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
+    }
+   ]
+  },
+  {
    "id": "library-dqpir7",
    "title": "Portuguese Storytime: Winter",
    "occurrences": [
@@ -3141,37 +3219,6 @@
    ],
    "ages": "13+",
    "registration": "none",
-   "url": "https://monctonpubliclibrary.ca/activities/",
-   "sources": [
-    {
-     "id": "library",
-     "url": "https://monctonpubliclibrary.ca/activities/"
-    }
-   ]
-  },
-  {
-   "id": "library-9q56s0",
-   "title": "Book Club: Narratives of Pride (FULL)",
-   "occurrences": [
-    {
-     "start": "2027-02-16T18:30:00-04:00",
-     "end": "2027-02-16T19:30:00-04:00"
-    }
-   ],
-   "venue": {
-    "name": "Moncton Public Library",
-    "nameFr": "Bibliothèque publique de Moncton",
-    "address": "644 Main Street",
-    "municipality": "moncton"
-   },
-   "category": "arts",
-   "family": false,
-   "price": {
-    "free": true
-   },
-   "languages": [
-    "en"
-   ],
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {

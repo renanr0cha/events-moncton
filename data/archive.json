@@ -95,8 +95,8 @@
   }
  },
  "0mt3v5": {
-  "hash": "uqrr2v",
-  "changed": "2026-12-29",
+  "hash": "ydwdbq",
+  "changed": "2026-12-30",
   "event": {
    "id": "artsdata-0mt3v5",
    "title": "Guillaume Arsenault",
@@ -110,7 +110,7 @@
     "address": "331 avenue Acadie",
     "municipality": "dieppe"
    },
-   "category": "stage",
+   "category": "music",
    "family": false,
    "url": "https://scenesfrancophones.ca/spectacles/guillaume-arsenault-les-plantes-continuent-de-pousser-meme-quand-tu-dors-14436",
    "sources": [
@@ -1426,8 +1426,8 @@
   }
  },
  "7hczbm": {
-  "hash": "53a1uk",
-  "changed": "2026-12-26",
+  "hash": "dap2hv",
+  "changed": "2026-12-30",
   "event": {
    "id": "library-7hczbm",
    "title": "Toddler Time",
@@ -1501,7 +1501,7 @@
     "free": true
    },
    "languages": [
-    "en"
+    "fr"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -1541,8 +1541,8 @@
   }
  },
  "7wsejq": {
-  "hash": "vfirus",
-  "changed": "2026-12-23",
+  "hash": "t3lc4a",
+  "changed": "2026-12-30",
   "event": {
    "id": "library-7wsejq",
    "title": "Game Time",
@@ -1562,6 +1562,10 @@
     {
      "start": "2027-02-14T12:00:00-04:00",
      "end": "2027-02-14T16:30:00-04:00"
+    },
+    {
+     "start": "2027-02-28T12:00:00-04:00",
+     "end": "2027-02-28T16:30:00-04:00"
     }
    ],
    "venue": {
@@ -1689,8 +1693,8 @@
   }
  },
  "86ynle": {
-  "hash": "prgehh",
-  "changed": "2026-12-23",
+  "hash": "8iktot",
+  "changed": "2026-12-30",
   "event": {
    "id": "library-86ynle",
    "title": "Book Club: Sunday Afternoon",
@@ -1698,6 +1702,10 @@
     {
      "start": "2027-01-24T12:00:00-04:00",
      "end": "2027-01-24T13:00:00-04:00"
+    },
+    {
+     "start": "2027-02-28T12:00:00-04:00",
+     "end": "2027-02-28T13:00:00-04:00"
     }
    ],
    "venue": {
@@ -2021,41 +2029,6 @@
    ]
   }
  },
- "9q56s0": {
-  "hash": "rff8do",
-  "changed": "2026-12-23",
-  "event": {
-   "id": "library-9q56s0",
-   "title": "Book Club: Narratives of Pride (FULL)",
-   "occurrences": [
-    {
-     "start": "2027-02-16T18:30:00-04:00",
-     "end": "2027-02-16T19:30:00-04:00"
-    }
-   ],
-   "venue": {
-    "name": "Moncton Public Library",
-    "nameFr": "Bibliothèque publique de Moncton",
-    "address": "644 Main Street",
-    "municipality": "moncton"
-   },
-   "category": "arts",
-   "family": false,
-   "price": {
-    "free": true
-   },
-   "languages": [
-    "en"
-   ],
-   "url": "https://monctonpubliclibrary.ca/activities/",
-   "sources": [
-    {
-     "id": "library",
-     "url": "https://monctonpubliclibrary.ca/activities/"
-    }
-   ]
-  }
- },
  "abrvmn": {
   "hash": "too6wj",
   "changed": "2026-12-29",
@@ -2171,6 +2144,43 @@
     {
      "id": "artsdata",
      "url": "https://capitol.nb.ca/en/tickets-events/luc-leblanc-a-moitie-fou"
+    }
+   ]
+  }
+ },
+ "ao1897": {
+  "hash": "ksp0yc",
+  "changed": "2026-12-30",
+  "event": {
+   "id": "library-ao1897",
+   "title": "Build a Business That Reflects Who You Are",
+   "occurrences": [
+    {
+     "start": "2027-01-29T14:30:00-04:00",
+     "end": "2027-01-29T16:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "community",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "languages": [
+    "en"
+   ],
+   "ages": "18+",
+   "registration": "required",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
     }
    ]
   }
@@ -2654,8 +2664,8 @@
   }
  },
  "boaozy": {
-  "hash": "8f0epb",
-  "changed": "2026-12-25",
+  "hash": "lu6fol",
+  "changed": "2026-12-30",
   "event": {
    "id": "library-boaozy",
    "title": "Spanish Conversation Circle",
@@ -2663,10 +2673,6 @@
     {
      "start": "2027-01-05T17:30:00-04:00",
      "end": "2027-01-05T18:30:00-04:00"
-    },
-    {
-     "start": "2027-01-12T17:30:00-04:00",
-     "end": "2027-01-12T18:30:00-04:00"
     },
     {
      "start": "2027-01-19T17:30:00-04:00",
@@ -4026,8 +4032,8 @@
   }
  },
  "jrbag9": {
-  "hash": "2xjo3z",
-  "changed": "2026-12-23",
+  "hash": "frwayw",
+  "changed": "2026-12-30",
   "event": {
    "id": "library-jrbag9",
    "title": "Drop-in Drawing Sessions",
@@ -4063,6 +4069,10 @@
     {
      "start": "2027-02-21T13:00:00-04:00",
      "end": "2027-02-21T14:30:00-04:00"
+    },
+    {
+     "start": "2027-02-28T13:00:00-04:00",
+     "end": "2027-02-28T14:30:00-04:00"
     }
    ],
    "venue": {
@@ -4333,8 +4343,8 @@
   }
  },
  "lrcc8i": {
-  "hash": "2h92cr",
-  "changed": "2026-12-29",
+  "hash": "3dnpf5",
+  "changed": "2026-12-30",
   "event": {
    "id": "capitol-lrcc8i",
    "title": "Forever Seger: The Silver Bullet Experience",
@@ -4351,11 +4361,11 @@
    },
    "category": "music",
    "family": false,
-   "url": "https://capitol.nb.ca/en/tickets-events/forever-seger-2027/",
+   "url": "https://capitol.nb.ca/en/tickets-events/forever-seger-2027",
    "sources": [
     {
      "id": "capitol",
-     "url": "https://capitol.nb.ca/en/tickets-events/forever-seger-2027/"
+     "url": "https://capitol.nb.ca/en/tickets-events/forever-seger-2027"
     },
     {
      "id": "artsdata",
@@ -4365,8 +4375,8 @@
   }
  },
  "lxa8i7": {
-  "hash": "u3f6vm",
-  "changed": "2026-12-25",
+  "hash": "5dfkwp",
+  "changed": "2026-12-30",
   "event": {
    "id": "library-lxa8i7",
    "title": "Moncton Chess Club",
@@ -4374,10 +4384,6 @@
     {
      "start": "2027-01-05T17:30:00-04:00",
      "end": "2027-01-05T19:30:00-04:00"
-    },
-    {
-     "start": "2027-01-12T17:30:00-04:00",
-     "end": "2027-01-12T19:30:00-04:00"
     },
     {
      "start": "2027-01-19T17:30:00-04:00",
@@ -5318,8 +5324,8 @@
   }
  },
  "qimdoe": {
-  "hash": "rahm16",
-  "changed": "2026-12-26",
+  "hash": "ld4f64",
+  "changed": "2026-12-30",
   "event": {
    "id": "library-qimdoe",
    "title": "French Conversation Circle",
@@ -5387,6 +5393,10 @@
     {
      "start": "2027-02-24T18:00:00-04:00",
      "end": "2027-02-24T19:00:00-04:00"
+    },
+    {
+     "start": "2027-02-28T15:00:00-04:00",
+     "end": "2027-02-28T16:00:00-04:00"
     }
    ],
    "venue": {
@@ -5962,8 +5972,8 @@
   }
  },
  "uan4zz": {
-  "hash": "7eiaf2",
-  "changed": "2026-12-23",
+  "hash": "3v5t4u",
+  "changed": "2026-12-30",
   "event": {
    "id": "library-uan4zz",
    "title": "Book Club: Narratives of Pride",
@@ -5971,6 +5981,10 @@
     {
      "start": "2027-01-19T18:30:00-04:00",
      "end": "2027-01-19T19:30:00-04:00"
+    },
+    {
+     "start": "2027-02-16T18:30:00-04:00",
+     "end": "2027-02-16T19:30:00-04:00"
     }
    ],
    "venue": {
@@ -6208,8 +6222,8 @@
   }
  },
  "vtwr86": {
-  "hash": "b9pvm8",
-  "changed": "2026-12-26",
+  "hash": "7u27em",
+  "changed": "2026-12-30",
   "event": {
    "id": "library-vtwr86",
    "title": "English Conversation Circle",
@@ -6309,6 +6323,10 @@
     {
      "start": "2027-02-24T11:00:00-04:00",
      "end": "2027-02-24T12:00:00-04:00"
+    },
+    {
+     "start": "2027-02-28T15:00:00-04:00",
+     "end": "2027-02-28T16:00:00-04:00"
     }
    ],
    "venue": {
@@ -6357,6 +6375,43 @@
     {
      "id": "riverview-arts",
      "url": "https://riverviewartscentre.ca/upcoming-events/"
+    }
+   ]
+  }
+ },
+ "w4kvhg": {
+  "hash": "dw3uhr",
+  "changed": "2026-12-30",
+  "event": {
+   "id": "library-w4kvhg",
+   "title": "Tech & Connect",
+   "occurrences": [
+    {
+     "start": "2027-01-06T14:30:00-04:00",
+     "end": "2027-01-06T16:00:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "community",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "registration": "full",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
     }
    ]
   }
@@ -6462,16 +6517,12 @@
   }
  },
  "x28xhp": {
-  "hash": "i3v8vo",
-  "changed": "2026-12-26",
+  "hash": "korncw",
+  "changed": "2026-12-30",
   "event": {
    "id": "library-x28xhp",
    "title": "Tech & Connect",
    "occurrences": [
-    {
-     "start": "2027-01-06T14:30:00-04:00",
-     "end": "2027-01-06T16:00:00-04:00"
-    },
     {
      "start": "2027-01-13T14:30:00-04:00",
      "end": "2027-01-13T16:00:00-04:00"
