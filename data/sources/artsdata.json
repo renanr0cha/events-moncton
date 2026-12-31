@@ -1,6 +1,6 @@
 {
  "source": "artsdata",
- "fetchedAt": "2026-12-30T17:01:24.914Z",
+ "fetchedAt": "2026-12-31T17:14:17.509Z",
  "events": [
   {
    "id": "artsdata-8nihvg",
@@ -1453,7 +1453,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "stage",
+   "category": "music",
    "family": false,
    "url": "https://capitol.nb.ca/en/tickets-events/hey-viola",
    "sources": [
@@ -1726,7 +1726,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "music",
+   "category": "stage",
    "family": true,
    "url": "https://capitol.nb.ca/en/tickets-events/when-you-wish-upon-a-star",
    "sources": [
@@ -2076,7 +2076,7 @@
     "address": "811 Main Street",
     "municipality": "moncton"
    },
-   "category": "comedy",
+   "category": "stage",
    "family": false,
    "url": "https://capitol.nb.ca/en/tickets-events/pierre-hebert",
    "sources": [

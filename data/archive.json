@@ -593,8 +593,8 @@
   }
  },
  "2txal5": {
-  "hash": "qzam4l",
-  "changed": "2026-12-26",
+  "hash": "idhlk0",
+  "changed": "2026-12-31",
   "event": {
    "id": "library-2txal5",
    "title": "Hackmatack Children’s Choice Award book club",
@@ -630,7 +630,7 @@
    "languages": [
     "fr"
    ],
-   "registration": "required",
+   "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -764,6 +764,40 @@
    ],
    "ages": "18+",
    "registration": "required",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
+    }
+   ]
+  }
+ },
+ "3ybi0p": {
+  "hash": "hg9j1a",
+  "changed": "2026-12-31",
+  "event": {
+   "id": "library-3ybi0p",
+   "title": "Talks in Spanish: The Invisible Weight of Language & Career Reinvention (SP)",
+   "occurrences": [
+    {
+     "start": "2027-04-14T18:30:00-03:00",
+     "end": "2027-04-14T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "learning",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "ages": "13+",
+   "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -1426,8 +1460,8 @@
   }
  },
  "7hczbm": {
-  "hash": "dap2hv",
-  "changed": "2026-12-30",
+  "hash": "53a1uk",
+  "changed": "2026-12-31",
   "event": {
    "id": "library-7hczbm",
    "title": "Toddler Time",
@@ -1501,7 +1535,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -1838,8 +1872,8 @@
   }
  },
  "93ukdo": {
-  "hash": "drxjla",
-  "changed": "2026-12-24",
+  "hash": "jp0w9a",
+  "changed": "2026-12-31",
   "event": {
    "id": "library-93ukdo",
    "title": "Babies at the Library",
@@ -1871,6 +1905,10 @@
     {
      "start": "2027-02-22T10:30:00-04:00",
      "end": "2027-02-22T12:00:00-04:00"
+    },
+    {
+     "start": "2027-03-01T10:30:00-04:00",
+     "end": "2027-03-01T12:00:00-04:00"
     }
    ],
    "venue": {
@@ -2332,8 +2370,8 @@
   }
  },
  "az4j13": {
-  "hash": "ij1a5j",
-  "changed": "2026-12-29",
+  "hash": "5b43rs",
+  "changed": "2026-12-31",
   "event": {
    "id": "library-az4j13",
    "title": "Family Film",
@@ -2359,7 +2397,7 @@
     "free": true
    },
    "languages": [
-    "en"
+    "fr"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2624,8 +2662,8 @@
   }
  },
  "bl8pmp": {
-  "hash": "nd7ao8",
-  "changed": "2026-12-23",
+  "hash": "a6pyn4",
+  "changed": "2026-12-31",
   "event": {
    "id": "library-bl8pmp",
    "title": "Grief Cafe",
@@ -2637,6 +2675,10 @@
     {
      "start": "2027-02-01T14:30:00-04:00",
      "end": "2027-02-01T16:00:00-04:00"
+    },
+    {
+     "start": "2027-03-01T14:30:00-04:00",
+     "end": "2027-03-01T16:00:00-04:00"
     }
    ],
    "venue": {
@@ -3505,6 +3547,44 @@
    ]
   }
  },
+ "g8dpas": {
+  "hash": "u3lgsk",
+  "changed": "2026-12-31",
+  "event": {
+   "id": "library-g8dpas",
+   "title": "Talks in Spanish: Raising \"Third Culture Kids\" (SP)",
+   "occurrences": [
+    {
+     "start": "2027-02-17T18:30:00-04:00",
+     "end": "2027-02-17T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "learning",
+   "family": true,
+   "price": {
+    "free": true
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "ages": "13+",
+   "registration": "none",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
+    }
+   ]
+  }
+ },
  "ga7k5r": {
   "hash": "5ahjxh",
   "changed": "2026-12-23",
@@ -3656,8 +3736,8 @@
   }
  },
  "h4seo6": {
-  "hash": "y9igfw",
-  "changed": "2026-12-24",
+  "hash": "iywocd",
+  "changed": "2026-12-31",
   "event": {
    "id": "library-h4seo6",
    "title": "Sensory Monday",
@@ -3693,6 +3773,10 @@
     {
      "start": "2027-02-22T10:00:00-04:00",
      "end": "2027-02-22T12:00:00-04:00"
+    },
+    {
+     "start": "2027-03-01T10:00:00-04:00",
+     "end": "2027-03-01T12:00:00-04:00"
     }
    ],
    "venue": {
@@ -4225,8 +4309,8 @@
   }
  },
  "lcf830": {
-  "hash": "5u7j9s",
-  "changed": "2026-12-29",
+  "hash": "6k0ek3",
+  "changed": "2026-12-31",
   "event": {
    "id": "library-lcf830",
    "title": "Wills, Power of Attorney, and Estate Planning",
@@ -4252,7 +4336,7 @@
     "free": true
    },
    "languages": [
-    "en"
+    "fr"
    ],
    "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -4607,8 +4691,8 @@
   }
  },
  "mn2gze": {
-  "hash": "vdgznp",
-  "changed": "2026-12-23",
+  "hash": "7rnmpm",
+  "changed": "2026-12-31",
   "event": {
    "id": "library-mn2gze",
    "title": "Create-Ability Mornings",
@@ -4620,6 +4704,10 @@
     {
      "start": "2027-02-01T10:00:00-04:00",
      "end": "2027-02-01T12:00:00-04:00"
+    },
+    {
+     "start": "2027-03-01T10:00:00-04:00",
+     "end": "2027-03-01T12:00:00-04:00"
     }
    ],
    "venue": {
@@ -7044,6 +7132,40 @@
     {
      "id": "artsdata",
      "url": "https://capitol.nb.ca/en/tickets-events/aaron-matthews-presents-dogs-do-magic"
+    }
+   ]
+  }
+ },
+ "zb03pw": {
+  "hash": "ae469j",
+  "changed": "2026-12-31",
+  "event": {
+   "id": "library-zb03pw",
+   "title": "Talks in Spanish: Beyond Paperwork: Processing Migration Grief and Rebuilding Identity (SP)",
+   "occurrences": [
+    {
+     "start": "2027-03-10T18:30:00-04:00",
+     "end": "2027-03-10T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "learning",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "ages": "13+",
+   "registration": "none",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
     }
    ]
   }

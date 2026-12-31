@@ -1,70 +1,7 @@
 {
  "source": "library",
- "fetchedAt": "2026-12-30T17:01:24.914Z",
+ "fetchedAt": "2026-12-31T17:14:17.509Z",
  "events": [
-  {
-   "id": "library-azf3uz",
-   "title": "NO FACILITATOR - English Conversation Circle",
-   "occurrences": [
-    {
-     "start": "2026-12-30T11:00:00-04:00",
-     "end": "2026-12-30T12:00:00-04:00"
-    }
-   ],
-   "venue": {
-    "name": "Moncton Public Library",
-    "nameFr": "Bibliothèque publique de Moncton",
-    "address": "644 Main Street",
-    "municipality": "moncton"
-   },
-   "category": "learning",
-   "family": false,
-   "price": {
-    "free": true
-   },
-   "ages": "16+",
-   "registration": "none",
-   "url": "https://monctonpubliclibrary.ca/activities/",
-   "sources": [
-    {
-     "id": "library",
-     "url": "https://monctonpubliclibrary.ca/activities/"
-    }
-   ]
-  },
-  {
-   "id": "library-lnpts4",
-   "title": "Tech & Connect",
-   "occurrences": [
-    {
-     "start": "2026-12-30T14:30:00-04:00",
-     "end": "2026-12-30T16:00:00-04:00"
-    }
-   ],
-   "venue": {
-    "name": "Moncton Public Library",
-    "nameFr": "Bibliothèque publique de Moncton",
-    "address": "644 Main Street",
-    "municipality": "moncton"
-   },
-   "category": "community",
-   "family": false,
-   "price": {
-    "free": true
-   },
-   "languages": [
-    "en",
-    "fr"
-   ],
-   "status": "cancelled",
-   "url": "https://monctonpubliclibrary.ca/activities/",
-   "sources": [
-    {
-     "id": "library",
-     "url": "https://monctonpubliclibrary.ca/activities/"
-    }
-   ]
-  },
   {
    "id": "library-4vuagt",
    "title": "Art Exhibit",
@@ -542,6 +479,10 @@
     {
      "start": "2027-02-01T10:00:00-04:00",
      "end": "2027-02-01T12:00:00-04:00"
+    },
+    {
+     "start": "2027-03-01T10:00:00-04:00",
+     "end": "2027-03-01T12:00:00-04:00"
     }
    ],
    "venue": {
@@ -604,6 +545,10 @@
     {
      "start": "2027-02-22T10:00:00-04:00",
      "end": "2027-02-22T12:00:00-04:00"
+    },
+    {
+     "start": "2027-03-01T10:00:00-04:00",
+     "end": "2027-03-01T12:00:00-04:00"
     }
    ],
    "venue": {
@@ -642,6 +587,10 @@
     {
      "start": "2027-02-01T14:30:00-04:00",
      "end": "2027-02-01T16:00:00-04:00"
+    },
+    {
+     "start": "2027-03-01T14:30:00-04:00",
+     "end": "2027-03-01T16:00:00-04:00"
     }
    ],
    "venue": {
@@ -1509,6 +1458,10 @@
     {
      "start": "2027-02-22T10:30:00-04:00",
      "end": "2027-02-22T12:00:00-04:00"
+    },
+    {
+     "start": "2027-03-01T10:30:00-04:00",
+     "end": "2027-03-01T12:00:00-04:00"
     }
    ],
    "venue": {
@@ -1607,7 +1560,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -1956,7 +1909,7 @@
     "free": true
    },
    "languages": [
-    "en"
+    "fr"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2344,7 +2297,7 @@
     "free": true
    },
    "languages": [
-    "en"
+    "fr"
    ],
    "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2633,7 +2586,7 @@
    "languages": [
     "fr"
    ],
-   "registration": "required",
+   "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -3228,6 +3181,70 @@
    ]
   },
   {
+   "id": "library-g8dpas",
+   "title": "Talks in Spanish: Raising \"Third Culture Kids\" (SP)",
+   "occurrences": [
+    {
+     "start": "2027-02-17T18:30:00-04:00",
+     "end": "2027-02-17T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "learning",
+   "family": true,
+   "price": {
+    "free": true
+   },
+   "languages": [
+    "en",
+    "fr"
+   ],
+   "ages": "13+",
+   "registration": "none",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
+    }
+   ]
+  },
+  {
+   "id": "library-zb03pw",
+   "title": "Talks in Spanish: Beyond Paperwork: Processing Migration Grief and Rebuilding Identity (SP)",
+   "occurrences": [
+    {
+     "start": "2027-03-10T18:30:00-04:00",
+     "end": "2027-03-10T19:30:00-04:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "learning",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "ages": "13+",
+   "registration": "none",
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
+    }
+   ]
+  },
+  {
    "id": "library-b31of1",
    "title": "Babies & Books",
    "occurrences": [
@@ -3331,6 +3348,36 @@
     "en",
     "fr"
    ],
+   "url": "https://monctonpubliclibrary.ca/activities/",
+   "sources": [
+    {
+     "id": "library",
+     "url": "https://monctonpubliclibrary.ca/activities/"
+    }
+   ]
+  },
+  {
+   "id": "library-3ybi0p",
+   "title": "Talks in Spanish: The Invisible Weight of Language & Career Reinvention (SP)",
+   "occurrences": [
+    {
+     "start": "2027-04-14T18:30:00-03:00",
+     "end": "2027-04-14T19:30:00-03:00"
+    }
+   ],
+   "venue": {
+    "name": "Moncton Public Library",
+    "nameFr": "Bibliothèque publique de Moncton",
+    "address": "644 Main Street",
+    "municipality": "moncton"
+   },
+   "category": "learning",
+   "family": false,
+   "price": {
+    "free": true
+   },
+   "ages": "13+",
+   "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
