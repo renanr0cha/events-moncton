@@ -95,8 +95,8 @@
   }
  },
  "0mt3v5": {
-  "hash": "ydwdbq",
-  "changed": "2026-12-30",
+  "hash": "uqrr2v",
+  "changed": "2027-01-01",
   "event": {
    "id": "artsdata-0mt3v5",
    "title": "Guillaume Arsenault",
@@ -110,7 +110,7 @@
     "address": "331 avenue Acadie",
     "municipality": "dieppe"
    },
-   "category": "music",
+   "category": "stage",
    "family": false,
    "url": "https://scenesfrancophones.ca/spectacles/guillaume-arsenault-les-plantes-continuent-de-pousser-meme-quand-tu-dors-14436",
    "sources": [
@@ -593,8 +593,8 @@
   }
  },
  "2txal5": {
-  "hash": "idhlk0",
-  "changed": "2026-12-31",
+  "hash": "qzam4l",
+  "changed": "2027-01-01",
   "event": {
    "id": "library-2txal5",
    "title": "Hackmatack Children’s Choice Award book club",
@@ -630,7 +630,7 @@
    "languages": [
     "fr"
    ],
-   "registration": "none",
+   "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -1137,8 +1137,8 @@
   }
  },
  "62lwzm": {
-  "hash": "c0n15v",
-  "changed": "2026-12-23",
+  "hash": "5ulniu",
+  "changed": "2027-01-01",
   "event": {
    "id": "library-62lwzm",
    "title": "Newcomer Social",
@@ -1150,6 +1150,10 @@
     {
      "start": "2027-02-02T18:00:00-04:00",
      "end": "2027-02-02T19:30:00-04:00"
+    },
+    {
+     "start": "2027-03-02T18:00:00-04:00",
+     "end": "2027-03-02T19:30:00-04:00"
     }
    ],
    "venue": {
@@ -1355,8 +1359,8 @@
   }
  },
  "74vzox": {
-  "hash": "5f0l9i",
-  "changed": "2026-12-23",
+  "hash": "wyl112",
+  "changed": "2027-01-01",
   "event": {
    "id": "library-74vzox",
    "title": "Book Club: Around the World",
@@ -1384,6 +1388,7 @@
    "languages": [
     "en"
    ],
+   "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
    "sources": [
     {
@@ -1460,8 +1465,8 @@
   }
  },
  "7hczbm": {
-  "hash": "53a1uk",
-  "changed": "2026-12-31",
+  "hash": "pqvsyf",
+  "changed": "2027-01-01",
   "event": {
    "id": "library-7hczbm",
    "title": "Toddler Time",
@@ -1521,6 +1526,10 @@
     {
      "start": "2027-02-24T10:15:00-04:00",
      "end": "2027-02-24T11:15:00-04:00"
+    },
+    {
+     "start": "2027-03-02T10:15:00-04:00",
+     "end": "2027-03-02T11:15:00-04:00"
     }
    ],
    "venue": {
@@ -1535,7 +1544,7 @@
     "free": true
    },
    "languages": [
-    "en"
+    "fr"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2370,8 +2379,8 @@
   }
  },
  "az4j13": {
-  "hash": "5b43rs",
-  "changed": "2026-12-31",
+  "hash": "ij1a5j",
+  "changed": "2027-01-01",
   "event": {
    "id": "library-az4j13",
    "title": "Family Film",
@@ -2397,7 +2406,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "none",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -2706,8 +2715,8 @@
   }
  },
  "boaozy": {
-  "hash": "lu6fol",
-  "changed": "2026-12-30",
+  "hash": "3avflb",
+  "changed": "2027-01-01",
   "event": {
    "id": "library-boaozy",
    "title": "Spanish Conversation Circle",
@@ -2739,6 +2748,10 @@
     {
      "start": "2027-02-23T17:30:00-04:00",
      "end": "2027-02-23T18:30:00-04:00"
+    },
+    {
+     "start": "2027-03-02T17:30:00-04:00",
+     "end": "2027-03-02T18:30:00-04:00"
     }
    ],
    "venue": {
@@ -4309,8 +4322,8 @@
   }
  },
  "lcf830": {
-  "hash": "6k0ek3",
-  "changed": "2026-12-31",
+  "hash": "5u7j9s",
+  "changed": "2027-01-01",
   "event": {
    "id": "library-lcf830",
    "title": "Wills, Power of Attorney, and Estate Planning",
@@ -4336,7 +4349,7 @@
     "free": true
    },
    "languages": [
-    "fr"
+    "en"
    ],
    "registration": "required",
    "url": "https://monctonpubliclibrary.ca/activities/",
@@ -4459,8 +4472,8 @@
   }
  },
  "lxa8i7": {
-  "hash": "5dfkwp",
-  "changed": "2026-12-30",
+  "hash": "n749fu",
+  "changed": "2027-01-01",
   "event": {
    "id": "library-lxa8i7",
    "title": "Moncton Chess Club",
@@ -4492,6 +4505,10 @@
     {
      "start": "2027-02-23T17:30:00-04:00",
      "end": "2027-02-23T19:30:00-04:00"
+    },
+    {
+     "start": "2027-03-02T17:30:00-04:00",
+     "end": "2027-03-02T19:30:00-04:00"
     }
    ],
    "venue": {
@@ -6232,8 +6249,8 @@
   }
  },
  "vdinl2": {
-  "hash": "zncky9",
-  "changed": "2026-12-23",
+  "hash": "6yyhox",
+  "changed": "2027-01-01",
   "event": {
    "id": "library-vdinl2",
    "title": "Book Club: Spanish",
@@ -6245,6 +6262,10 @@
     {
      "start": "2027-02-02T18:30:00-04:00",
      "end": "2027-02-02T19:30:00-04:00"
+    },
+    {
+     "start": "2027-03-02T18:30:00-04:00",
+     "end": "2027-03-02T19:30:00-04:00"
     }
    ],
    "venue": {
@@ -6310,8 +6331,8 @@
   }
  },
  "vtwr86": {
-  "hash": "7u27em",
-  "changed": "2026-12-30",
+  "hash": "xu9sqq",
+  "changed": "2027-01-01",
   "event": {
    "id": "library-vtwr86",
    "title": "English Conversation Circle",
@@ -6415,6 +6436,10 @@
     {
      "start": "2027-02-28T15:00:00-04:00",
      "end": "2027-02-28T16:00:00-04:00"
+    },
+    {
+     "start": "2027-03-02T16:45:00-04:00",
+     "end": "2027-03-02T17:45:00-04:00"
     }
    ],
    "venue": {
